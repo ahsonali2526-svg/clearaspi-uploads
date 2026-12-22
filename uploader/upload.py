@@ -1,4 +1,5 @@
-"""Clear as Pi Shorts uploader: official YouTube Data API, your own Google sign-in, run on GitHub Actions.
+"""Clear as Pi uploader (long videos and Shorts): official YouTube Data API, your own Google sign-in,
+run on GitHub Actions.
 
 Rails:
   - Right channel only: stops unless the signed-in channel id is the one in queue.json.
@@ -8,6 +9,12 @@ Rails:
   - A Short whose public time is less than 30 minutes away is never uploaded late; the run stops so a person decides.
   - Never prints a secret or token.
   - After YouTube confirms an upload, its file is removed from the repo (the workflow commits that).
+  - Files live in the repo root or in media/ (the `media` branch, checked out by the workflow), so big
+    long videos can sit on a branch that is replaced batch by batch instead of growing main's history.
+  - Long videos: a "thumbnail" (png/jpg) and "captions" (.srt) in the item are set after the upload.
+    If one of those fails, the upload is still recorded, the step is retried on the next run, and the run stops.
+  - "{url:ITEM_ID}" in a description becomes https://youtu.be/<id> of an item already uploaded
+    (how each day's Shorts link to that day's long video). The run stops if that item isn't up yet.
 
 Usage: python uploader/upload.py --dry-run | --max N
 """
@@ -115,6 +122,68 @@ def upload(tok, path, body):
     return r.json()
 
 
+def find_file(name):
+    for base in (ROOT, ROOT / "media"):
+        f = base / name
+        if f.exists():
+            return f
+    return None
+
+
+def remove_file(f):
+    repo = ROOT / "media" if (ROOT / "media") in f.parents else ROOT
+    subprocess.run(["git", "rm", "-q", str(f.relative_to(repo))], cwd=repo, check=True)
+
+
+def fill_links(text, led):
+    import re
+    def sub(m):
+        rec = led["uploaded"].get(m.group(1), {})
+        if not rec.get("video_id"):
+            raise Stop(f"description needs the link of {m.group(1)}, which isn't uploaded yet")
+        return f"https://youtu.be/{rec['video_id']}"
+    return re.sub(r"\{url:([A-Za-z0-9_-]+)\}", sub, text)
+
+
+def set_thumbnail(tok, vid, f):
+    ctype = "image/png" if f.suffix.lower() == ".png" else "image/jpeg"
+    r = requests.post("https://www.googleapis.com/upload/youtube/v3/thumbnails/set", params={"videoId": vid},
+                      headers={"Authorization": f"Bearer {tok}", "Content-Type": ctype}, data=f.read_bytes(), timeout=120)
+    if r.status_code >= 400:
+        raise Stop(f"thumbnail for {vid} refused (HTTP {r.status_code})")
+
+
+def add_captions(tok, vid, f):
+    meta = json.dumps({"snippet": {"videoId": vid, "language": "en", "name": "English", "isDraft": False}})
+    boundary = "clearaspi-captions"
+    body = (f"--{boundary}\r\nContent-Type: application/json; charset=UTF-8\r\n\r\n{meta}\r\n"
+            f"--{boundary}\r\nContent-Type: application/octet-stream\r\n\r\n").encode() + f.read_bytes() + f"\r\n--{boundary}--".encode()
+    r = requests.post("https://www.googleapis.com/upload/youtube/v3/captions",
+                      params={"part": "snippet", "uploadType": "multipart"},
+                      headers={"Authorization": f"Bearer {tok}", "Content-Type": f"multipart/related; boundary={boundary}"},
+                      data=body, timeout=120)
+    if r.status_code >= 400:
+        raise Stop(f"captions for {vid} refused (HTTP {r.status_code})")
+
+
+def extras(tok, it, rec, dry):
+    """Thumbnail and captions for an uploaded long video; records each step so a failure is retried."""
+    for key, fn in (("thumbnail", set_thumbnail), ("captions", add_captions)):
+        if not it.get(key) or rec.get(key) == "done":
+            continue
+        f = find_file(it[key])
+        if f is None:
+            raise Stop(f"{key} file {it[key]} for {it['id']} is missing")
+        if dry:
+            log(f"[dry run] would set {key} for {it['id']} from {it[key]}")
+            continue
+        rec[key] = "pending"
+        fn(tok, rec["video_id"], f)
+        rec[key] = "done"
+        remove_file(f)
+        log(f"{key} set for {it['id']}")
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--dry-run", action="store_true")
@@ -135,6 +204,12 @@ def main():
         done = 0
         for it in sorted(q["items"], key=lambda x: x["publish_at"]):
             if it["id"] in led["uploaded"]:
+                rec = led["uploaded"][it["id"]]
+                if rec.get("video_id") and any(rec.get(k) != "done" for k in ("thumbnail", "captions") if it.get(k)):
+                    try:
+                        extras(tok, it, rec, a.dry_run)
+                    finally:
+                        L.write_text(json.dumps(led, indent=1), encoding="utf-8")
                 continue
             if it["title"].strip().lower() in on_channel:
                 log(f"skip {it['id']}: a video with this title is already on the channel")
@@ -143,18 +218,22 @@ def main():
             when = datetime.fromisoformat(it["publish_at"])
             if when - now < timedelta(minutes=30):
                 raise Stop(f"{it['id']} was due {it['publish_at']} and is not up; not uploading it late without a person deciding")
-            f = ROOT / it["file"]
-            if not f.exists():
+            f = find_file(it["file"])
+            if f is None:
                 raise Stop(f"file {it['file']} is missing")
             if done >= a.max:
                 log(f"reached --max {a.max}; the rest wait for the next run")
                 break
-            body = {"snippet": {"title": it["title"], "description": it["description"], "tags": it["tags"],
+            desc = fill_links(it["description"], led) if not a.dry_run else it["description"]
+            body = {"snippet": {"title": it["title"], "description": desc, "tags": it["tags"],
                                 "categoryId": q["category_id"], "defaultLanguage": "en", "defaultAudioLanguage": "en"},
                     "status": {"privacyStatus": "private", "publishAt": when.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%S.000Z"),
                                "selfDeclaredMadeForKids": bool(q["made_for_kids"]), "embeddable": True, "license": "youtube"}}
             if a.dry_run:
                 log(f"[dry run] would upload {it['id']} \"{it['title']}\" ({f.stat().st_size / 1e6:.1f} MB) to go public {it['publish_at']}")
+                for key in ("thumbnail", "captions"):
+                    if it.get(key) and find_file(it[key]) is None:
+                        raise Stop(f"{key} file {it[key]} for {it['id']} is missing")
                 done += 1
                 continue
             v = upload(tok, f, body)
@@ -164,11 +243,16 @@ def main():
                 raise Stop(f"YouTube {chk.get('uploadStatus')} {it['id']} ({vid})")
             if not chk.get("publishAt"):
                 raise Stop(f"{it['id']} ({vid}) uploaded but has no scheduled time; it is private, check it in Studio")
-            led["uploaded"][it["id"]] = {"video_id": vid, "publish_at": it["publish_at"], "at": now.isoformat()}
+            rec = {"video_id": vid, "publish_at": it["publish_at"], "at": now.isoformat()}
+            led["uploaded"][it["id"]] = rec
             L.write_text(json.dumps(led, indent=1), encoding="utf-8")
-            subprocess.run(["git", "rm", "-q", it["file"]], cwd=ROOT, check=True)
+            remove_file(f)
             log(f"uploaded {it['id']} \"{it['title']}\": https://youtu.be/{vid}, public {it['publish_at']}")
             done += 1
+            try:
+                extras(tok, it, rec, False)
+            finally:
+                L.write_text(json.dumps(led, indent=1), encoding="utf-8")
         left = [i["id"] for i in q["items"] if i["id"] not in led["uploaded"]]
         log(f"done this run: {done}; still to upload: {len(left)}")
     except DailyLimit as e:
