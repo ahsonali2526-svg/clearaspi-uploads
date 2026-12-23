@@ -1,0 +1,615 @@
+1
+00:00:00,550 --> 00:00:05,474
+Here's how electricity actually works, and it starts with a fact that sounds wrong.
+
+2
+00:00:05,564 --> 00:00:11,362
+When you switch on a light, the electrons in the wire move slower than a snail.
+
+3
+00:00:11,712 --> 00:00:14,854
+A garden snail crawls about a millimetre a second.
+
+4
+00:00:14,944 --> 00:00:20,039
+An electron carrying the current to a typical light bulb drifts at less than a tenth
+
+5
+00:00:19,889 --> 00:00:20,510
+of that.
+
+6
+00:00:20,600 --> 00:00:24,253
+At that pace, it would need hours just to travel one metre.
+
+7
+00:00:25,203 --> 00:00:29,404
+And yet the light comes on the instant you press the switch.
+
+8
+00:00:32,117 --> 00:00:34,291
+So what actually races down the wire?
+
+9
+00:00:34,381 --> 00:00:37,387
+The short answer is that it isn't the electrons.
+
+10
+00:00:37,477 --> 00:00:38,516
+It's the push.
+
+11
+00:00:38,866 --> 00:00:43,199
+By the end of this video, you'll know exactly what that means.
+
+12
+00:00:43,289 --> 00:00:48,364
+And you'll understand voltage, current and resistance, your electricity bill, and
+
+13
+00:00:48,214 --> 00:00:51,769
+why a bird can sit on a power line without getting hurt.
+
+14
+00:00:56,083 --> 00:00:58,065
+Start with a copper wire.
+
+15
+00:00:58,155 --> 00:01:03,651
+Copper atoms hold most of their electrons tightly, but each atom lets about one go.
+
+16
+00:01:03,741 --> 00:01:07,050
+Those free electrons roam through the metal like a gas.
+
+17
+00:01:07,401 --> 00:01:09,353
+And they're not sitting still.
+
+18
+00:01:09,443 --> 00:01:14,198
+Even in a wire that's switched off, they zip around at more than a thousand
+
+19
+00:01:14,048 --> 00:01:17,451
+kilometres per second, bouncing in random directions.
+
+20
+00:01:17,801 --> 00:01:22,176
+Because every direction is equally likely, on average they go nowhere.
+
+21
+00:01:22,266 --> 00:01:23,653
+No current flows.
+
+22
+00:01:24,950 --> 00:01:26,427
+Now connect a battery.
+
+23
+00:01:26,517 --> 00:01:30,165
+It gives every free electron a gentle shove the same way.
+
+24
+00:01:30,255 --> 00:01:35,429
+They still zip about wildly, but now the whole crowd slowly drifts along the wire.
+
+25
+00:01:36,779 --> 00:01:39,429
+That slow drift is the electric current.
+
+26
+00:01:39,519 --> 00:01:41,361
+The random speed is enormous.
+
+27
+00:01:41,451 --> 00:01:44,136
+The drift on top of it is tiny.
+
+28
+00:01:44,226 --> 00:01:45,379
+That's the snail.
+
+29
+00:01:45,729 --> 00:01:50,810
+Picture a crowded hall where everyone is darting about at random, while the whole
+
+30
+00:01:50,660 --> 00:01:53,489
+crowd shuffles very slowly towards one exit.
+
+31
+00:01:53,579 --> 00:01:55,052
+The darting is fast.
+
+32
+00:01:55,142 --> 00:01:56,725
+The shuffle is the current.
+
+33
+00:02:01,017 --> 00:02:05,849
+To picture the rest, think of water flowing round a loop of pipe.
+
+34
+00:02:05,939 --> 00:02:09,966
+The current is like the flow: how much passes a point each second.
+
+35
+00:02:10,316 --> 00:02:12,060
+Current is measured in amps.
+
+36
+00:02:12,150 --> 00:02:17,556
+One amp means about six billion billion electrons passing a point every second.
+
+37
+00:02:17,646 --> 00:02:19,279
+Each one is slow.
+
+38
+00:02:19,369 --> 00:02:22,245
+There are just a staggering number of them.
+
+39
+00:02:23,095 --> 00:02:25,588
+Voltage is like the pressure from a pump.
+
+40
+00:02:25,678 --> 00:02:26,717
+It's the push.
+
+41
+00:02:26,807 --> 00:02:30,932
+More exactly, it's how much energy each bit of charge picks up.
+
+42
+00:02:31,022 --> 00:02:33,750
+A battery is a pump for charge.
+
+43
+00:02:34,100 --> 00:02:38,429
+Resistance is like a narrow section of pipe that squeezes the flow.
+
+44
+00:02:38,519 --> 00:02:43,699
+In a wire, it's atoms getting in the way, and all that bumping turns energy into
+
+45
+00:02:43,549 --> 00:02:44,014
+heat.
+
+46
+00:02:45,317 --> 00:02:48,691
+Put the three together and you get Ohm's law.
+
+47
+00:02:48,781 --> 00:02:50,312
+V equals I R.
+
+48
+00:02:50,402 --> 00:02:53,134
+Voltage equals current times resistance.
+
+49
+00:02:53,484 --> 00:02:57,792
+Say a small circuit has 3 volts across a 15 ohm resistor.
+
+50
+00:02:57,882 --> 00:03:02,434
+The current is 3 divided by 15, which is 0.2 amps.
+
+51
+00:03:03,384 --> 00:03:06,372
+Double the push, and you double the flow.
+
+52
+00:03:06,462 --> 00:03:09,123
+Double the squeeze, and you halve it.
+
+53
+00:03:09,213 --> 00:03:10,894
+That's all Ohm's law says.
+
+54
+00:03:15,783 --> 00:03:20,666
+The water picture is useful, but it breaks in three places, and each break teaches
+
+55
+00:03:20,516 --> 00:03:21,474
+you something.
+
+56
+00:03:21,824 --> 00:03:25,253
+First, cut a water pipe and water pours out.
+
+57
+00:03:25,343 --> 00:03:27,315
+Cut a wire and nothing spills.
+
+58
+00:03:27,405 --> 00:03:28,880
+The current just stops.
+
+59
+00:03:28,970 --> 00:03:34,143
+Electricity needs a complete loop, a circuit, all the way back to where it started.
+
+60
+00:03:35,093 --> 00:03:38,764
+Second, the arrows on circuit diagrams point the wrong way.
+
+61
+00:03:38,854 --> 00:03:44,135
+Benjamin Franklin picked the names positive and negative in the 1740s.
+
+62
+00:03:44,225 --> 00:03:49,602
+The electron was only discovered in 1897, and it turned out to be negative.
+
+63
+00:03:49,692 --> 00:03:52,949
+So electrons actually flow from minus to plus.
+
+64
+00:03:54,250 --> 00:03:58,251
+The third break is the big one, and it answers our opening question.
+
+65
+00:03:58,341 --> 00:04:01,395
+If electrons crawl, why is the light instant?
+
+66
+00:04:01,745 --> 00:04:06,948
+Because the wire is already full of electrons, all the way round the loop, including
+
+67
+00:04:06,798 --> 00:04:07,910
+inside the bulb.
+
+68
+00:04:07,000 --> 00:04:13,476
+When you close the switch, you don't send electrons from the switch to the bulb.
+
+69
+00:04:13,826 --> 00:04:15,721
+You switch on a push.
+
+70
+00:04:15,811 --> 00:04:20,582
+An electric field spreads round the circuit at a large fraction of the speed of
+
+71
+00:04:20,432 --> 00:04:24,209
+light, and electrons everywhere start drifting almost at once.
+
+72
+00:04:24,299 --> 00:04:28,291
+The ones already in the bulb get to work straight away.
+
+73
+00:04:30,041 --> 00:04:33,252
+So the signal is fast, and the electrons are slow.
+
+74
+00:04:33,342 --> 00:04:37,386
+In fact, the energy mostly doesn't travel inside the metal at all.
+
+75
+00:04:37,476 --> 00:04:41,502
+It flows through the electric and magnetic fields around the wires.
+
+76
+00:04:41,592 --> 00:04:43,191
+The wires just guide it.
+
+77
+00:04:47,483 --> 00:04:48,565
+Here's a puzzle.
+
+78
+00:04:48,655 --> 00:04:51,571
+You have one battery and two identical bulbs.
+
+79
+00:04:51,661 --> 00:04:56,090
+You can wire them one after the other, or side by side.
+
+80
+00:04:56,180 --> 00:04:57,726
+Which way glows brighter?
+
+81
+00:04:58,876 --> 00:05:01,160
+One after the other is called series.
+
+82
+00:05:01,250 --> 00:05:06,325
+There's only one path, so the current has to push through both bulbs, and each one
+
+83
+00:05:06,175 --> 00:05:07,946
+gets only half the voltage.
+
+84
+00:05:08,036 --> 00:05:09,380
+Both glow dimly.
+
+85
+00:05:09,730 --> 00:05:11,868
+Side by side is called parallel.
+
+86
+00:05:11,958 --> 00:05:15,928
+Each bulb gets its own path, and the full voltage of the battery.
+
+87
+00:05:16,018 --> 00:05:17,845
+Both glow at full brightness.
+
+88
+00:05:19,750 --> 00:05:21,152
+But nothing is free.
+
+89
+00:05:21,242 --> 00:05:26,521
+In parallel, the battery has to drive current through both bulbs at once, twice as
+
+90
+00:05:26,371 --> 00:05:29,336
+much as for one bulb, so it runs down faster.
+
+91
+00:05:29,686 --> 00:05:32,902
+Unscrew one bulb in series, and the loop is broken.
+
+92
+00:05:32,992 --> 00:05:34,140
+Both go out.
+
+93
+00:05:34,230 --> 00:05:37,261
+Unscrew one in parallel, and the other stays lit.
+
+94
+00:05:38,211 --> 00:05:41,394
+That's why your home is wired in parallel.
+
+95
+00:05:41,484 --> 00:05:46,473
+Every socket gets the full voltage, and every appliance switches on and off by
+
+96
+00:05:46,323 --> 00:05:46,907
+itself.
+
+97
+00:05:46,997 --> 00:05:52,013
+But each one you add pulls more current through the same supply wire.
+
+98
+00:05:52,103 --> 00:05:55,120
+That's why overloading one socket is dangerous.
+
+99
+00:05:59,417 --> 00:06:03,376
+Power is how fast energy is used, and it's measured in watts.
+
+100
+00:06:03,466 --> 00:06:06,479
+One watt is one joule of energy every second.
+
+101
+00:06:06,829 --> 00:06:10,092
+For electricity, power is voltage times current.
+
+102
+00:06:10,182 --> 00:06:14,608
+A phone charger that gives 5 volts at 2 amps delivers 10 watts.
+
+103
+00:06:15,758 --> 00:06:19,012
+Power tells you how hard something is working right now.
+
+104
+00:06:19,102 --> 00:06:23,220
+The energy it uses is power multiplied by how long it runs.
+
+105
+00:06:23,310 --> 00:06:26,819
+Hold on to that, because that's exactly what your bill counts.
+
+106
+00:06:28,117 --> 00:06:29,940
+Your bill doesn't count watts.
+
+107
+00:06:30,030 --> 00:06:33,342
+It counts kilowatt-hours, often just called units.
+
+108
+00:06:33,432 --> 00:06:37,257
+One kilowatt-hour is a thousand watts, used for one hour.
+
+109
+00:06:37,608 --> 00:06:45,180
+A 10 watt LED bulb, left on for 100 hours, uses 10 times 100, which is 1,000
+
+110
+00:06:45,030 --> 00:06:46,255
+watt-hours.
+
+111
+00:06:46,345 --> 00:06:47,555
+That's one unit.
+
+112
+00:06:48,505 --> 00:06:53,225
+A 2,000 watt heater uses that same one unit in just half an hour.
+
+113
+00:06:54,375 --> 00:06:57,076
+So the bill is power times time.
+
+114
+00:06:57,166 --> 00:07:02,050
+Things that make heat, like heaters, irons and water heaters, draw big power.
+
+115
+00:07:02,140 --> 00:07:05,750
+Leave them on for long, and they rule your bill.
+
+116
+00:07:05,840 --> 00:07:09,824
+Multiply the units by your price per unit, and that's what you pay.
+
+117
+00:07:14,117 --> 00:07:16,802
+A battery gives direct current, or DC.
+
+118
+00:07:16,892 --> 00:07:22,010
+The push is always the same way, so the electrons drift steadily in one direction.
+
+119
+00:07:22,360 --> 00:07:25,727
+The socket in your wall gives alternating current, AC.
+
+120
+00:07:25,817 --> 00:07:31,444
+The push flips direction 50 times a second in most of the world, and 60 times in
+
+121
+00:07:31,294 --> 00:07:33,977
+North America and a few other places.
+
+122
+00:07:34,327 --> 00:07:38,461
+So in the wiring of your home, electrons don't really travel anywhere.
+
+123
+00:07:38,551 --> 00:07:44,672
+They jiggle back and forth by a tiny fraction of a millimetre, far less than the
+
+124
+00:07:44,522 --> 00:07:45,867
+width of a hair.
+
+125
+00:07:45,957 --> 00:07:49,495
+The electrons from the power station never reach your house.
+
+126
+00:07:49,585 --> 00:07:51,112
+Only the energy does.
+
+127
+00:07:52,062 --> 00:07:53,026
+Why AC?
+
+128
+00:07:53,116 --> 00:07:56,921
+Because transformers can easily step its voltage up and down.
+
+129
+00:07:57,011 --> 00:08:03,111
+In the 1880s, Thomas Edison backed DC, while George Westinghouse, using Nikola
+
+130
+00:08:02,961 --> 00:08:05,171
+Tesla's designs, backed AC.
+
+131
+00:08:05,261 --> 00:08:06,910
+AC won the power grid.
+
+132
+00:08:08,217 --> 00:08:10,405
+Which brings us to the bird.
+
+133
+00:08:10,495 --> 00:08:13,175
+A power line can carry thousands of volts.
+
+134
+00:08:13,265 --> 00:08:16,911
+So how can a bird sit on it, perfectly calm?
+
+135
+00:08:17,261 --> 00:08:20,926
+Because current only flows when there's a difference in voltage.
+
+136
+00:08:21,016 --> 00:08:26,193
+Both of the bird's feet are on the same wire, at almost exactly the same voltage.
+
+137
+00:08:26,283 --> 00:08:30,804
+There's almost no push across the bird, so almost no current goes through it.
+
+138
+00:08:31,754 --> 00:08:36,585
+The current has a far easier path anyway, straight along the thick metal wire.
+
+139
+00:08:36,935 --> 00:08:42,299
+The danger comes when something touches two different voltages at once, like a wire
+
+140
+00:08:42,149 --> 00:08:44,561
+and the pole, or two wires together.
+
+141
+00:08:44,651 --> 00:08:48,780
+That's how large birds with wide wings get killed on power poles.
+
+142
+00:08:48,870 --> 00:08:52,694
+And it's why you should never go near a fallen line.
+
+143
+00:08:54,583 --> 00:08:57,216
+So here's how electricity actually works.
+
+144
+00:08:57,306 --> 00:08:59,474
+A wire is full of free electrons.
+
+145
+00:08:59,564 --> 00:09:03,288
+A battery or a power station gives them a push, the voltage.
+
+146
+00:09:03,378 --> 00:09:07,130
+They drift, slower than a snail, and that drift is the current.
+
+147
+00:09:07,220 --> 00:09:11,526
+Resistance squeezes it, and turns some of the energy into heat and light.
+
+148
+00:09:11,876 --> 00:09:16,603
+When you flick a switch, nothing races from the switch to the bulb.
+
+149
+00:09:16,693 --> 00:09:22,704
+The push spreads round the loop at a large fraction of the speed of light, and the
+
+150
+00:09:22,554 --> 00:09:25,705
+electrons already in the bulb get to work.
+
+151
+00:09:25,795 --> 00:09:30,077
+That's why the light is instant, even though every electron is crawling.
+
+152
+00:09:31,227 --> 00:09:36,410
+If you want the whole of physics built up like this, from motion to atoms, watch All
+
+153
+00:09:36,260 --> 00:09:38,627
+of High School Physics in 22 Minutes.
+
+154
+00:09:38,717 --> 00:09:40,411
+It's on this channel.
