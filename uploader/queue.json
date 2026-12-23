@@ -296,6 +296,228 @@
     "shorts"
    ],
    "publish_at": "2026-12-31T05:00:00+05:00"
+  },
+  {
+   "id": "video02",
+   "file": "v02.mp4",
+   "thumbnail": "v02-thumb.png",
+   "captions": "v02.srt",
+   "title": "Why Heavy Things Don't Fall Faster",
+   "description": "Why don't heavy things fall faster? A bowling ball and a tennis ball hit the floor together, and for 2,000 years almost everyone thought that was impossible. Here's the whole story: Aristotle's mistake, Galileo's trap, the one line of algebra where mass cancels, why a feather still loses in air, and why falling feels exactly like floating.\n\n0:00 The question everyone gets wrong\n0:39 The obvious answer\n1:26 Galileo's trap\n3:14 Newton's cancellation\n5:19 So why does the feather lose?\n7:19 Falling is floating\n\nAll of High School Physics in 22 Minutes: https://youtu.be/fTVB6p7luDU\n\nClear as Pi: math and physics, finally explained with pictures. The narration uses an AI voice; every drawing is made in code.\n\n#physics #gravity #learnphysics",
+   "tags": [
+    "why heavy things dont fall faster",
+    "do heavy objects fall faster",
+    "galileo falling objects",
+    "free fall",
+    "acceleration due to gravity",
+    "newton second law",
+    "air resistance",
+    "terminal velocity",
+    "hammer and feather",
+    "apollo 15",
+    "weightlessness",
+    "equivalence principle",
+    "physics explained",
+    "high school physics"
+   ],
+   "publish_at": "2026-12-25T19:00:00+05:00"
+  },
+  {
+   "id": "video03",
+   "file": "v03.mp4",
+   "thumbnail": "v03-thumb.png",
+   "captions": "v03.srt",
+   "title": "All of Algebra, Finally Explained",
+   "description": "All of school algebra in one video, from the very first letter to the quadratic formula, built up one picture at a time. Letters are boxes, an equation is a balance, brackets are rectangles, and every rule becomes a line or a curve you can see, with worked examples you can check yourself.\n\n0:00 A puzzle you can already solve\n0:47 Letters are boxes\n1:44 The balance\n3:43 Brackets are rectangles\n4:44 When the scale tips\n5:45 Straight lines\n6:49 Two clues, one answer\n7:45 Quadratics\n\nAll of High School Physics in 22 Minutes: https://youtu.be/fTVB6p7luDU\n\nClear as Pi: math and physics, finally explained with pictures. The narration uses an AI voice; every drawing is made in code.\n\n#algebra #maths #learnmath",
+   "tags": [
+    "algebra",
+    "algebra explained",
+    "algebra for beginners",
+    "learn algebra",
+    "how to solve equations",
+    "solving linear equations",
+    "expanding brackets",
+    "inequalities",
+    "y = mx + c",
+    "gradient and y intercept",
+    "simultaneous equations",
+    "quadratic equations",
+    "factorising quadratics",
+    "quadratic formula",
+    "gcse maths algebra"
+   ],
+   "publish_at": "2026-12-26T19:00:00+05:00"
+  },
+  {
+   "id": "video04",
+   "file": "v04.mp4",
+   "thumbnail": "v04-thumb.png",
+   "captions": "v04.srt",
+   "title": "10 Physics Questions Almost Everyone Gets Wrong",
+   "description": "Ten physics questions about everyday things, from a swinging pendulum and a glass of ice water to the Moon's phases and a helium balloon in a car. Each one gets three choices and three seconds to guess, then the answer and the reason, drawn step by step. Keep count and see how many you get right.\n\n0:00 Ten questions: keep score\n0:32 Does a heavier pendulum swing faster?\n1:25 Which spoon is colder?\n2:15 A ball at the top of its throw\n3:07 A ball leaves a curved tube\n4:01 Bullet fired or bullet dropped?\n4:56 Melting ice in a full glass\n5:47 Why is summer hot?\n6:46 What makes the Moon's phases?\n7:44 What holds a plane up?\n8:43 A helium balloon in a car\n\nAll of High School Physics in 22 Minutes: https://youtu.be/fTVB6p7luDU\n\nClear as Pi: math and physics, finally explained with pictures. The narration uses an AI voice; every drawing is made in code.\n\n#physics #physicsquiz #learnphysics",
+   "tags": [
+    "physics quiz",
+    "physics questions",
+    "physics misconceptions",
+    "helium balloon in car",
+    "ice cube melting full glass",
+    "why is summer hot",
+    "moon phases explained",
+    "how do planes fly",
+    "bullet fired and dropped at the same time",
+    "pendulum period mass",
+    "acceleration at the top of a throw",
+    "why metal feels colder than wood",
+    "newton's first law",
+    "physics explained",
+    "learn physics"
+   ],
+   "publish_at": "2026-12-27T19:00:00+05:00"
+  },
+  {
+   "id": "video05",
+   "file": "v05.mp4",
+   "thumbnail": "v05-thumb.png",
+   "captions": "v05.srt",
+   "title": "Calculus Finally Makes Sense, With Pictures",
+   "description": "Calculus finally makes sense when you look at pictures instead of symbols. A car's two dials, the speedometer and the trip meter, hold the whole idea: the derivative is a slope (zoom in until a curve looks straight), the integral is an area (add up thin strips), and the fundamental theorem says each one undoes the other.\n\n0:00 Two dials in your car\n0:54 Average or instant?\n2:25 Zoom until it's straight\n3:47 The slope machine\n5:37 Area from thin strips\n7:23 Two opposites\n\nAll of High School Physics in 22 Minutes: https://youtu.be/fTVB6p7luDU\n\nClear as Pi: math and physics, finally explained with pictures. The narration uses an AI voice; every drawing is made in code.\n\n#calculus #maths #learnmath",
+   "tags": [
+    "calculus explained",
+    "what is calculus",
+    "calculus for beginners",
+    "derivatives explained",
+    "integrals explained",
+    "derivative of x squared",
+    "fundamental theorem of calculus",
+    "limits explained",
+    "area under a curve",
+    "slope of a curve",
+    "visual calculus",
+    "calculus visualized",
+    "intro to calculus",
+    "high school math",
+    "Newton and Leibniz"
+   ],
+   "publish_at": "2026-12-28T19:00:00+05:00"
+  },
+  {
+   "id": "video06",
+   "file": "v06.mp4",
+   "thumbnail": "v06-thumb.png",
+   "captions": "v06.srt",
+   "title": "How Electricity Actually Works",
+   "description": "Electrons in a wire carrying a light bulb's current drift slower than a snail, yet the light comes on the moment you flip the switch. This video builds up how electricity really works: free electrons, voltage, current and resistance, why the light is instant, series and parallel circuits, watts and kilowatt-hours on your bill, AC and DC, and why a bird can sit on a power line safely.\n\n0:00 Slower than a snail\n0:52 A wire full of electrons\n1:57 Push, flow and squeeze\n3:12 Where the water picture breaks\n4:43 Series or parallel?\n5:55 Watts and your bill\n7:10 AC, DC and the bird\n\nAll of High School Physics in 22 Minutes: https://youtu.be/fTVB6p7luDU\n\nClear as Pi: math and physics, finally explained with pictures. The narration uses an AI voice; every drawing is made in code.\n\n#physics #electricity #science",
+   "tags": [
+    "how electricity works",
+    "electricity explained",
+    "how does electricity work",
+    "voltage current resistance",
+    "ohm's law explained",
+    "drift velocity",
+    "why is light instant when you flip a switch",
+    "series and parallel circuits",
+    "kilowatt hour explained",
+    "electricity bill units",
+    "AC vs DC",
+    "why birds don't get shocked on power lines",
+    "physics explained",
+    "electric current explained"
+   ],
+   "publish_at": "2026-12-29T19:00:00+05:00"
+  },
+  {
+   "id": "video07",
+   "file": "v07.mp4",
+   "thumbnail": "v07-thumb.png",
+   "captions": "v07.srt",
+   "title": "The 10 Most Important Numbers in Maths",
+   "description": "Which numbers does maths truly depend on? Here are the ten most important, ranked by one test: if the number vanished tomorrow, how badly would maths break? From the golden ratio (and the myths about it) to the square root of two, i, e, pi, one and zero, each with one picture that makes it click, and a finale where five of them meet in Euler's identity.\n\n0:00 The test: what if it vanished?\n0:23 #10: The golden ratio\n1:25 #9: Two\n2:02 #8: Root two\n3:22 #7: Infinity\n4:13 #6: Minus one\n5:07 #5: The number i\n5:58 #4: The number e\n6:58 #3: Pi\n7:50 #2: One\n8:33 #1: Zero\n9:32 Finale: one equation\n\nAll of High School Physics in 22 Minutes: https://youtu.be/fTVB6p7luDU\n\nClear as Pi: math and physics, finally explained with pictures. The narration uses an AI voice; every drawing is made in code.\n\n#maths #math #eulersidentity",
+   "tags": [
+    "most important numbers in math",
+    "important numbers in maths",
+    "famous numbers",
+    "euler's identity",
+    "euler formula",
+    "golden ratio",
+    "golden ratio myths",
+    "square root of 2 irrational proof",
+    "what is e",
+    "imaginary numbers explained",
+    "why pi",
+    "history of zero",
+    "invention of zero",
+    "math explained",
+    "maths for beginners"
+   ],
+   "publish_at": "2026-12-30T19:00:00+05:00"
+  },
+  {
+   "id": "video08",
+   "file": "v08.mp4",
+   "thumbnail": "v08-thumb.png",
+   "captions": "v08.srt",
+   "title": "How Big Is the Universe, Really?",
+   "description": "How big is the universe, really? We zoom out from one person to the edge of everything we can see, about 27 steps of ten, with scale models you can picture: the Sun as a grapefruit and the Milky Way as a dinner plate. And we answer the puzzle: how can we see things 46 billion light-years away in a universe only 13.8 billion years old?\n\n0:00 From you to the edge\n0:52 Earth and its Moon\n1:52 Measuring with light\n3:42 Stars and our galaxy\n5:09 A universe of galaxies\n6:57 The edge of what we can see\n\nAll of High School Physics in 22 Minutes: https://youtu.be/fTVB6p7luDU\n\nClear as Pi: math and physics, finally explained with pictures. The narration uses an AI voice; every drawing is made in code.\n\n#space #universe #physics",
+   "tags": [
+    "how big is the universe",
+    "size of the universe",
+    "observable universe",
+    "how big is the observable universe",
+    "scale of the universe",
+    "universe size comparison",
+    "what is a light year",
+    "nearest star to the sun",
+    "proxima centauri",
+    "how big is the milky way",
+    "andromeda galaxy distance",
+    "cosmic web",
+    "laniakea supercluster",
+    "expansion of the universe",
+    "93 billion light years"
+   ],
+   "publish_at": "2026-12-31T19:00:00+05:00"
+  },
+  {
+   "id": "video08-short1",
+   "file": "v08-s1.mp4",
+   "title": "If the Sun Were a Grapefruit, Where Is Everything Else? #space",
+   "description": "Shrink the Sun to a 14 cm grapefruit and the Earth becomes a grain of sand 15 metres away. Neptune is 450 metres out, and Voyager 1 is 2.6 kilometres away. Almost everything in between is empty.\n\nFull video: {url:video08}\n\nClear as Pi: math and physics, finally explained with pictures. Narration uses an AI voice.\n\n#space #solarsystem #physics #shorts",
+   "tags": [
+    "space",
+    "universe",
+    "physics",
+    "astronomy",
+    "shorts"
+   ],
+   "publish_at": "2026-12-31T21:00:00+05:00"
+  },
+  {
+   "id": "video08-short2",
+   "file": "v08-s2.mp4",
+   "title": "How Can We See 46 Billion Light-Years Away? #physics",
+   "description": "The universe is 13.8 billion years old, yet the oldest light we see came from matter that is now about 46 billion light-years away. The reason: space kept stretching while the light was travelling.\n\nFull video: {url:video08}\n\nClear as Pi: math and physics, finally explained with pictures. Narration uses an AI voice.\n\n#physics #universe #space #shorts",
+   "tags": [
+    "space",
+    "universe",
+    "physics",
+    "astronomy",
+    "shorts"
+   ],
+   "publish_at": "2027-01-01T01:00:00+05:00"
+  },
+  {
+   "id": "video08-short3",
+   "file": "v08-s3.mp4",
+   "title": "Stars Are Lonely. Galaxies Live in Crowds. #space",
+   "description": "Shrink the Milky Way to a dinner plate and Andromeda is another plate just 6 metres away. Stars sit tens of millions of their own widths apart; galaxies only about 25.\n\nFull video: {url:video08}\n\nClear as Pi: math and physics, finally explained with pictures. Narration uses an AI voice.\n\n#space #galaxy #astronomy #shorts",
+   "tags": [
+    "space",
+    "universe",
+    "physics",
+    "astronomy",
+    "shorts"
+   ],
+   "publish_at": "2027-01-01T05:00:00+05:00"
   }
  ]
 }
