@@ -6,7 +6,54 @@
    "at": "2026-12-23T08:20:00+00:00",
    "via": "windsor",
    "thumbnail": "done",
-   "captions": "pending"
+   "captions": "done"
+  },
+  "short01": {
+   "video_id": "W1nlQObzSOk",
+   "publish_at": "2026-12-24T21:00:00+05:00",
+   "at": "2026-12-23T08:44:00.926039+00:00"
+  },
+  "short02": {
+   "video_id": "knd3UTQ5u-E",
+   "publish_at": "2026-12-25T01:00:00+05:00",
+   "at": "2026-12-23T08:44:00.926039+00:00"
+  },
+  "short03": {
+   "video_id": "6q0nfgQt1Qk",
+   "publish_at": "2026-12-25T05:00:00+05:00",
+   "at": "2026-12-23T08:44:00.926039+00:00"
+  },
+  "short04": {
+   "video_id": "i9lgjlfR2JU",
+   "publish_at": "2026-12-25T21:00:00+05:00",
+   "at": "2026-12-23T08:44:00.926039+00:00"
+  },
+  "short05": {
+   "video_id": "f6K_QqmrgdY",
+   "publish_at": "2026-12-26T01:00:00+05:00",
+   "at": "2026-12-23T08:44:00.926039+00:00"
+  },
+  "short06": {
+   "video_id": "YAHZ4TnvGeU",
+   "publish_at": "2026-12-26T05:00:00+05:00",
+   "at": "2026-12-23T08:44:00.926039+00:00"
+  },
+  "video03": {
+   "video_id": "iQjiQtDSzus",
+   "publish_at": "2026-12-26T19:00:00+05:00",
+   "at": "2026-12-23T08:44:00.926039+00:00",
+   "thumbnail": "done",
+   "captions": "done"
+  },
+  "short07": {
+   "video_id": "hdPfjdS3tfY",
+   "publish_at": "2026-12-26T21:00:00+05:00",
+   "at": "2026-12-23T08:44:00.926039+00:00"
   }
+ },
+ "quota": {
+  "day": "2026-12-23",
+  "units": 860,
+  "uploads": 8
  }
 }
