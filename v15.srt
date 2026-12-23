@@ -1,0 +1,727 @@
+1
+00:00:00,550 --> 00:00:04,359
+Logarithms, explained with pictures, starting with a puzzle.
+
+2
+00:00:04,449 --> 00:00:10,299
+Take a sheet of paper a tenth of a millimetre thick, and fold it in half.
+
+3
+00:00:10,389 --> 00:00:11,974
+Now it's twice as thick.
+
+4
+00:00:12,324 --> 00:00:14,663
+Fold it again, and again, and again.
+
+5
+00:00:14,753 --> 00:00:21,210
+How many folds until the stack reaches the Moon, about 384,000 kilometres away?
+
+6
+00:00:21,300 --> 00:00:22,296
+A thousand?
+
+7
+00:00:22,386 --> 00:00:23,279
+A million?
+
+8
+00:00:23,629 --> 00:00:24,865
+Just 42.
+
+9
+00:00:24,955 --> 00:00:28,975
+And the tool that finds that answer in one step is the logarithm.
+
+10
+00:00:30,883 --> 00:00:35,411
+Logarithms have a reputation as the scary button on the calculator.
+
+11
+00:00:35,501 --> 00:00:38,607
+But the idea behind them is simple enough to draw.
+
+12
+00:00:38,697 --> 00:00:41,861
+A logarithm counts how many times you multiply.
+
+13
+00:00:42,211 --> 00:00:47,329
+By the end of this video, you'll see how that one idea turns multiplying into
+
+14
+00:00:47,179 --> 00:00:52,489
+adding, why it powered the slide rule for over three centuries, and how it hides
+
+15
+00:00:52,339 --> 00:00:56,424
+inside the way we measure sound, earthquakes and lemon juice.
+
+16
+00:01:00,717 --> 00:01:02,242
+Let's watch the folds.
+
+17
+00:01:02,332 --> 00:01:04,218
+After one fold, two layers.
+
+18
+00:01:04,308 --> 00:01:05,853
+After two folds, four.
+
+19
+00:01:05,943 --> 00:01:07,234
+After three, eight.
+
+20
+00:01:07,324 --> 00:01:10,311
+Every fold multiplies the thickness by two.
+
+21
+00:01:10,661 --> 00:01:15,431
+Ten folds gives 1,024 layers, about ten centimetres.
+
+22
+00:01:15,521 --> 00:01:18,044
+Twenty folds, about a hundred metres.
+
+23
+00:01:18,134 --> 00:01:22,170
+Thirty folds, over a hundred kilometres, past the edge of space.
+
+24
+00:01:22,520 --> 00:01:23,848
+Notice the pattern.
+
+25
+00:01:23,938 --> 00:01:27,701
+Every ten folds multiplies the height by about a thousand.
+
+26
+00:01:27,791 --> 00:01:31,183
+That's why the Moon arrives so soon, at fold 42.
+
+27
+00:01:31,273 --> 00:01:34,431
+Of course, no real sheet folds that many times.
+
+28
+00:01:34,521 --> 00:01:37,017
+This is a thought experiment about doubling.
+
+29
+00:01:38,317 --> 00:01:41,074
+Here's the question a logarithm answers.
+
+30
+00:01:41,164 --> 00:01:42,195
+Start at one.
+
+31
+00:01:42,285 --> 00:01:46,220
+How many times do you multiply by two to reach eight?
+
+32
+00:01:46,310 --> 00:01:47,534
+Two, four, eight.
+
+33
+00:01:47,624 --> 00:01:48,669
+Three times.
+
+34
+00:01:49,019 --> 00:01:52,824
+We write that as log base two of eight equals three.
+
+35
+00:01:52,914 --> 00:01:55,525
+The base is the number you multiply by.
+
+36
+00:01:55,615 --> 00:01:57,562
+The answer is how many times.
+
+37
+00:01:57,912 --> 00:01:59,957
+Base ten is just as friendly.
+
+38
+00:02:00,047 --> 00:02:02,080
+Ten, a hundred, a thousand.
+
+39
+00:02:02,170 --> 00:02:05,278
+Log base ten of a thousand is three.
+
+40
+00:02:05,368 --> 00:02:06,908
+It's counting the zeros.
+
+41
+00:02:07,258 --> 00:02:11,066
+And how many doublings does it take to reach a million?
+
+42
+00:02:11,156 --> 00:02:12,024
+Twenty.
+
+43
+00:02:12,114 --> 00:02:15,887
+Because two to the twenty is just over a million.
+
+44
+00:02:20,183 --> 00:02:24,621
+A power and a logarithm are the same fact, read in two directions.
+
+45
+00:02:24,711 --> 00:02:27,329
+Two to the fifth is thirty two.
+
+46
+00:02:27,419 --> 00:02:28,463
+That's a power.
+
+47
+00:02:28,553 --> 00:02:32,154
+You know how many times, and you want the result.
+
+48
+00:02:32,504 --> 00:02:34,535
+The logarithm flips the question.
+
+49
+00:02:34,625 --> 00:02:36,875
+Two to the what is thirty two?
+
+50
+00:02:36,965 --> 00:02:37,764
+Five.
+
+51
+00:02:37,854 --> 00:02:41,498
+You know the result, and you want how many times.
+
+52
+00:02:41,848 --> 00:02:45,178
+It's the same relationship as adding and subtracting.
+
+53
+00:02:45,268 --> 00:02:47,140
+Subtraction undoes addition.
+
+54
+00:02:47,230 --> 00:02:49,312
+A logarithm undoes a power.
+
+55
+00:02:50,617 --> 00:02:53,469
+Draw it, and you can see the undoing.
+
+56
+00:02:53,559 --> 00:02:56,205
+Here's the curve of two to the x.
+
+57
+00:02:56,295 --> 00:02:58,609
+It starts slow, then shoots upward.
+
+58
+00:02:58,959 --> 00:03:04,230
+Now flip it over this diagonal line, so every point swaps its x and its y.
+
+59
+00:03:04,320 --> 00:03:07,556
+The flipped curve is log base two of x.
+
+60
+00:03:07,646 --> 00:03:12,122
+It climbs steeply at first, then slower and slower, but it never stops.
+
+61
+00:03:13,272 --> 00:03:16,497
+Look at what doubling does on this new curve.
+
+62
+00:03:16,587 --> 00:03:18,291
+Two, four, eight, sixteen.
+
+63
+00:03:18,381 --> 00:03:21,578
+Each doubling only lifts it by one step.
+
+64
+00:03:21,668 --> 00:03:26,221
+Going all the way from one to a million climbs only about twenty steps.
+
+65
+00:03:27,517 --> 00:03:29,993
+The answers don't have to be whole numbers.
+
+66
+00:03:30,083 --> 00:03:36,099
+Log base ten of 500 sits between two and three, because 500 sits between a hundred
+
+67
+00:03:35,949 --> 00:03:37,173
+and a thousand.
+
+68
+00:03:37,263 --> 00:03:38,895
+It's about 2.7.
+
+69
+00:03:39,245 --> 00:03:41,877
+Now we can solve the paper puzzle properly.
+
+70
+00:03:41,967 --> 00:03:46,840
+The distance to the Moon is about 3.8 million million sheets of paper.
+
+71
+00:03:46,930 --> 00:03:50,268
+Log base two of that is about 41.8.
+
+72
+00:03:50,618 --> 00:03:55,881
+So 41 folds falls short, at about two hundred and twenty thousand kilometres.
+
+73
+00:03:55,971 --> 00:03:59,397
+Fold 42 doubles that, and sails past the Moon.
+
+74
+00:04:03,683 --> 00:04:06,482
+Now for the trick that made logarithms famous.
+
+75
+00:04:06,572 --> 00:04:10,659
+Think of each multiplication by two as one hop along a line.
+
+76
+00:04:10,749 --> 00:04:12,619
+Eight is three hops from one.
+
+77
+00:04:12,709 --> 00:04:14,077
+Four is two hops.
+
+78
+00:04:14,427 --> 00:04:19,031
+To multiply eight by four, take eight's three hops, then four's two hops.
+
+79
+00:04:19,121 --> 00:04:23,632
+Three plus two is five hops, and you land on thirty two.
+
+80
+00:04:23,722 --> 00:04:26,232
+Eight times four is thirty two.
+
+81
+00:04:27,182 --> 00:04:28,538
+That's the first rule.
+
+82
+00:04:28,628 --> 00:04:32,327
+The log of a product is the sum of the logs.
+
+83
+00:04:32,417 --> 00:04:35,201
+Multiplying numbers becomes adding hops.
+
+84
+00:04:36,517 --> 00:04:38,350
+Dividing runs it backwards.
+
+85
+00:04:38,440 --> 00:04:40,548
+Thirty two divided by four.
+
+86
+00:04:40,638 --> 00:04:43,421
+Five hops, take away two hops, leaves three.
+
+87
+00:04:43,511 --> 00:04:44,248
+Eight.
+
+88
+00:04:44,598 --> 00:04:45,962
+And powers repeat.
+
+89
+00:04:46,052 --> 00:04:48,727
+Eight squared is eight's three hops, done twice.
+
+90
+00:04:48,817 --> 00:04:49,882
+Six hops.
+
+91
+00:04:49,972 --> 00:04:51,037
+Sixty four.
+
+92
+00:04:51,387 --> 00:04:54,005
+So the three rules are really one picture.
+
+93
+00:04:54,095 --> 00:04:56,358
+Multiply, and you add the hops.
+
+94
+00:04:56,448 --> 00:04:58,290
+Divide, and you subtract them.
+
+95
+00:04:58,380 --> 00:05:01,421
+Raise to a power, and you repeat them.
+
+96
+00:05:02,717 --> 00:05:08,730
+In 1614, the Scottish mathematician John Napier published the first tables of
+
+97
+00:05:08,580 --> 00:05:09,568
+logarithms.
+
+98
+00:05:09,658 --> 00:05:14,058
+Astronomers had to multiply long numbers by hand, over and over.
+
+99
+00:05:14,408 --> 00:05:20,319
+With a table, they looked up the two logs, added them, and looked the answer back
+
+100
+00:05:20,169 --> 00:05:20,533
+up.
+
+101
+00:05:20,623 --> 00:05:25,802
+Adding long numbers is much quicker, and much harder to get wrong, than multiplying
+
+102
+00:05:25,652 --> 00:05:26,105
+them.
+
+103
+00:05:26,455 --> 00:05:31,265
+Within a few years, Henry Briggs had reworked the tables into base ten, the
+
+104
+00:05:31,115 --> 00:05:33,502
+logarithms on your calculator today.
+
+105
+00:05:34,817 --> 00:05:37,853
+Here's how logarithms became a tool you could hold.
+
+106
+00:05:37,943 --> 00:05:42,816
+Mark a ruler so that each number sits at a distance equal to its logarithm.
+
+107
+00:05:42,906 --> 00:05:49,108
+One at the start, ten at the end, and two about thirty percent of the way along.
+
+108
+00:05:49,458 --> 00:05:52,426
+Put two of these rulers side by side.
+
+109
+00:05:52,516 --> 00:05:57,069
+Slide the top one along, until its one sits over the two.
+
+110
+00:05:57,159 --> 00:05:59,856
+Now find three on the top ruler.
+
+111
+00:05:59,946 --> 00:06:02,604
+Right below it, the bottom ruler reads six.
+
+112
+00:06:02,694 --> 00:06:06,278
+Sliding added the lengths, and adding logs multiplies.
+
+113
+00:06:07,228 --> 00:06:08,529
+That's a slide rule.
+
+114
+00:06:08,619 --> 00:06:14,284
+William Oughtred built one in the 1620s, and engineers carried them for more than
+
+115
+00:06:14,134 --> 00:06:18,983
+three hundred years, until pocket calculators took over in the 1970s.
+
+116
+00:06:23,283 --> 00:06:26,548
+Logarithms also give us a different kind of ruler.
+
+117
+00:06:26,638 --> 00:06:30,034
+On an ordinary scale, each step adds the same amount.
+
+118
+00:06:30,124 --> 00:06:31,543
+One, two, three, four.
+
+119
+00:06:31,893 --> 00:06:35,728
+On a log scale, each step multiplies by the same amount.
+
+120
+00:06:35,818 --> 00:06:39,307
+One, ten, a hundred, a thousand, all equally spaced.
+
+121
+00:06:39,397 --> 00:06:42,181
+Three everyday scales work exactly like this.
+
+122
+00:06:43,483 --> 00:06:44,575
+First, sound.
+
+123
+00:06:44,665 --> 00:06:47,947
+Decibels measure sound intensity on a log scale.
+
+124
+00:06:48,037 --> 00:06:51,473
+Every ten decibels means ten times the intensity.
+
+125
+00:06:51,823 --> 00:06:54,417
+A quiet room is around thirty decibels.
+
+126
+00:06:54,507 --> 00:06:57,180
+Normal conversation is around sixty.
+
+127
+00:06:57,270 --> 00:07:01,031
+That's thirty decibels more, so ten times ten times ten.
+
+128
+00:07:01,121 --> 00:07:03,528
+A thousand times the sound intensity.
+
+129
+00:07:03,878 --> 00:07:06,904
+But it doesn't sound a thousand times louder.
+
+130
+00:07:06,994 --> 00:07:10,538
+Your hearing works roughly on a log scale too.
+
+131
+00:07:10,628 --> 00:07:14,928
+As a rule of thumb, ten decibels more sounds about twice as loud.
+
+132
+00:07:16,217 --> 00:07:19,018
+Earthquake magnitude is a logarithm too.
+
+133
+00:07:19,108 --> 00:07:25,153
+Charles Richter's original scale, from 1935, was built so that one step up meant ten
+
+134
+00:07:25,003 --> 00:07:27,820
+times bigger wiggles on a seismograph.
+
+135
+00:07:28,170 --> 00:07:33,515
+Today, scientists use the moment magnitude scale, which was built to match Richter's
+
+136
+00:07:33,365 --> 00:07:34,010
+numbers.
+
+137
+00:07:34,100 --> 00:07:35,875
+The useful fact is energy.
+
+138
+00:07:35,965 --> 00:07:40,050
+Each whole step up releases about thirty two times more energy.
+
+139
+00:07:40,400 --> 00:07:44,814
+So a magnitude seven is not a little worse than a magnitude five.
+
+140
+00:07:44,904 --> 00:07:48,111
+Two steps is thirty two times thirty two.
+
+141
+00:07:48,201 --> 00:07:50,288
+About a thousand times the energy.
+
+142
+00:07:52,183 --> 00:07:53,472
+Third, acids.
+
+143
+00:07:53,562 --> 00:07:57,879
+The pH scale counts hydrogen ions, and it runs backwards.
+
+144
+00:07:57,969 --> 00:08:03,061
+Each step down means ten times more hydrogen ions, and a more acidic liquid.
+
+145
+00:08:03,411 --> 00:08:05,233
+Pure water is pH seven.
+
+146
+00:08:05,323 --> 00:08:07,647
+Lemon juice is about pH two.
+
+147
+00:08:07,737 --> 00:08:13,416
+That's five steps, so lemon juice has about a hundred thousand times more hydrogen
+
+148
+00:08:13,266 --> 00:08:14,832
+ions than pure water.
+
+149
+00:08:15,182 --> 00:08:21,738
+The scale runs backwards because of a minus sign. pH is minus the log, base ten, of
+
+150
+00:08:21,588 --> 00:08:24,130
+the hydrogen ion concentration.
+
+151
+00:08:28,417 --> 00:08:31,624
+One last base gets a name of its own.
+
+152
+00:08:31,714 --> 00:08:37,467
+Draw the curve one over x, and shade the area under it, starting from one.
+
+153
+00:08:37,817 --> 00:08:39,180
+Here's the surprise.
+
+154
+00:08:39,270 --> 00:08:42,167
+This area behaves exactly like a logarithm.
+
+155
+00:08:42,257 --> 00:08:44,843
+Take the area from one to three.
+
+156
+00:08:44,933 --> 00:08:51,541
+Stretch it twice as wide and half as tall, and it fills the area from two to six,
+
+157
+00:08:51,391 --> 00:08:53,056
+with the same area.
+
+158
+00:08:53,146 --> 00:08:59,831
+So the area out to six is the area out to two plus the area out to three.
+
+159
+00:09:00,981 --> 00:09:02,826
+So which base is it?
+
+160
+00:09:02,916 --> 00:09:05,979
+Slide the edge until the area is exactly one.
+
+161
+00:09:06,069 --> 00:09:09,143
+It stops at 2.718, the number e.
+
+162
+00:09:09,233 --> 00:09:12,642
+This area is the natural logarithm, written l n.
+
+163
+00:09:14,950 --> 00:09:18,179
+That's why e shows up wherever things grow smoothly.
+
+164
+00:09:18,269 --> 00:09:22,052
+The curve e to the x has a special property.
+
+165
+00:09:22,142 --> 00:09:24,943
+At every point, its slope equals its height.
+
+166
+00:09:25,593 --> 00:09:31,202
+And the natural log of two, about 0.693, gives a handy shortcut.
+
+167
+00:09:31,292 --> 00:09:36,368
+To find how long steady growth takes to double, divide about seventy by the growth
+
+168
+00:09:36,218 --> 00:09:37,329
+rate in percent.
+
+169
+00:09:37,419 --> 00:09:41,141
+At seven percent a year, something doubles in about ten years.
+
+170
+00:09:42,450 --> 00:09:44,852
+So here's logarithms in one picture.
+
+171
+00:09:44,942 --> 00:09:47,496
+A logarithm counts multiplications.
+
+172
+00:09:47,586 --> 00:09:49,261
+It undoes a power.
+
+173
+00:09:49,351 --> 00:09:53,933
+And it turns multiplying into adding, which is why the slide rule worked.
+
+174
+00:09:54,283 --> 00:09:59,674
+It lets one scale hold a quiet room and a jet engine, a small tremor and a huge
+
+175
+00:09:59,524 --> 00:10:02,262
+earthquake, pure water and lemon juice.
+
+176
+00:10:02,612 --> 00:10:04,541
+And back to the paper.
+
+177
+00:10:04,631 --> 00:10:08,152
+The Moon is about 3.8 million million sheets away.
+
+178
+00:10:08,242 --> 00:10:11,145
+Log base two of that is 41.8.
+
+179
+00:10:11,235 --> 00:10:12,835
+So, 42 folds.
+
+180
+00:10:12,924 --> 00:10:15,248
+The whole puzzle, solved by counting.
+
+181
+00:10:15,598 --> 00:10:20,940
+If you want to meet e properly, along with pi, i and the rest, watch The 10 Most
+
+182
+00:10:20,790 --> 00:10:24,056
+Important Numbers in Maths, here on the channel.
