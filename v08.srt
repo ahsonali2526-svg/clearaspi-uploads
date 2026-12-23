@@ -1,0 +1,639 @@
+1
+00:00:00,550 --> 00:00:02,528
+How big is the universe, really?
+
+2
+00:00:02,618 --> 00:00:05,016
+Let's find out, starting with you.
+
+3
+00:00:05,106 --> 00:00:07,330
+You're about 1.7 metres tall.
+
+4
+00:00:07,680 --> 00:00:08,820
+Now zoom out.
+
+5
+00:00:08,910 --> 00:00:11,593
+Every step, the view gets ten times wider.
+
+6
+00:00:11,683 --> 00:00:12,690
+Ten metres.
+
+7
+00:00:12,780 --> 00:00:13,706
+A hundred.
+
+8
+00:00:13,796 --> 00:00:14,793
+A thousand.
+
+9
+00:00:15,743 --> 00:00:21,006
+Keep going for about 27 of those steps, and you reach the edge of everything we can
+
+10
+00:00:20,856 --> 00:00:21,252
+see.
+
+11
+00:00:21,342 --> 00:00:25,187
+A ball of space about 93 billion light-years across.
+
+12
+00:00:27,883 --> 00:00:30,112
+And that number is a puzzle.
+
+13
+00:00:30,202 --> 00:00:35,981
+The universe is only about 13.8 billion years old, and nothing travels faster than
+
+14
+00:00:35,831 --> 00:00:36,392
+light.
+
+15
+00:00:36,482 --> 00:00:41,268
+So how can we see anything farther than 13.8 billion light-years away?
+
+16
+00:00:42,218 --> 00:00:47,930
+We're going to walk out there one step at a time, with models small enough to
+
+17
+00:00:47,780 --> 00:00:48,507
+picture.
+
+18
+00:00:48,597 --> 00:00:51,356
+By the end, that puzzle will make complete sense.
+
+19
+00:00:55,650 --> 00:00:58,709
+Step one is the planet under your feet.
+
+20
+00:00:58,799 --> 00:01:03,791
+Earth is about 12,742 kilometres across.
+
+21
+00:01:04,141 --> 00:01:10,536
+Lay people down head to toe, and you'd need about seven and a half million of them
+
+22
+00:01:10,386 --> 00:01:13,278
+to reach from one side to the other.
+
+23
+00:01:13,628 --> 00:01:15,000
+That sounds enormous.
+
+24
+00:01:15,090 --> 00:01:19,902
+But on the trip we're taking, it's the last thing that will feel anywhere near human
+
+25
+00:01:19,752 --> 00:01:20,235
+sized.
+
+26
+00:01:21,550 --> 00:01:22,683
+Next, the Moon.
+
+27
+00:01:22,773 --> 00:01:28,258
+On average, it's about 384,400 kilometres away.
+
+28
+00:01:28,608 --> 00:01:30,721
+Here's a way to feel that.
+
+29
+00:01:30,811 --> 00:01:33,034
+Line up Earths, side by side.
+
+30
+00:01:33,124 --> 00:01:37,622
+You need about 30 of them to bridge the gap to the Moon.
+
+31
+00:01:38,772 --> 00:01:40,481
+Most pictures get this wrong.
+
+32
+00:01:40,571 --> 00:01:45,983
+They draw the Moon close, because the real gap doesn't fit on the page.
+
+33
+00:01:46,073 --> 00:01:48,007
+This is the true scale.
+
+34
+00:01:48,097 --> 00:01:51,265
+And no person has ever travelled much farther than this.
+
+35
+00:01:55,550 --> 00:01:58,270
+Past the Moon, kilometres stop being useful.
+
+36
+00:01:58,360 --> 00:02:00,657
+The numbers just get too long.
+
+37
+00:02:00,747 --> 00:02:03,834
+So astronomers measure distance with light instead.
+
+38
+00:02:03,924 --> 00:02:07,968
+Light is the fastest thing there is, and its speed never changes.
+
+39
+00:02:08,318 --> 00:02:12,529
+Light travels about 300,000 kilometres every second.
+
+40
+00:02:12,619 --> 00:02:17,521
+In one second, it could circle the Earth seven and a half times.
+
+41
+00:02:19,071 --> 00:02:22,275
+So the Moon is about 1.3 light-seconds away.
+
+42
+00:02:22,365 --> 00:02:27,696
+When you look at it, you're seeing it as it was just over a second ago.
+
+43
+00:02:29,783 --> 00:02:33,559
+The Sun is about 150 million kilometres away.
+
+44
+00:02:33,649 --> 00:02:38,308
+Its light takes about 8 minutes and 20 seconds to reach you.
+
+45
+00:02:38,398 --> 00:02:40,889
+So the Sun is about 8 light-minutes away.
+
+46
+00:02:41,239 --> 00:02:45,067
+Neptune, the farthest planet, is about 4 light-hours out.
+
+47
+00:02:45,417 --> 00:02:52,035
+And Voyager 1, launched in 1977, became the first spacecraft ever to reach one
+
+48
+00:02:51,885 --> 00:02:55,269
+light-day from Earth, in November 2026.
+
+49
+00:02:55,359 --> 00:02:59,770
+A command sent to it now takes a whole day to arrive.
+
+50
+00:03:01,683 --> 00:03:05,543
+Those numbers are still hard to picture, so let's shrink everything.
+
+51
+00:03:05,633 --> 00:03:09,917
+Make the Sun the size of a grapefruit, 14 centimetres across.
+
+52
+00:03:10,267 --> 00:03:15,856
+On that scale, the Earth is a grain of sand, just over a millimetre wide, about 15
+
+53
+00:03:15,706 --> 00:03:16,652
+metres away.
+
+54
+00:03:16,742 --> 00:03:20,026
+The Moon is a smaller speck, 4 centimetres from it.
+
+55
+00:03:20,376 --> 00:03:24,701
+Neptune is about 450 metres away, a few minutes' walk.
+
+56
+00:03:24,791 --> 00:03:30,802
+And Voyager 1, after nearly 50 years of flying, is about 2.6 kilometres from the
+
+57
+00:03:30,652 --> 00:03:31,607
+grapefruit.
+
+58
+00:03:32,557 --> 00:03:34,383
+Now notice what's in between.
+
+59
+00:03:34,473 --> 00:03:38,239
+A grapefruit, a few grains of sand, and almost nothing else.
+
+60
+00:03:38,329 --> 00:03:41,448
+Our whole solar system is mostly empty space.
+
+61
+00:03:46,350 --> 00:03:48,371
+Now a much bigger step.
+
+62
+00:03:48,461 --> 00:03:51,676
+A light-year is the distance light travels in one year.
+
+63
+00:03:51,766 --> 00:03:54,848
+That's about 9.46 trillion kilometres.
+
+64
+00:03:54,938 --> 00:03:58,431
+Written out, that's a 9 followed by twelve more digits.
+
+65
+00:03:58,781 --> 00:04:04,238
+The nearest star to the Sun is Proxima Centauri, about 4.2 light-years away.
+
+66
+00:04:04,328 --> 00:04:09,638
+The light you'd see from it tonight left it more than four years ago.
+
+67
+00:04:11,950 --> 00:04:13,611
+Back to the grapefruit model.
+
+68
+00:04:13,701 --> 00:04:15,675
+On that scale, where is Proxima?
+
+69
+00:04:15,765 --> 00:04:17,638
+Not in the next street.
+
+70
+00:04:17,728 --> 00:04:19,895
+Not even in the next city.
+
+71
+00:04:20,245 --> 00:04:23,467
+It's a cherry, about 4,000 kilometres away.
+
+72
+00:04:23,557 --> 00:04:25,774
+That's farther than most countries are wide.
+
+73
+00:04:26,724 --> 00:04:29,167
+That's how empty space is between stars.
+
+74
+00:04:29,257 --> 00:04:34,071
+The Sun and its nearest neighbour are about 29 million Sun-widths apart.
+
+75
+00:04:35,383 --> 00:04:40,224
+And the Sun is just one star in the Milky Way, our galaxy.
+
+76
+00:04:40,314 --> 00:04:44,638
+It holds somewhere between 100 and 400 billion stars.
+
+77
+00:04:44,988 --> 00:04:48,687
+The Milky Way is about 100,000 light-years across.
+
+78
+00:04:48,777 --> 00:04:51,687
+Light needs a hundred thousand years to cross it.
+
+79
+00:04:51,777 --> 00:04:56,334
+We sit about 26,000 light-years from the centre, out in the disc.
+
+80
+00:04:56,684 --> 00:05:01,899
+Every star you can see with your eyes at night is in our own galaxy, and almost all
+
+81
+00:05:01,749 --> 00:05:05,072
+of them are within a few thousand light-years of us.
+
+82
+00:05:05,162 --> 00:05:07,747
+On this map, that's a tiny local bubble.
+
+83
+00:05:12,650 --> 00:05:16,980
+Zoom out again, and the whole Milky Way becomes one shape among many.
+
+84
+00:05:17,070 --> 00:05:22,944
+The nearest big spiral is the Andromeda galaxy, about 2.5 million light-years away.
+
+85
+00:05:23,294 --> 00:05:28,744
+On a dark night, you can see it without a telescope, as a faint smudge.
+
+86
+00:05:28,834 --> 00:05:34,308
+The light reaching your eye left it about two and a half million years ago.
+
+87
+00:05:34,398 --> 00:05:38,615
+It's the most distant thing most people will ever see with their own eyes.
+
+88
+00:05:38,705 --> 00:05:41,538
+And it's even bigger than the Milky Way.
+
+89
+00:05:42,850 --> 00:05:44,679
+Time for a new model.
+
+90
+00:05:44,769 --> 00:05:49,675
+Shrink the whole Milky Way down to a dinner plate, 25 centimetres across.
+
+91
+00:05:50,025 --> 00:05:54,378
+Andromeda is another plate, a bit bigger, about 6 metres away.
+
+92
+00:05:54,468 --> 00:05:57,085
+That's only about 25 galaxy-widths.
+
+93
+00:05:58,035 --> 00:05:59,657
+Compare that with the stars.
+
+94
+00:05:59,747 --> 00:06:02,825
+Stars are tens of millions of their own widths apart.
+
+95
+00:06:02,915 --> 00:06:05,474
+Galaxies are only tens of widths apart.
+
+96
+00:06:05,564 --> 00:06:06,848
+Stars are lonely.
+
+97
+00:06:06,938 --> 00:06:08,686
+Galaxies live in crowds.
+
+98
+00:06:10,583 --> 00:06:16,072
+Our galaxy, Andromeda and dozens of smaller ones form the Local Group, nearly 10
+
+99
+00:06:15,922 --> 00:06:17,873
+million light-years across.
+
+100
+00:06:17,963 --> 00:06:21,926
+On the plate scale, that's a crowd about 25 metres wide.
+
+101
+00:06:22,276 --> 00:06:24,112
+Groups gather into clusters.
+
+102
+00:06:24,202 --> 00:06:29,990
+The nearest big one, the Virgo Cluster, holds well over a thousand galaxies, about
+
+103
+00:06:29,840 --> 00:06:31,915
+50 million light-years away.
+
+104
+00:06:32,265 --> 00:06:37,950
+And clusters join into a giant net called the cosmic web: long threads of galaxies
+
+105
+00:06:37,800 --> 00:06:41,662
+wrapped around huge, nearly empty bubbles called voids.
+
+106
+00:06:41,752 --> 00:06:47,668
+Our home patch of the web, called Laniakea, stretches about 500 million light-years.
+
+107
+00:06:47,758 --> 00:06:54,255
+On the plate scale, that's more than a kilometre across, and still only a small part
+
+108
+00:06:54,105 --> 00:06:55,690
+of what we can see.
+
+109
+00:07:00,983 --> 00:07:02,295
+Now the last step.
+
+110
+00:07:02,385 --> 00:07:06,274
+The universe began about 13.8 billion years ago.
+
+111
+00:07:06,364 --> 00:07:11,751
+So you might think the farthest we could ever see is 13.8 billion light-years.
+
+112
+00:07:11,841 --> 00:07:15,007
+Light from farther away hasn't had time to get here.
+
+113
+00:07:15,357 --> 00:07:20,895
+And it's true that the oldest light we can catch has been travelling for about 13.8
+
+114
+00:07:20,745 --> 00:07:21,803
+billion years.
+
+115
+00:07:21,893 --> 00:07:26,932
+It's a faint glow called the cosmic microwave background, and it comes from every
+
+116
+00:07:26,782 --> 00:07:28,199
+direction in the sky.
+
+117
+00:07:28,289 --> 00:07:33,077
+But the place it came from is now much farther away than that.
+
+118
+00:07:34,383 --> 00:07:36,652
+That's because space itself is stretching.
+
+119
+00:07:36,742 --> 00:07:41,573
+Picture an ant walking along a rubber band, while someone keeps pulling the band
+
+120
+00:07:41,423 --> 00:07:41,982
+longer.
+
+121
+00:07:43,832 --> 00:07:47,249
+The ant never goes faster than its own pace.
+
+122
+00:07:47,339 --> 00:07:51,265
+But by the time it arrives, its starting point is far behind it.
+
+123
+00:07:51,354 --> 00:07:53,736
+Much farther than the ant actually walked.
+
+124
+00:07:54,086 --> 00:07:55,755
+Light is the ant.
+
+125
+00:07:55,845 --> 00:07:57,218
+Space is the band.
+
+126
+00:07:57,308 --> 00:08:02,690
+The oldest light we see left when the matter that sent it was only about 42 million
+
+127
+00:08:02,540 --> 00:08:05,337
+light-years from the stuff that became us.
+
+128
+00:08:05,427 --> 00:08:11,248
+After 13.8 billion years of stretching, that matter is now about 46 billion
+
+129
+00:08:11,098 --> 00:08:12,533
+light-years away.
+
+130
+00:08:14,450 --> 00:08:17,593
+46 billion light-years in every direction.
+
+131
+00:08:17,682 --> 00:08:22,029
+Double it, and you get a ball about 93 billion light-years across.
+
+132
+00:08:22,119 --> 00:08:24,028
+That's the observable universe.
+
+133
+00:08:24,978 --> 00:08:29,928
+It also means that distant galaxies are moving away from us faster than light.
+
+134
+00:08:30,018 --> 00:08:34,021
+Beyond roughly 14 billion light-years, they already are today.
+
+135
+00:08:34,111 --> 00:08:37,515
+That breaks no rule, because they aren't racing through space.
+
+136
+00:08:37,605 --> 00:08:39,550
+The space between us is growing.
+
+137
+00:08:39,900 --> 00:08:45,608
+On our plate scale, where the Milky Way is a dinner plate, the observable universe
+
+138
+00:08:45,458 --> 00:08:51,031
+is a ball about 230 kilometres across, holding hundreds of billions of galaxies.
+
+139
+00:08:52,917 --> 00:08:55,291
+And that's only what we can see.
+
+140
+00:08:55,381 --> 00:08:57,392
+The edge isn't a wall.
+
+141
+00:08:57,482 --> 00:09:00,180
+It's a horizon, like the horizon at sea.
+
+142
+00:09:00,270 --> 00:09:04,406
+It's simply as far as light has had time to reach us.
+
+143
+00:09:04,496 --> 00:09:09,698
+And as the universe gets older, more light arrives, and that horizon keeps growing.
+
+144
+00:09:10,048 --> 00:09:12,862
+Beyond it, there is almost certainly more universe.
+
+145
+00:09:12,952 --> 00:09:14,517
+Nobody knows how much.
+
+146
+00:09:14,607 --> 00:09:16,554
+It may be far bigger.
+
+147
+00:09:16,644 --> 00:09:18,663
+It may go on forever.
+
+148
+00:09:20,750 --> 00:09:22,356
+So here's the whole trip.
+
+149
+00:09:22,446 --> 00:09:24,668
+You, at 1.7 metres.
+
+150
+00:09:24,758 --> 00:09:27,418
+Earth, then 30 Earths to the Moon.
+
+151
+00:09:27,507 --> 00:09:29,269
+The Sun, 8 light-minutes.
+
+152
+00:09:29,359 --> 00:09:32,096
+The nearest star, 4.2 light-years.
+
+153
+00:09:32,186 --> 00:09:34,396
+Our galaxy, 100,000.
+
+154
+00:09:34,486 --> 00:09:36,683
+Andromeda, 2.5 million.
+
+155
+00:09:37,033 --> 00:09:42,148
+Then the cosmic web, and finally a ball 93 billion light-years across.
+
+156
+00:09:42,238 --> 00:09:47,733
+It's bigger than 13.8 billion light-years because space kept stretching while the
+
+157
+00:09:47,583 --> 00:09:49,119
+light was on its way.
+
+158
+00:09:49,209 --> 00:09:52,451
+About 27 steps of ten, from you to the edge.
+
+159
+00:09:52,801 --> 00:09:58,194
+If you want the physics of light, waves and gravity built up from the ground, watch
+
+160
+00:09:58,044 --> 00:10:02,110
+All of High School Physics in 22 Minutes, here on the channel.
