@@ -1,0 +1,627 @@
+1
+00:00:00,550 --> 00:00:04,376
+Why is the sky blue, and why are sunsets red?
+
+2
+00:00:04,466 --> 00:00:09,413
+Look up at noon on a clear day, and the whole sky glows blue.
+
+3
+00:00:10,363 --> 00:00:15,912
+Watch the same sky a few hours later, and the Sun turns orange and the horizon goes
+
+4
+00:00:15,762 --> 00:00:16,172
+red.
+
+5
+00:00:16,262 --> 00:00:17,203
+Same Sun.
+
+6
+00:00:17,293 --> 00:00:18,185
+Same air.
+
+7
+00:00:19,535 --> 00:00:20,898
+Here's the surprise.
+
+8
+00:00:20,988 --> 00:00:23,649
+Those two colours come from one single rule.
+
+9
+00:00:23,739 --> 00:00:28,727
+The red at sunset is simply what's left of sunlight after the blue has been taken
+
+10
+00:00:28,577 --> 00:00:29,802
+out along the way.
+
+11
+00:00:31,117 --> 00:00:36,445
+By the end of this video, you'll know why the sky is blue, why it isn't violet, why
+
+12
+00:00:36,295 --> 00:00:39,065
+sunsets are red, and why clouds are white.
+
+13
+00:00:39,415 --> 00:00:44,472
+And you'll see why, on Mars, it's the other way round: there, the sunsets are blue.
+
+14
+00:00:44,562 --> 00:00:48,713
+It all comes down to one tiny number, raised to the power of four.
+
+15
+00:00:53,017 --> 00:00:55,624
+Sunlight looks white, but it's really a crowd.
+
+16
+00:00:55,714 --> 00:01:01,597
+In the 1660s, Isaac Newton let a thin beam of sunlight through a glass prism, and it
+
+17
+00:01:01,447 --> 00:01:03,235
+fanned out into colours.
+
+18
+00:01:03,325 --> 00:01:05,776
+Red at one edge, violet at the other.
+
+19
+00:01:06,126 --> 00:01:08,406
+Then he did the clever part.
+
+20
+00:01:08,496 --> 00:01:13,084
+He caught the colours with a second prism, turned the other way, and they merged
+
+21
+00:01:12,934 --> 00:01:13,972
+back into white.
+
+22
+00:01:14,922 --> 00:01:18,334
+So the prism doesn't paint colour onto the light.
+
+23
+00:01:18,424 --> 00:01:21,776
+Every colour was in the sunlight all along, mixed together.
+
+24
+00:01:23,083 --> 00:01:27,886
+What makes one colour different from another is its wavelength: the distance from
+
+25
+00:01:27,736 --> 00:01:29,839
+one crest of the wave to the next.
+
+26
+00:01:30,189 --> 00:01:35,128
+Red light has the longest waves we can see, about 700 nanometres.
+
+27
+00:01:35,218 --> 00:01:37,450
+Blue is about 450.
+
+28
+00:01:37,540 --> 00:01:39,553
+Violet is about 400.
+
+29
+00:01:39,643 --> 00:01:42,498
+A nanometre is a millionth of a millimetre.
+
+30
+00:01:42,848 --> 00:01:47,209
+Now compare that with what the light runs into in the air.
+
+31
+00:01:47,299 --> 00:01:51,468
+A nitrogen molecule is about a third of a nanometre across.
+
+32
+00:01:51,558 --> 00:01:56,473
+Every wave of light is more than a thousand times longer than the molecule it meets.
+
+33
+00:02:00,783 --> 00:02:04,990
+So what happens when a light wave passes over a molecule that tiny?
+
+34
+00:02:05,080 --> 00:02:10,723
+Light is a wave of electric field, and that field pushes on the electrons inside the
+
+35
+00:02:10,573 --> 00:02:11,311
+molecule.
+
+36
+00:02:11,661 --> 00:02:16,863
+As each crest and trough goes by, the electrons get shaken back and forth, at
+
+37
+00:02:16,713 --> 00:02:18,896
+exactly the rhythm of the wave.
+
+38
+00:02:19,246 --> 00:02:24,443
+And a shaking electric charge sends out light of its own, in almost every direction.
+
+39
+00:02:24,533 --> 00:02:29,869
+So a little of the light is knocked out of the beam and sent off sideways.
+
+40
+00:02:29,959 --> 00:02:31,334
+That's called scattering.
+
+41
+00:02:33,450 --> 00:02:39,207
+In 1871, the physicist John William Strutt, later Lord Rayleigh, worked out how
+
+42
+00:02:39,057 --> 00:02:41,052
+strong this scattering is.
+
+43
+00:02:41,142 --> 00:02:46,278
+Shorter waves shake the electrons faster, and faster shaking throws out far more
+
+44
+00:02:46,128 --> 00:02:46,652
+light.
+
+45
+00:02:47,002 --> 00:02:48,566
+The rule is steep.
+
+46
+00:02:48,656 --> 00:02:52,855
+The amount of scattering goes as one over the wavelength, to the fourth power.
+
+47
+00:02:53,205 --> 00:02:58,225
+Let's compare blue at 450 nanometres with red at 700.
+
+48
+00:02:58,315 --> 00:03:03,807
+Seven hundred divided by four hundred and fifty is about 1.56.
+
+49
+00:03:03,897 --> 00:03:06,337
+Squared, that's about 2.42.
+
+50
+00:03:06,427 --> 00:03:09,378
+Square it again, and you get about 5.9.
+
+51
+00:03:10,528 --> 00:03:14,604
+So blue light is scattered almost six times more strongly than red.
+
+52
+00:03:14,694 --> 00:03:18,594
+That's the whole engine behind the colour of the sky.
+
+53
+00:03:19,883 --> 00:03:22,412
+Now follow sunlight into the atmosphere.
+
+54
+00:03:22,502 --> 00:03:27,241
+Every molecule it passes knocks a little light out of the beam, and most of what
+
+55
+00:03:27,091 --> 00:03:28,674
+gets knocked out is blue.
+
+56
+00:03:29,024 --> 00:03:35,313
+That blue light flies off in every direction, and some of it gets scattered again on
+
+57
+00:03:35,163 --> 00:03:35,897
+the way.
+
+58
+00:03:35,987 --> 00:03:38,499
+The whole sky fills up with it.
+
+59
+00:03:39,449 --> 00:03:44,131
+So wherever you look, away from the Sun, blue light is coming towards you from the
+
+60
+00:03:43,981 --> 00:03:45,346
+air in that direction.
+
+61
+00:03:45,436 --> 00:03:49,480
+You're seeing sunlight that was knocked sideways, straight into your eyes.
+
+62
+00:03:49,830 --> 00:03:52,489
+Take the air away and the effect vanishes.
+
+63
+00:03:52,579 --> 00:03:57,694
+On the Moon, there's nothing to scatter the light, so even in full sunshine the sky
+
+64
+00:03:57,544 --> 00:03:58,232
+is black.
+
+65
+00:04:02,517 --> 00:04:03,475
+But wait.
+
+66
+00:04:03,565 --> 00:04:08,616
+Violet light has even shorter waves than blue, about 400 nanometres.
+
+67
+00:04:08,706 --> 00:04:13,028
+By Rayleigh's rule, it's scattered more than nine times as strongly as red.
+
+68
+00:04:13,378 --> 00:04:17,294
+So if shorter means more scattering, why isn't the sky violet?
+
+69
+00:04:17,384 --> 00:04:22,295
+There are a few reasons, and only one of them is about the light.
+
+70
+00:04:23,583 --> 00:04:26,609
+First, sunlight isn't an equal mix of colours.
+
+71
+00:04:26,699 --> 00:04:30,108
+The Sun gives out less violet than blue to begin with.
+
+72
+00:04:30,458 --> 00:04:34,202
+And some of the shortest light never even reaches the lower air.
+
+73
+00:04:34,292 --> 00:04:40,050
+The ozone layer, high above, soaks up the harshest ultraviolet, the invisible light
+
+74
+00:04:39,900 --> 00:04:40,996
+beyond violet.
+
+75
+00:04:41,346 --> 00:04:47,436
+Even so, the light coming down from the sky still has plenty of violet in it.
+
+76
+00:04:47,526 --> 00:04:49,865
+The real answer is inside your head.
+
+77
+00:04:51,150 --> 00:04:53,698
+Your eyes have three kinds of colour sensors.
+
+78
+00:04:53,788 --> 00:04:58,660
+One responds most to short waves, one to medium, and one to long waves.
+
+79
+00:04:59,010 --> 00:05:05,729
+And in daylight, your eyes are about a hundred times less sensitive to violet at 400
+
+80
+00:05:05,579 --> 00:05:08,153
+nanometres than to blue at 450.
+
+81
+00:05:08,243 --> 00:05:10,922
+Violet is there, but it barely registers.
+
+82
+00:05:11,872 --> 00:05:16,649
+The sky sends you a mix: lots of blue and violet, some green, a little red.
+
+83
+00:05:16,739 --> 00:05:21,870
+Your three sensors add that mix up, and the answer your brain gives you is a pale,
+
+84
+00:05:21,720 --> 00:05:23,389
+slightly washed out blue.
+
+85
+00:05:23,479 --> 00:05:24,503
+Sky blue.
+
+86
+00:05:28,817 --> 00:05:30,187
+Now for sunsets.
+
+87
+00:05:30,277 --> 00:05:35,207
+At noon, sunlight comes down from high above, and crosses the atmosphere by the
+
+88
+00:05:35,057 --> 00:05:36,115
+shortest route.
+
+89
+00:05:36,465 --> 00:05:41,234
+At sunset, the light reaches you sideways, skimming along the curve of the Earth.
+
+90
+00:05:41,324 --> 00:05:43,012
+That path is much longer.
+
+91
+00:05:43,102 --> 00:05:44,278
+How much longer?
+
+92
+00:05:44,368 --> 00:05:46,064
+Let's work it out properly.
+
+93
+00:05:47,350 --> 00:05:49,937
+The air gets thinner as you go up.
+
+94
+00:05:50,027 --> 00:05:55,409
+But if you packed all of it into one layer, as dense as the air at the ground, that
+
+95
+00:05:55,259 --> 00:05:58,057
+layer would be about 8.4 kilometres thick.
+
+96
+00:05:58,147 --> 00:06:03,336
+The Earth's radius is about 6,371 kilometres.
+
+97
+00:06:03,686 --> 00:06:08,934
+Light from the setting Sun arrives along a line that just grazes the Earth where you
+
+98
+00:06:08,784 --> 00:06:09,298
+stand.
+
+99
+00:06:09,388 --> 00:06:14,608
+That line, the Earth's radius, and a line from the centre to where the light enters
+
+100
+00:06:14,458 --> 00:06:17,052
+the layer, make a right-angled triangle.
+
+101
+00:06:17,402 --> 00:06:25,957
+So Pythagoras gives the length of the path: the square root of 2, times 6,371, times
+
+102
+00:06:25,807 --> 00:06:26,357
+8.4.
+
+103
+00:06:26,447 --> 00:06:30,067
+That's about 327 kilometres of air.
+
+104
+00:06:31,217 --> 00:06:36,385
+Divide 327 by 8.4, and you get about 39.
+
+105
+00:06:36,475 --> 00:06:41,398
+Careful calculations that follow the real, thinning air give about 38.
+
+106
+00:06:41,488 --> 00:06:47,086
+Either way, at sunset the light passes through nearly forty times as much air as at
+
+107
+00:06:46,936 --> 00:06:47,414
+noon.
+
+108
+00:06:48,717 --> 00:06:50,919
+Now put that together with Rayleigh's rule.
+
+109
+00:06:51,009 --> 00:06:55,548
+In clean air, with the Sun overhead, about four fifths of the blue light gets
+
+110
+00:06:55,398 --> 00:06:58,056
+straight through, and almost all of the red.
+
+111
+00:06:58,406 --> 00:07:02,611
+But through forty times as much air, blue is knocked out again and again.
+
+112
+00:07:02,701 --> 00:07:07,923
+With the Sun on the horizon, only about two blue photons in every ten thousand make
+
+113
+00:07:07,773 --> 00:07:09,146
+it straight through.
+
+114
+00:07:09,236 --> 00:07:12,112
+Red does far better: about a quarter survives.
+
+115
+00:07:13,262 --> 00:07:16,603
+So what reaches your eyes is mostly orange and red.
+
+116
+00:07:16,693 --> 00:07:21,219
+The Sun itself turns orange, and the clouds it lights from below glow red.
+
+117
+00:07:21,569 --> 00:07:23,639
+And that missing blue isn't destroyed.
+
+118
+00:07:23,729 --> 00:07:29,940
+It was scattered out sideways along the way, and it's helping to make the sky blue
+
+119
+00:07:29,790 --> 00:07:34,376
+for people to the west of you, where the Sun hasn't set yet.
+
+120
+00:07:38,683 --> 00:07:41,770
+If small things scatter blue, why are clouds white?
+
+121
+00:07:41,860 --> 00:07:43,860
+Because cloud droplets aren't small.
+
+122
+00:07:43,950 --> 00:07:49,285
+A typical one is ten to twenty thousandths of a millimetre across, twenty to forty
+
+123
+00:07:49,135 --> 00:07:51,434
+times longer than a wave of light.
+
+124
+00:07:51,784 --> 00:07:54,927
+At that size, Rayleigh's rule no longer applies.
+
+125
+00:07:55,017 --> 00:08:00,684
+Scattering by bigger particles was worked out by Gustav Mie in 1908, and droplets
+
+126
+00:08:00,534 --> 00:08:03,681
+this big scatter every colour about equally.
+
+127
+00:08:04,032 --> 00:08:05,890
+Every colour together is white.
+
+128
+00:08:05,980 --> 00:08:07,453
+So clouds are white.
+
+129
+00:08:07,543 --> 00:08:12,315
+And a thick cloud looks grey underneath because it scatters so much light back up
+
+130
+00:08:12,165 --> 00:08:15,167
+and out of its top that little reaches the bottom.
+
+131
+00:08:16,483 --> 00:08:18,702
+On Mars, it's the other way round.
+
+132
+00:08:18,792 --> 00:08:24,559
+The daytime sky is a dusty butterscotch colour, and at sunset, the sky around the
+
+133
+00:08:24,409 --> 00:08:25,599
+Sun turns blue.
+
+134
+00:08:25,949 --> 00:08:31,004
+Mars has very thin air, less than one percent of the pressure on Earth, so its
+
+135
+00:08:30,854 --> 00:08:33,142
+molecules hardly scatter anything.
+
+136
+00:08:33,232 --> 00:08:37,825
+The colour comes from fine dust, a few thousandths of a millimetre across.
+
+137
+00:08:37,915 --> 00:08:43,160
+That dust is rich in iron, and it soaks up blue, which tints the daytime sky.
+
+138
+00:08:43,510 --> 00:08:45,997
+But grains that size do something else too.
+
+139
+00:08:46,087 --> 00:08:51,043
+They scatter blue light mostly forwards, in a narrow cone close to where it was
+
+140
+00:08:50,893 --> 00:08:55,970
+already heading, while red and yellow get spread much more widely across the sky.
+
+141
+00:08:56,920 --> 00:09:03,120
+So when the Sun is low and you look towards it, the blue stays bunched around the
+
+142
+00:09:02,970 --> 00:09:03,418
+Sun.
+
+143
+00:09:03,508 --> 00:09:10,202
+In 2015, NASA's Curiosity rover photographed exactly that: a cold blue glow around a
+
+144
+00:09:10,052 --> 00:09:11,136
+setting Sun.
+
+145
+00:09:12,450 --> 00:09:14,063
+So here's the whole story.
+
+146
+00:09:14,153 --> 00:09:15,959
+Sunlight holds every colour.
+
+147
+00:09:16,049 --> 00:09:21,431
+Air molecules are tiny, so they scatter short waves far more than long ones: blue
+
+148
+00:09:21,281 --> 00:09:23,434
+almost six times more than red.
+
+149
+00:09:23,784 --> 00:09:28,450
+By day, that scattered blue reaches you from every direction, and the sky looks
+
+150
+00:09:28,300 --> 00:09:28,736
+blue.
+
+151
+00:09:28,826 --> 00:09:32,329
+Violet scatters even more, but your eyes barely see it.
+
+152
+00:09:32,679 --> 00:09:36,582
+At sunset, the light crosses nearly forty times as much air.
+
+153
+00:09:36,672 --> 00:09:41,929
+The blue is stripped out on the way, and what's left is orange and red.
+
+154
+00:09:42,019 --> 00:09:44,802
+Same light, same rule, just a longer road.
+
+155
+00:09:45,152 --> 00:09:47,497
+Light is only one corner of physics.
+
+156
+00:09:47,587 --> 00:09:52,984
+If you want the rest, from motion to electricity, built up the same way, watch All
+
+157
+00:09:52,834 --> 00:09:56,696
+of High School Physics in 22 Minutes, here on the channel.
