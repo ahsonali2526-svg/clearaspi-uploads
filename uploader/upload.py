@@ -8,6 +8,11 @@ Rails:
   - Stops on the first error. A YouTube daily upload limit ends the run quietly; the next run carries on.
   - A Short whose public time is less than 30 minutes away is never uploaded late; the run stops so a person decides.
   - Never prints a secret or token.
+  - Daily cap of its own (queue.json "daily_cap"): Clear as Pi shares one Google Cloud project, and so one
+    YouTube API quota, with the Survive the Ages autopilot. Every call's cost is counted per quota day
+    (midnight to midnight Pacific, when YouTube resets it) in ledger.json, across runs. Before an item
+    starts, the run checks that the whole item (upload, thumbnail, captions) fits under the cap; if not,
+    it ends quietly and the next quota day carries on in publish order.
   - After YouTube confirms an upload, its file is removed from the repo (the workflow commits that).
   - Files live in the repo root or in media/ (the `media` branch, checked out by the workflow), so big
     long videos can sit on a branch that is replaced batch by batch instead of growing main's history.
@@ -42,6 +47,74 @@ class DailyLimit(Exception):
     pass
 
 
+# YouTube Data API quota costs, from developers.google.com/youtube/v3/determine_quota_cost (read 23 Dec 2026).
+# videos.insert has its own bucket (100 calls a day, 1 each); everything else comes out of the 10,000 units.
+COST = {"channels.list": 1, "playlistItems.list": 1, "videos.list": 1, "thumbnails.set": 50, "captions.insert": 400}
+PACIFIC = timezone(timedelta(hours=-8))  # quota day boundary; YouTube resets at midnight Pacific
+
+
+def quota_day(now=None):
+    """Pacific date of the quota day. Uses -8h all year, so in summer this counter resets an hour after YouTube does: the safe side."""
+    return (now or datetime.now(timezone.utc)).astimezone(PACIFIC).strftime("%Y-%m-%d")
+
+
+class Budget:
+    """Units and uploads this uploader has spent in the current quota day, kept in the ledger across runs."""
+
+    def __init__(self, led, cap, now=None):
+        self.cap_units = int(cap.get("units", 2500))
+        self.cap_uploads = int(cap.get("uploads", 8))
+        day = quota_day(now)
+        q = led.get("quota") or {}
+        if q.get("day") != day:
+            q = {"day": day, "units": 0, "uploads": 0}
+        led["quota"] = q
+        self.q = q
+
+    def fits(self, units=0, uploads=0):
+        return self.q["units"] + units <= self.cap_units and self.q["uploads"] + uploads <= self.cap_uploads
+
+    def spend(self, what, n=1):
+        """Counts a call before it is made (YouTube charges failed calls too). Ends the run at the cap."""
+        if what == "videos.insert":
+            if not self.fits(uploads=n):
+                raise DailyLimit(f"this uploader's own cap of {self.cap_uploads} uploads a quota day")
+            self.q["uploads"] += n
+            return
+        units = COST[what] * n
+        if not self.fits(units=units):
+            raise DailyLimit(f"this uploader's own cap of {self.cap_units} quota units a day")
+        self.q["units"] += units
+
+    def item_cost(self, it, rec=None):
+        """Units an item still needs: the upload check plus any thumbnail and captions not yet done."""
+        rec = rec or {}
+        units = 0 if rec.get("video_id") else COST["videos.list"]
+        for key, call in (("thumbnail", "thumbnails.set"), ("captions", "captions.insert")):
+            if it.get(key) and rec.get(key) != "done":
+                units += COST[call]
+        return units, (0 if rec.get("video_id") else 1)
+
+    def summary(self):
+        return (f"quota day {self.q['day']} (Pacific): {self.q['units']} of {self.cap_units} units, "
+                f"{self.q['uploads']} of {self.cap_uploads} uploads")
+
+
+BUDGET = None
+DRY = False
+
+
+def save(led):
+    """A dry run never changes the ledger, so the real run starts clean."""
+    if not DRY:
+        L.write_text(json.dumps(led, indent=1), encoding="utf-8")
+
+
+def spend(what, n=1):
+    if BUDGET is not None:
+        BUDGET.spend(what, n)
+
+
 def log(msg):
     print(f"{datetime.now(timezone.utc):%Y-%m-%d %H:%M} UTC  {msg}", flush=True)
 
@@ -64,6 +137,7 @@ def token():
 
 
 def api(tok, method, path, **kw):
+    spend(f"{path.split('?')[0]}.list" if method == "GET" else f"{path}.{method.lower()}")
     r = requests.request(method, f"{API}/{path}", headers={"Authorization": f"Bearer {tok}"}, timeout=60, **kw)
     if r.status_code >= 400:
         try:
@@ -101,6 +175,7 @@ def titles_on_channel(tok, uploads):
 
 
 def upload(tok, path, body):
+    spend("videos.insert")
     init = requests.post("https://www.googleapis.com/upload/youtube/v3/videos",
                          params={"uploadType": "resumable", "part": "snippet,status"},
                          headers={"Authorization": f"Bearer {tok}", "Content-Type": "application/json; charset=UTF-8",
@@ -146,6 +221,7 @@ def fill_links(text, led):
 
 
 def set_thumbnail(tok, vid, f):
+    spend("thumbnails.set")
     ctype = "image/png" if f.suffix.lower() == ".png" else "image/jpeg"
     r = requests.post("https://www.googleapis.com/upload/youtube/v3/thumbnails/set", params={"videoId": vid},
                       headers={"Authorization": f"Bearer {tok}", "Content-Type": ctype}, data=f.read_bytes(), timeout=120)
@@ -154,6 +230,7 @@ def set_thumbnail(tok, vid, f):
 
 
 def add_captions(tok, vid, f):
+    spend("captions.insert")
     meta = json.dumps({"snippet": {"videoId": vid, "language": "en", "name": "English", "isDraft": False}})
     boundary = "clearaspi-captions"
     body = (f"--{boundary}\r\nContent-Type: application/json; charset=UTF-8\r\n\r\n{meta}\r\n"
@@ -191,6 +268,9 @@ def main():
     a = ap.parse_args()
     q = json.loads(Q.read_text(encoding="utf-8"))
     led = json.loads(L.read_text(encoding="utf-8"))
+    global BUDGET, DRY
+    DRY = a.dry_run
+    BUDGET = Budget(led, q.get("daily_cap", {}))
     try:
         tok = token()
         ch = channel(tok)
@@ -199,6 +279,7 @@ def main():
         if ch.get("status", {}).get("madeForKids"):
             raise Stop("the channel is set as made for kids")
         log(f"signed in to {ch['snippet']['title']} ({ch['id']})" + (" [dry run]" if a.dry_run else ""))
+        log("so far " + BUDGET.summary())
         on_channel = titles_on_channel(tok, ch["contentDetails"]["relatedPlaylists"]["uploads"])
         now = datetime.now(timezone.utc)
         done = 0
@@ -206,10 +287,15 @@ def main():
             if it["id"] in led["uploaded"]:
                 rec = led["uploaded"][it["id"]]
                 if rec.get("video_id") and any(rec.get(k) != "done" for k in ("thumbnail", "captions") if it.get(k)):
+                    units, _ = BUDGET.item_cost(it, rec)
+                    if not BUDGET.fits(units=units):
+                        raise DailyLimit(f"the thumbnail and captions still due for {it['id']} would pass the daily cap")
+                    if a.dry_run:
+                        BUDGET.q["units"] += units
                     try:
                         extras(tok, it, rec, a.dry_run)
                     finally:
-                        L.write_text(json.dumps(led, indent=1), encoding="utf-8")
+                        save(led)
                 continue
             if it["title"].strip().lower() in on_channel:
                 log(f"skip {it['id']}: a video with this title is already on the channel")
@@ -224,6 +310,13 @@ def main():
             if done >= a.max:
                 log(f"reached --max {a.max}; the rest wait for the next run")
                 break
+            units, ups = BUDGET.item_cost(it)
+            if not BUDGET.fits(units=units, uploads=ups):
+                raise DailyLimit(f"{it['id']} needs {units} quota units and {ups} upload, which would pass the daily cap; "
+                                 f"it and the rest wait for the next quota day, in publish order")
+            if a.dry_run:
+                BUDGET.q["units"] += units
+                BUDGET.q["uploads"] += ups
             desc = fill_links(it["description"], led) if not a.dry_run else it["description"]
             body = {"snippet": {"title": it["title"], "description": desc, "tags": it["tags"],
                                 "categoryId": q["category_id"], "defaultLanguage": "en", "defaultAudioLanguage": "en"},
@@ -245,23 +338,25 @@ def main():
                 raise Stop(f"{it['id']} ({vid}) uploaded but has no scheduled time; it is private, check it in Studio")
             rec = {"video_id": vid, "publish_at": it["publish_at"], "at": now.isoformat()}
             led["uploaded"][it["id"]] = rec
-            L.write_text(json.dumps(led, indent=1), encoding="utf-8")
+            save(led)
             remove_file(f)
             log(f"uploaded {it['id']} \"{it['title']}\": https://youtu.be/{vid}, public {it['publish_at']}")
             done += 1
             try:
                 extras(tok, it, rec, False)
             finally:
-                L.write_text(json.dumps(led, indent=1), encoding="utf-8")
+                save(led)
         left = [i["id"] for i in q["items"] if i["id"] not in led["uploaded"]]
         log(f"done this run: {done}; still to upload: {len(left)}")
+        log("used " + BUDGET.summary() + (" (dry run: counted as if uploaded, not saved)" if a.dry_run else ""))
     except DailyLimit as e:
-        log(f"YouTube's daily limit reached ({e}); the next run carries on")
+        log(f"daily limit reached ({e}); the next run carries on")
+        log("used " + BUDGET.summary())
     except Stop as e:
         log(f"STOPPED: {e}")
-        L.write_text(json.dumps(led, indent=1), encoding="utf-8")
+        save(led)
         sys.exit(1)
-    L.write_text(json.dumps(led, indent=1), encoding="utf-8")
+    save(led)
 
 
 if __name__ == "__main__":

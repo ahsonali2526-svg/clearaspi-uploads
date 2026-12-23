@@ -2,6 +2,11 @@
  "channel_id": "UCs3_IBQMU6RO5HDc-hLm9lg",
  "category_id": "27",
  "made_for_kids": false,
+ "daily_cap": {
+  "units": 2500,
+  "uploads": 8,
+  "why": "Shares one Google Cloud quota (10,000 units a day) with the Survive the Ages autopilot, whose heaviest normal day is about 4,400 units and an emergency hold of all its videos about 2,000 more. 2,500 leaves over 1,000 spare."
+ },
  "items": [
   {
    "id": "short01",
