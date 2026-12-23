@@ -1,3 +1,12 @@
 {
- "uploaded": {}
+ "uploaded": {
+  "video02": {
+   "video_id": "Bhdd_zuhtJA",
+   "publish_at": "2026-12-25T19:00:00+05:00",
+   "at": "2026-12-23T08:20:00+00:00",
+   "via": "windsor",
+   "thumbnail": "done",
+   "captions": "pending"
+  }
+ }
 }
