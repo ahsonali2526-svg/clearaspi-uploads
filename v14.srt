@@ -1,0 +1,643 @@
+1
+00:00:00,550 --> 00:00:03,197
+These are ten equations that changed physics.
+
+2
+00:00:03,287 --> 00:00:07,562
+Each one fits on a single line, and together they built the modern world.
+
+3
+00:00:07,912 --> 00:00:10,664
+One found a planet that nobody knew was there.
+
+4
+00:00:10,754 --> 00:00:13,910
+One predicted a whole new kind of matter.
+
+5
+00:00:14,000 --> 00:00:17,057
+And one is built into the GPS in your phone.
+
+6
+00:00:18,350 --> 00:00:23,180
+We'll go in the order they were found: who found each one, the problem it solved,
+
+7
+00:00:23,030 --> 00:00:26,358
+what it says in plain words, and what it made possible.
+
+8
+00:00:26,708 --> 00:00:31,434
+And by the end, you'll see the one trick that most of them share.
+
+9
+00:00:35,750 --> 00:00:37,287
+It's 1687.
+
+10
+00:00:37,377 --> 00:00:41,530
+Isaac Newton publishes the Principia, with three laws of motion.
+
+11
+00:00:41,620 --> 00:00:44,592
+The second one does most of the work.
+
+12
+00:00:44,942 --> 00:00:48,248
+Before it, there was no single rule for how things move.
+
+13
+00:00:48,338 --> 00:00:52,947
+A cart, a cannonball and a planet each seemed to need their own explanation.
+
+14
+00:00:54,250 --> 00:00:55,964
+Newton wrote it in words.
+
+15
+00:00:56,054 --> 00:01:01,887
+The neat form, F equals m a, came later, from Leonhard Euler, in 1750.
+
+16
+00:01:02,237 --> 00:01:05,490
+In plain words: a force doesn't keep things moving.
+
+17
+00:01:05,580 --> 00:01:07,190
+It changes their motion.
+
+18
+00:01:07,280 --> 00:01:11,162
+Push twice as hard, and the motion changes twice as fast.
+
+19
+00:01:11,252 --> 00:01:14,324
+Push twice the mass, and it changes half as fast.
+
+20
+00:01:14,674 --> 00:01:17,931
+Every bridge, car and rocket is designed with it.
+
+21
+00:01:22,217 --> 00:01:28,287
+Newton's boldest idea: the force that pulls an apple down also holds the Moon in its
+
+22
+00:01:28,137 --> 00:01:28,710
+orbit.
+
+23
+00:01:29,060 --> 00:01:33,442
+The Moon is about sixty times farther from Earth's centre than the apple is.
+
+24
+00:01:33,532 --> 00:01:38,433
+If gravity weakens with distance squared, it's thirty six hundred times weaker up
+
+25
+00:01:38,283 --> 00:01:38,785
+there.
+
+26
+00:01:39,135 --> 00:01:42,581
+An apple falls 4.9 metres in its first second.
+
+27
+00:01:42,671 --> 00:01:47,296
+Divide by thirty six hundred, and you get about 1.4 millimetres.
+
+28
+00:01:47,386 --> 00:01:53,643
+And that's how far the Moon really falls toward us each second, as it curves around.
+
+29
+00:01:55,750 --> 00:02:00,672
+So every mass pulls on every other mass, weakening with the square of the distance.
+
+30
+00:02:00,762 --> 00:02:06,663
+In 1798, Henry Cavendish measured that pull between lead balls, pinning down the
+
+31
+00:02:06,513 --> 00:02:07,310
+number G.
+
+32
+00:02:07,660 --> 00:02:09,297
+Then it made a discovery.
+
+33
+00:02:09,387 --> 00:02:11,456
+Uranus was drifting off course.
+
+34
+00:02:11,546 --> 00:02:17,771
+In 1846, Urbain Le Verrier worked out where an unseen planet must be, tugging on it.
+
+35
+00:02:17,861 --> 00:02:20,190
+Astronomers looked, and found Neptune.
+
+36
+00:02:24,483 --> 00:02:30,087
+In the 1840s, most people thought heat was an invisible fluid, flowing from hot
+
+37
+00:02:29,937 --> 00:02:31,606
+things into cold ones.
+
+38
+00:02:31,956 --> 00:02:36,170
+James Joule let a falling weight spin paddles in a tank of water.
+
+39
+00:02:36,260 --> 00:02:40,970
+The water got slightly warmer, and the same drop always gave the same warming.
+
+40
+00:02:42,283 --> 00:02:47,178
+Joule, Julius Mayer and Hermann von Helmholtz reached the same conclusion.
+
+41
+00:02:47,268 --> 00:02:51,790
+Motion, height, heat and fuel are all forms of one thing: energy.
+
+42
+00:02:51,880 --> 00:02:55,105
+It changes form, but the total never changes.
+
+43
+00:02:55,455 --> 00:03:00,706
+For a falling ball: energy of motion plus energy of height stays the same all the
+
+44
+00:03:00,556 --> 00:03:01,272
+way down.
+
+45
+00:03:01,622 --> 00:03:07,623
+So a waterfall is slightly warmer at the bottom, about 0.23 degrees for a hundred
+
+46
+00:03:07,473 --> 00:03:08,417
+metre drop.
+
+47
+00:03:08,507 --> 00:03:11,476
+And a perpetual motion machine is impossible.
+
+48
+00:03:15,783 --> 00:03:21,312
+But if energy is never lost, why does hot tea always cool down, and never warm up by
+
+49
+00:03:21,162 --> 00:03:22,976
+taking heat from the room?
+
+50
+00:03:23,326 --> 00:03:28,502
+In the 1850s, Rudolf Clausius and William Thomson found a second law.
+
+51
+00:03:28,592 --> 00:03:33,214
+In 1865, Clausius named its key quantity: entropy.
+
+52
+00:03:33,304 --> 00:03:36,057
+Left to itself, entropy never goes down.
+
+53
+00:03:37,350 --> 00:03:42,075
+In 1877, Ludwig Boltzmann showed what entropy really is.
+
+54
+00:03:42,165 --> 00:03:46,946
+It counts the ways the tiny pieces of something can be arranged, without changing
+
+55
+00:03:46,796 --> 00:03:47,689
+how it looks.
+
+56
+00:03:48,039 --> 00:03:50,939
+Take a box with just a hundred gas molecules.
+
+57
+00:03:51,029 --> 00:03:56,405
+The chance that all of them are in the left half at once is one half, multiplied by
+
+58
+00:03:56,255 --> 00:03:57,853
+itself a hundred times.
+
+59
+00:03:57,943 --> 00:04:00,873
+That's less than one in a million trillion trillion.
+
+60
+00:04:01,223 --> 00:04:05,682
+Spread out has vastly more arrangements, so spread out is what you see.
+
+61
+00:04:05,772 --> 00:04:09,438
+That's why heat spreads, and why no engine can be perfect.
+
+62
+00:04:09,528 --> 00:04:12,719
+Boltzmann's formula is carved on his gravestone.
+
+63
+00:04:17,017 --> 00:04:22,841
+By the 1860s, electricity and magnetism were a pile of strange experiments.
+
+64
+00:04:22,931 --> 00:04:25,415
+James Clerk Maxwell pulled them together.
+
+65
+00:04:25,765 --> 00:04:28,441
+His theory is now written as four equations.
+
+66
+00:04:28,531 --> 00:04:30,576
+Charges make electric fields.
+
+67
+00:04:30,666 --> 00:04:33,268
+Magnetic field lines always loop back.
+
+68
+00:04:33,358 --> 00:04:36,878
+A changing magnetic field makes an electric field.
+
+69
+00:04:36,968 --> 00:04:41,224
+And currents, and changing electric fields, make magnetic fields.
+
+70
+00:04:42,517 --> 00:04:44,340
+Look at the last two.
+
+71
+00:04:44,430 --> 00:04:49,500
+Each changing field makes the other, so together they travel through empty space as
+
+72
+00:04:49,350 --> 00:04:49,915
+a wave.
+
+73
+00:04:50,265 --> 00:04:55,046
+Maxwell worked out its speed from measurements of magnets and charges on a lab
+
+74
+00:04:54,896 --> 00:04:55,403
+bench.
+
+75
+00:04:55,493 --> 00:04:58,318
+It came out as the speed of light.
+
+76
+00:04:58,408 --> 00:05:00,783
+Light is an electromagnetic wave.
+
+77
+00:05:01,133 --> 00:05:05,846
+In the 1880s, Heinrich Hertz made these waves with electric sparks.
+
+78
+00:05:05,936 --> 00:05:10,519
+Radio, Wi-Fi and every phone call ride on Maxwell's equations.
+
+79
+00:05:14,817 --> 00:05:17,904
+In 1900, physics had a glowing problem.
+
+80
+00:05:17,994 --> 00:05:23,677
+Hot iron glows red, then orange, then white, and no theory could get those colours
+
+81
+00:05:23,527 --> 00:05:24,082
+right.
+
+82
+00:05:24,172 --> 00:05:27,173
+One even predicted endless ultraviolet.
+
+83
+00:05:27,523 --> 00:05:31,854
+That year, Max Planck found a formula that fitted the measurements perfectly.
+
+84
+00:05:31,944 --> 00:05:36,582
+In December, he showed it only worked if light energy came out in fixed chunks.
+
+85
+00:05:37,883 --> 00:05:40,633
+Each chunk has an energy E equals h f.
+
+86
+00:05:40,723 --> 00:05:45,343
+That's a tiny number called Planck's constant, times the frequency of the light.
+
+87
+00:05:45,693 --> 00:05:48,806
+Think of a staircase instead of a ramp.
+
+88
+00:05:48,896 --> 00:05:50,842
+Red light comes in small steps.
+
+89
+00:05:50,932 --> 00:05:55,689
+Ultraviolet comes in tall ones, and a hot object can rarely afford them.
+
+90
+00:05:55,779 --> 00:05:57,600
+That tamed the ultraviolet.
+
+91
+00:05:57,950 --> 00:06:00,918
+That chunk, the quantum, started quantum physics.
+
+92
+00:06:01,008 --> 00:06:06,279
+Solar panels, LEDs and phone cameras all work one chunk of light at a time.
+
+93
+00:06:10,583 --> 00:06:16,691
+In 1905, Einstein, then a clerk at the Swiss patent office, wrote a paper just three
+
+94
+00:06:16,541 --> 00:06:17,471
+pages long.
+
+95
+00:06:17,821 --> 00:06:22,183
+It showed that when an object gives off energy, its mass goes down.
+
+96
+00:06:22,273 --> 00:06:25,681
+Turn that around, and you get E equals m c squared.
+
+97
+00:06:26,631 --> 00:06:29,134
+Mass is super concentrated energy.
+
+98
+00:06:29,224 --> 00:06:34,654
+And because c squared is enormous, a tiny bit of mass is worth a colossal amount of
+
+99
+00:06:34,504 --> 00:06:35,099
+energy.
+
+100
+00:06:36,383 --> 00:06:38,404
+That explained why the Sun shines.
+
+101
+00:06:38,494 --> 00:06:44,589
+In its core, hydrogen fuses into helium, and a helium atom weighs about 0.7 percent
+
+102
+00:06:44,439 --> 00:06:47,955
+less than the four hydrogen atoms that made it.
+
+103
+00:06:48,305 --> 00:06:50,310
+That missing mass becomes sunlight.
+
+104
+00:06:50,400 --> 00:06:53,206
+About four million tonnes of it, every second.
+
+105
+00:06:57,517 --> 00:07:00,072
+Newton's gravity had one tiny flaw.
+
+106
+00:07:00,162 --> 00:07:05,618
+Mercury's orbit slowly turns, and about 43 arcseconds per century of that turning
+
+107
+00:07:05,468 --> 00:07:07,060
+couldn't be explained.
+
+108
+00:07:07,410 --> 00:07:11,970
+In November 1915, Einstein finished general relativity.
+
+109
+00:07:12,060 --> 00:07:18,471
+Its field equations have the shape of space and time on the left, and the matter and
+
+110
+00:07:18,321 --> 00:07:20,409
+energy in it on the right.
+
+111
+00:07:20,759 --> 00:07:25,582
+Matter tells space-time how to curve, and curved space-time tells matter how to
+
+112
+00:07:25,432 --> 00:07:25,878
+move.
+
+113
+00:07:25,968 --> 00:07:27,490
+A planet isn't pulled.
+
+114
+00:07:27,580 --> 00:07:30,864
+It follows the straightest path through curved space-time.
+
+115
+00:07:32,150 --> 00:07:35,117
+It gave exactly the missing 43 arcseconds.
+
+116
+00:07:35,207 --> 00:07:41,256
+And in 1919, Arthur Eddington's eclipse expeditions saw starlight bend around the
+
+117
+00:07:41,106 --> 00:07:42,567
+Sun, as predicted.
+
+118
+00:07:42,917 --> 00:07:49,248
+GPS satellite clocks, high up and moving fast, gain about 38 millionths of a second
+
+119
+00:07:49,098 --> 00:07:49,695
+a day.
+
+120
+00:07:49,785 --> 00:07:54,712
+Without relativity's corrections, your map would drift about ten kilometres every
+
+121
+00:07:54,562 --> 00:07:54,948
+day.
+
+122
+00:07:59,250 --> 00:08:02,160
+By the 1920s, the atom was a mystery.
+
+123
+00:08:02,250 --> 00:08:04,646
+Why don't electrons fall into the nucleus?
+
+124
+00:08:04,736 --> 00:08:08,583
+And why does each element glow in only a few exact colours?
+
+125
+00:08:08,933 --> 00:08:15,291
+Over Christmas 1925, in the Swiss mountains, Erwin Schrödinger chased an idea: what
+
+126
+00:08:15,141 --> 00:08:17,909
+if an electron behaves like a wave?
+
+127
+00:08:19,217 --> 00:08:22,149
+Here's his equation, from 1926.
+
+128
+00:08:22,239 --> 00:08:26,344
+Psi is the electron's wave, and H with a hat is its energy.
+
+129
+00:08:26,434 --> 00:08:29,201
+It tells you how the wave changes over time.
+
+130
+00:08:29,551 --> 00:08:34,871
+A trapped wave can only vibrate in certain patterns, like a guitar string that plays
+
+131
+00:08:34,721 --> 00:08:35,733
+certain notes.
+
+132
+00:08:35,823 --> 00:08:41,094
+Around a nucleus, those patterns are fixed energy levels, and jumps between them
+
+133
+00:08:40,944 --> 00:08:43,015
+give each element its colours.
+
+134
+00:08:43,365 --> 00:08:48,394
+It explains chemistry, metals, and the semiconductors in every computer chip.
+
+135
+00:08:52,683 --> 00:08:56,424
+Schrödinger's equation ignores Einstein's relativity.
+
+136
+00:08:56,514 --> 00:09:01,737
+In 1928, the English physicist Paul Dirac wrote one that obeyed both.
+
+137
+00:09:02,087 --> 00:09:05,365
+It described the electron beautifully, spin and all.
+
+138
+00:09:05,455 --> 00:09:08,478
+But it had twice as many solutions as expected.
+
+139
+00:09:08,568 --> 00:09:12,391
+Half of them looked like an electron with the opposite charge.
+
+140
+00:09:13,683 --> 00:09:19,871
+In 1931, Dirac took those solutions seriously, and predicted the anti-electron.
+
+141
+00:09:20,221 --> 00:09:24,285
+The next year, Carl Anderson photographed one in cosmic rays.
+
+142
+00:09:24,375 --> 00:09:26,666
+Its track curved the wrong way.
+
+143
+00:09:26,756 --> 00:09:30,251
+It was the positron, the first antimatter ever seen.
+
+144
+00:09:31,550 --> 00:09:34,434
+Antimatter is used in hospitals every day.
+
+145
+00:09:34,524 --> 00:09:40,226
+In a PET scan, a patient gets a tiny dose of a substance that gives off positrons.
+
+146
+00:09:40,575 --> 00:09:46,446
+When a positron meets an electron, both vanish, and become two gamma rays flying off
+
+147
+00:09:46,296 --> 00:09:48,012
+in opposite directions.
+
+148
+00:09:48,102 --> 00:09:52,117
+A ring of detectors catches both, and traces where they came from.
+
+149
+00:09:53,067 --> 00:09:58,894
+That's Dirac's antimatter and E equals m c squared, showing doctors what's happening
+
+150
+00:09:58,744 --> 00:09:59,975
+inside the body.
+
+151
+00:10:01,283 --> 00:10:02,911
+So that's ten equations.
+
+152
+00:10:03,001 --> 00:10:05,783
+And here's the trick most of them share.
+
+153
+00:10:05,873 --> 00:10:10,320
+Each one showed that two things which looked separate were really one.
+
+154
+00:10:10,670 --> 00:10:12,541
+The apple and the Moon.
+
+155
+00:10:12,631 --> 00:10:13,904
+Heat and motion.
+
+156
+00:10:13,994 --> 00:10:16,584
+Electricity, magnetism and light.
+
+157
+00:10:16,674 --> 00:10:18,006
+Mass and energy.
+
+158
+00:10:18,096 --> 00:10:20,044
+Gravity and the shape of space.
+
+159
+00:10:20,394 --> 00:10:23,965
+Most of them are written in calculus, the maths of change.
+
+160
+00:10:24,055 --> 00:10:29,154
+To start reading them, watch Calculus Finally Makes Sense, With Pictures, here on
+
+161
+00:10:29,004 --> 00:10:29,887
+the channel.
