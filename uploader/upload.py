@@ -18,6 +18,11 @@ Rails:
     long videos can sit on a branch that is replaced batch by batch instead of growing main's history.
   - Long videos: a "thumbnail" (png/jpg) and "captions" (.srt) in the item are set after the upload.
     If one of those fails, the upload is still recorded, the step is retried on the next run, and the run stops.
+  - Replacements: an item with "replaces" (an old private video id) and "replaces_item" (the queue item it stands in
+    for) is a new version of a video already scheduled. It is uploaded at the same public time; then, only if the old
+    copy is still private, the old copy is deleted, and the ledger points replaces_item at the new id so later
+    "{url:...}" links use it. A replacement within 60 minutes of its time is skipped (the old copy goes out as planned),
+    and the run carries on. A public old copy is never deleted, and NEVER_DELETE ids are never touched.
   - "{url:ITEM_ID}" in a description becomes https://youtu.be/<id> of an item already uploaded
     (how each day's Shorts link to that day's long video). The run stops if that item isn't up yet.
 
@@ -49,7 +54,9 @@ class DailyLimit(Exception):
 
 # YouTube Data API quota costs, from developers.google.com/youtube/v3/determine_quota_cost (read 23 Dec 2026).
 # videos.insert has its own bucket (100 calls a day, 1 each); everything else comes out of the 10,000 units.
-COST = {"channels.list": 1, "playlistItems.list": 1, "videos.list": 1, "thumbnails.set": 50, "captions.insert": 400}
+COST = {"channels.list": 1, "playlistItems.list": 1, "videos.list": 1, "thumbnails.set": 50, "captions.insert": 400,
+        "videos.delete": 50}
+NEVER_DELETE = {"FpNBW6XVGJE"}  # Ahsan's own "Circles Draw Pi"; never touched
 PACIFIC = timezone(timedelta(hours=-8))  # quota day boundary; YouTube resets at midnight Pacific
 
 
@@ -90,6 +97,8 @@ class Budget:
         """Units an item still needs: the upload check plus any thumbnail and captions not yet done."""
         rec = rec or {}
         units = 0 if rec.get("video_id") else COST["videos.list"]
+        if it.get("replaces") and not rec.get("video_id"):
+            units += COST["videos.list"] + COST["videos.delete"]
         for key, call in (("thumbnail", "thumbnails.set"), ("captions", "captions.insert")):
             if it.get(key) and rec.get(key) != "done":
                 units += COST[call]
@@ -243,6 +252,29 @@ def add_captions(tok, vid, f):
         raise Stop(f"captions for {vid} refused (HTTP {r.status_code})")
 
 
+def replace_old(tok, it, rec, led):
+    """Delete the old private copy that this upload replaces. Called only after the new upload is confirmed scheduled."""
+    old = it["replaces"]
+    if old in NEVER_DELETE or old == rec["video_id"]:
+        raise Stop(f"{it['id']}: refusing to delete {old}")
+    items = api(tok, "GET", "videos", params={"part": "status", "id": old}).get("items", [])
+    if not items:
+        log(f"{it['id']}: old copy {old} is already gone")
+        rec["replaced"] = old
+    else:
+        st = items[0].get("status", {})
+        if st.get("privacyStatus") != "private":
+            raise Stop(f"{it['id']}: old copy {old} is {st.get('privacyStatus')}, not private; both copies now exist, "
+                       f"the new one is {rec['video_id']} and still private. A person must decide which goes.")
+        api(tok, "DELETE", "videos", params={"id": old})
+        rec["replaced"] = old
+        log(f"{it['id']}: deleted the old private copy {old}")
+    tgt = it.get("replaces_item")
+    if tgt:
+        prev = led["uploaded"].get(tgt, {})
+        led["uploaded"][tgt] = dict(prev, video_id=rec["video_id"], old_video_id=old, replaced_by=it["id"])
+
+
 def extras(tok, it, rec, dry):
     """Thumbnail and captions for an uploaded long video; records each step so a failure is retried."""
     for key, fn in (("thumbnail", set_thumbnail), ("captions", add_captions)):
@@ -297,11 +329,16 @@ def main():
                     finally:
                         save(led)
                 continue
-            if it["title"].strip().lower() in on_channel:
+            when = datetime.fromisoformat(it["publish_at"])
+            if it.get("replaces"):
+                if when - now < timedelta(minutes=60):
+                    log(f"skip {it['id']}: too close to {it['publish_at']}; the old copy {it['replaces']} goes out as planned")
+                    led["uploaded"][it["id"]] = {"state": "replacement_too_late"}
+                    continue
+            elif it["title"].strip().lower() in on_channel:
                 log(f"skip {it['id']}: a video with this title is already on the channel")
                 led["uploaded"][it["id"]] = {"state": "already_on_channel"}
                 continue
-            when = datetime.fromisoformat(it["publish_at"])
             if when - now < timedelta(minutes=30):
                 raise Stop(f"{it['id']} was due {it['publish_at']} and is not up; not uploading it late without a person deciding")
             f = find_file(it["file"])
@@ -323,7 +360,8 @@ def main():
                     "status": {"privacyStatus": "private", "publishAt": when.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%S.000Z"),
                                "selfDeclaredMadeForKids": bool(q["made_for_kids"]), "embeddable": True, "license": "youtube"}}
             if a.dry_run:
-                log(f"[dry run] would upload {it['id']} \"{it['title']}\" ({f.stat().st_size / 1e6:.1f} MB) to go public {it['publish_at']}")
+                log(f"[dry run] would upload {it['id']} \"{it['title']}\" ({f.stat().st_size / 1e6:.1f} MB) to go public {it['publish_at']}"
+                    + (f", then delete the old private copy {it['replaces']}" if it.get("replaces") else ""))
                 for key in ("thumbnail", "captions"):
                     if it.get(key) and find_file(it[key]) is None:
                         raise Stop(f"{key} file {it[key]} for {it['id']} is missing")
@@ -339,6 +377,11 @@ def main():
             rec = {"video_id": vid, "publish_at": it["publish_at"], "at": now.isoformat()}
             led["uploaded"][it["id"]] = rec
             save(led)
+            if it.get("replaces"):
+                try:
+                    replace_old(tok, it, rec, led)
+                finally:
+                    save(led)
             remove_file(f)
             log(f"uploaded {it['id']} \"{it['title']}\": https://youtu.be/{vid}, public {it['publish_at']}")
             done += 1
