@@ -1288,6 +1288,461 @@
    "publish_at": "2027-01-01T19:00:00+05:00",
    "replaces": "R-HObkBlLBE",
    "replaces_item": "video09"
+  },
+  {
+   "id": "video16",
+   "file": "v16.mp4",
+   "thumbnail": "v16-thumb.png",
+   "captions": "v16.srt",
+   "title": "Fourier Series, Finally Explained",
+   "description": "How can a chain of spinning circles draw pi, a star, or almost any shape? We start with one circle and the sine wave it draws, stack circles on circles, build a square wave with sharp corners out of smooth waves, and find out how to choose the right circles by testing one speed at a time. Then the one thing circles always get slightly wrong, the Gibbs phenomenon, and where Fourier series turn up in your music, photos, MRI scans and radios.\n\n0:00 150 circles drawing pi\n0:29 What does one circle draw?\n1:18 What if circles ride circles?\n2:14 Can circles make a corner?\n4:25 How do you choose the circles?\n6:22 Can they draw any shape?\n7:55 Where do you meet it?\n8:57 So, how do they draw pi?\n\nAll of High School Physics in 22 Minutes: https://youtu.be/fTVB6p7luDU\n\nClear as Pi: math and physics, finally explained with pictures. The narration uses an AI voice; every drawing is made in code.\n\n#maths #fourierseries #math",
+   "tags": [
+    "fourier series",
+    "fourier series explained",
+    "what is a fourier series",
+    "fourier transform explained",
+    "epicycles",
+    "circles drawing pi",
+    "epicycle drawing",
+    "square wave fourier series",
+    "gibbs phenomenon",
+    "sine waves explained",
+    "how jpeg compression works",
+    "how mp3 works",
+    "harmonics explained",
+    "fourier series for beginners",
+    "joseph fourier"
+   ],
+   "publish_at": "2027-01-08T19:00:00+05:00"
+  },
+  {
+   "id": "video16-short1",
+   "file": "v16-s1.mp4",
+   "title": "Spinning Circles Redraw a Hand-Drawn Star #maths",
+   "description": "A chain of 150 spinning circles, each with just a size, a speed and a starting angle, retraces a shaky hand-drawn star. The circles come from a Fourier series of the star's outline, its left-right and up-down wiggles treated as waves.\n\nFull video: {url:video16}\n\nClear as Pi: math and physics, finally explained with pictures. Narration uses an AI voice.\n\n#maths #fourierseries #math #shorts",
+   "tags": [
+    "maths",
+    "fourierseries",
+    "math",
+    "shorts"
+   ],
+   "publish_at": "2027-01-08T21:00:00+05:00"
+  },
+  {
+   "id": "video16-short2",
+   "file": "v16-s2.mp4",
+   "title": "How Smooth Waves Build a Square Wave #maths",
+   "description": "Add waves three, five and seven times as fast, each one third, one fifth and one seventh as tall, and smooth waves start to build a square wave with sharp corners. Only the odd speeds are needed, because the square's second half is an upside-down copy of its first.\n\nFull video: {url:video16}\n\nClear as Pi: math and physics, finally explained with pictures. Narration uses an AI voice.\n\n#maths #fourierseries #math #shorts",
+   "tags": [
+    "maths",
+    "fourierseries",
+    "math",
+    "shorts"
+   ],
+   "publish_at": "2027-01-09T01:00:00+05:00"
+  },
+  {
+   "id": "video16-short3",
+   "file": "v16-s3.mp4",
+   "title": "The Gibbs Phenomenon: Why Circles Overshoot Every Jump #maths",
+   "description": "At a sudden jump, a sum of waves always overshoots by about 9% of the jump, however many waves you add: the spike gets thinner but never shorter. It's called the Gibbs phenomenon.\n\nFull video: {url:video16}\n\nClear as Pi: math and physics, finally explained with pictures. Narration uses an AI voice.\n\n#maths #fourierseries #math #shorts",
+   "tags": [
+    "maths",
+    "fourierseries",
+    "math",
+    "shorts"
+   ],
+   "publish_at": "2027-01-09T05:00:00+05:00"
+  },
+  {
+   "id": "video17",
+   "file": "v17.mp4",
+   "thumbnail": "v17-thumb.png",
+   "captions": "v17.srt",
+   "title": "What Sound Actually Is",
+   "description": "Sound isn't air flying from a speaker to your ear: it's a push, passed from molecule to molecule while each one shuffles in place. With that one picture we see why sound crosses steel 17 times faster than air, what pitch and decibels really measure, why a violin and a flute playing the same note sound different, how echoes work, and why space is silent.\n\n0:00 One shuffling molecule\n0:35 A push, passed along\n1:52 How fast it travels\n3:40 Pitch and loudness\n5:08 Same note, different sound\n7:01 Echoes and silence\n\nAll of High School Physics in 22 Minutes: https://youtu.be/fTVB6p7luDU\n\nClear as Pi: math and physics, finally explained with pictures. The narration uses an AI voice; every drawing is made in code.\n\n#physics #sound #science",
+   "tags": [
+    "what is sound",
+    "how sound works",
+    "sound waves explained",
+    "what is a sound wave",
+    "speed of sound",
+    "speed of sound in water",
+    "speed of sound in steel",
+    "pitch and frequency",
+    "what is a decibel",
+    "decibel scale",
+    "harmonics explained",
+    "timbre",
+    "why is space silent",
+    "echo explained",
+    "longitudinal waves"
+   ],
+   "publish_at": "2027-01-09T19:00:00+05:00"
+  },
+  {
+   "id": "video17-short1",
+   "file": "v17-s1.mp4",
+   "title": "Why a Violin Sounds Like a Violin: Harmonics #physics",
+   "description": "A violin's A is really many notes at once: 440 hertz plus quieter harmonics at 880, 1,320 and so on. Added together, they bend a smooth wave into the sawtooth shape that gives the violin its voice.\n\nFull video: {url:video17}\n\nClear as Pi: math and physics, finally explained with pictures. Narration uses an AI voice.\n\n#physics #music #sound #shorts",
+   "tags": [
+    "physics",
+    "music",
+    "sound",
+    "shorts"
+   ],
+   "publish_at": "2027-01-09T21:00:00+05:00"
+  },
+  {
+   "id": "video17-short2",
+   "file": "v17-s2.mp4",
+   "title": "Sound Travels 17 Times Faster Through Steel Than Air #physics",
+   "description": "Sound moves at about 343 metres per second in air, 1,480 in water and 5,900 in steel. Stiffness wins over weight, which is why you can hear a tap through a metal railing before you hear it through the air.\n\nFull video: {url:video17}\n\nClear as Pi: math and physics, finally explained with pictures. Narration uses an AI voice.\n\n#physics #science #sound #shorts",
+   "tags": [
+    "physics",
+    "science",
+    "sound",
+    "shorts"
+   ],
+   "publish_at": "2027-01-10T01:00:00+05:00"
+  },
+  {
+   "id": "video17-short3",
+   "file": "v17-s3.mp4",
+   "title": "Why There Is No Sound in Space #space",
+   "description": "Sound is molecules pushing their neighbours, so with nothing to push, there's no sound. In 1660 Robert Boyle pumped the air out of a jar and the ringing inside faded away; space is far emptier than any jar.\n\nFull video: {url:video17}\n\nClear as Pi: math and physics, finally explained with pictures. Narration uses an AI voice.\n\n#space #physics #science #shorts",
+   "tags": [
+    "space",
+    "physics",
+    "science",
+    "shorts"
+   ],
+   "publish_at": "2027-01-10T05:00:00+05:00"
+  },
+  {
+   "id": "video18",
+   "file": "v18.mp4",
+   "thumbnail": "v18-thumb.png",
+   "captions": "v18.srt",
+   "title": "All of Statistics, Finally Explained",
+   "description": "Statistics turns a pile of numbers into a few honest sentences. In ten minutes we cover the mean, median and mode (and when the average misleads), the standard deviation drawn as real squares, why the bell curve shows up everywhere (a Galton board fills up in front of you), how polls and margins of error work, correlation versus causation, and three ways graphs lie with true numbers. Every data set in the video is made up for teaching.\n\n0:00 A pile of numbers\n0:37 Finding the middle\n2:13 Measuring the spread\n3:21 The bell curve\n5:23 Samples and polls\n6:58 Correlation and cause\n8:12 How graphs lie\n\nAll of High School Physics in 22 Minutes: https://youtu.be/fTVB6p7luDU\n\nClear as Pi: math and physics, finally explained with pictures. The narration uses an AI voice; every drawing is made in code.\n\n#statistics #maths #math",
+   "tags": [
+    "statistics",
+    "statistics for beginners",
+    "statistics explained",
+    "mean median mode",
+    "standard deviation explained",
+    "what is standard deviation",
+    "normal distribution",
+    "bell curve",
+    "galton board",
+    "central limit theorem",
+    "margin of error",
+    "correlation vs causation",
+    "misleading graphs",
+    "how polls work",
+    "basic statistics"
+   ],
+   "publish_at": "2027-01-10T19:00:00+05:00"
+  },
+  {
+   "id": "video18-short1",
+   "file": "v18-s1.mp4",
+   "title": "Random Balls Always Pile Into a Bell Curve #maths",
+   "description": "Drop balls through rows of pegs and they always pile up into a bell curve. Each ball's spot is the sum of many random left-or-right bounces, and there are far more paths to the middle than to the edges.\n\nFull video: {url:video18}\n\nClear as Pi: math and physics, finally explained with pictures. Narration uses an AI voice.\n\n#maths #statistics #bellcurve #shorts",
+   "tags": [
+    "maths",
+    "statistics",
+    "bellcurve",
+    "shorts"
+   ],
+   "publish_at": "2027-01-10T21:00:00+05:00"
+  },
+  {
+   "id": "video18-short2",
+   "file": "v18-s2.mp4",
+   "title": "How One Rich Person Breaks the Average #maths",
+   "description": "Nine people earning 40,000 and one earning 10 million: the mean says everyone in the room is a millionaire. The median still says 40,000, which is why lopsided things like incomes use the median (made-up numbers).\n\nFull video: {url:video18}\n\nClear as Pi: math and physics, finally explained with pictures. Narration uses an AI voice.\n\n#maths #statistics #average #shorts",
+   "tags": [
+    "maths",
+    "statistics",
+    "average",
+    "shorts"
+   ],
+   "publish_at": "2027-01-11T01:00:00+05:00"
+  },
+  {
+   "id": "video18-short3",
+   "file": "v18-s3.mp4",
+   "title": "How a Bar Chart Makes 4% Look Three Times Bigger #maths",
+   "description": "Two bars of 50 and 52 can look three times different when the axis starts at 49 instead of zero. Start it at zero and the gap is just 4% (made-up sales).\n\nFull video: {url:video18}\n\nClear as Pi: math and physics, finally explained with pictures. Narration uses an AI voice.\n\n#maths #statistics #dataviz #shorts",
+   "tags": [
+    "maths",
+    "statistics",
+    "dataviz",
+    "shorts"
+   ],
+   "publish_at": "2027-01-11T05:00:00+05:00"
+  },
+  {
+   "id": "video19",
+   "file": "v19.mp4",
+   "thumbnail": "v19-thumb.png",
+   "captions": "v19.srt",
+   "title": "Gravity, From Newton to Einstein",
+   "description": "Gravity has been explained twice, and the two answers could hardly be more different. Follow the story from Newton's inverse-square law and orbits as falling sideways, through Mercury's stubborn orbit and Einstein's room with no windows, to curved space and time, the 1919 eclipse, the clocks in GPS satellites and the gravitational waves LIGO caught in 2015.\n\n0:00 Gravity, explained twice\n0:36 The inverse-square law\n1:57 Falling sideways\n3:19 Two cracks in Newton\n4:37 The room with no windows\n5:48 Curved space and time\n7:15 Three tests\n\nAll of High School Physics in 22 Minutes: https://youtu.be/fTVB6p7luDU\n\nClear as Pi: math and physics, finally explained with pictures. The narration uses an AI voice; every drawing is made in code.\n\n#physics #gravity #einstein",
+   "tags": [
+    "what is gravity",
+    "gravity explained",
+    "newton vs einstein gravity",
+    "general relativity explained",
+    "curved spacetime",
+    "is gravity a force",
+    "newton's law of gravity",
+    "inverse square law",
+    "how do orbits work",
+    "mercury perihelion precession",
+    "equivalence principle",
+    "1919 eclipse einstein",
+    "gps relativity",
+    "gravitational waves explained",
+    "ligo black holes"
+   ],
+   "publish_at": "2027-01-11T19:00:00+05:00"
+  },
+  {
+   "id": "video19-short1",
+   "file": "v19-s1.mp4",
+   "title": "The Space Station Is Falling Right Now #physics",
+   "description": "The space station isn't floating above gravity: it's falling, all the time, while moving sideways so fast that the Earth's curved surface drops away beneath it. Newton drew it as a cannon on a giant mountain: fire the ball at about 8 kilometres a second, and it falls all the way around the planet.\n\nFull video: {url:video19}\n\nClear as Pi: math and physics, finally explained with pictures. Narration uses an AI voice.\n\n#physics #gravity #space #shorts",
+   "tags": [
+    "physics",
+    "gravity",
+    "space",
+    "shorts"
+   ],
+   "publish_at": "2027-01-11T21:00:00+05:00"
+  },
+  {
+   "id": "video19-short2",
+   "file": "v19-s2.mp4",
+   "title": "Why GPS Needs Einstein to Work #physics",
+   "description": "GPS satellite clocks sit in weaker gravity, so they run about 45 millionths of a second a day fast, and their speed slows them by about 7. Left alone, that 38-microsecond gain would push your position off by around 10 kilometres a day, so the clocks are set to tick slow before launch.\n\nFull video: {url:video19}\n\nClear as Pi: math and physics, finally explained with pictures. Narration uses an AI voice.\n\n#physics #einstein #gps #shorts",
+   "tags": [
+    "physics",
+    "einstein",
+    "gps",
+    "shorts"
+   ],
+   "publish_at": "2027-01-12T01:00:00+05:00"
+  },
+  {
+   "id": "video19-short3",
+   "file": "v19-s3.mp4",
+   "title": "The Day We Caught Space Stretching #physics",
+   "description": "On 14 September 2015, a ripple in space-time from two black holes that merged about 1.3 billion years ago passed through the two LIGO detectors. It stretched and squeezed their 4-kilometre arms by far less than the width of a proton, and they measured it.\n\nFull video: {url:video19}\n\nClear as Pi: math and physics, finally explained with pictures. Narration uses an AI voice.\n\n#physics #blackholes #science #shorts",
+   "tags": [
+    "physics",
+    "blackholes",
+    "science",
+    "shorts"
+   ],
+   "publish_at": "2027-01-12T05:00:00+05:00"
+  },
+  {
+   "id": "video20",
+   "file": "v20.mp4",
+   "thumbnail": "v20-thumb.png",
+   "captions": "v20.srt",
+   "title": "Exponential Growth Is Weirder Than You Think",
+   "description": "Doubling sounds harmless, until you put rice on a chessboard and the last square alone holds over nine quintillion grains. We work it out exactly, then see why a lily pond is half empty one day before it's full, how the rule of 72 finds doubling times, why real growth always bends into an S-curve, how half-lives date old bones, and why our gut keeps expecting straight lines.\n\n0:00 Rice on a chessboard\n0:52 How big does doubling get?\n2:27 When is the pond half covered?\n3:38 How long until it doubles?\n5:13 Why can't it grow forever?\n6:38 What if it runs backwards?\n8:02 Why does your gut get it wrong?\n\nAll of High School Physics in 22 Minutes: https://youtu.be/fTVB6p7luDU\n\nClear as Pi: math and physics, finally explained with pictures. The narration uses an AI voice; every drawing is made in code.\n\n#maths #exponentialgrowth #math",
+   "tags": [
+    "exponential growth",
+    "exponential growth explained",
+    "what is exponential growth",
+    "rice on a chessboard",
+    "wheat and chessboard problem",
+    "lily pad puzzle",
+    "lily pond riddle",
+    "rule of 72",
+    "compound interest explained",
+    "logistic growth",
+    "s curve",
+    "carrying capacity",
+    "half life explained",
+    "carbon dating",
+    "exponential growth bias"
+   ],
+   "publish_at": "2027-01-12T19:00:00+05:00"
+  },
+  {
+   "id": "video20-short1",
+   "file": "v20-s1.mp4",
+   "title": "When Is the Lily Pond Half Covered? #maths",
+   "description": "If lily pads double every day and cover a pond on day 30, the pond is only half covered on day 29. On day 25 they cover about 3%, and it still looks like there's plenty of time.\n\nFull video: {url:video20}\n\nClear as Pi: math and physics, finally explained with pictures. Narration uses an AI voice.\n\n#maths #exponentialgrowth #puzzle #shorts",
+   "tags": [
+    "maths",
+    "exponentialgrowth",
+    "puzzle",
+    "shorts"
+   ],
+   "publish_at": "2027-01-12T21:00:00+05:00"
+  },
+  {
+   "id": "video20-short2",
+   "file": "v20-s2.mp4",
+   "title": "How Much Rice Is on the Last Chessboard Square? #maths",
+   "description": "Put one grain of rice on the first square of a chessboard and double it on every square. The last square alone gets 2 to the power 63 grains, about 9.2 quintillion.\n\nFull video: {url:video20}\n\nClear as Pi: math and physics, finally explained with pictures. Narration uses an AI voice.\n\n#maths #chess #exponentialgrowth #shorts",
+   "tags": [
+    "maths",
+    "chess",
+    "exponentialgrowth",
+    "shorts"
+   ],
+   "publish_at": "2027-01-13T01:00:00+05:00"
+  },
+  {
+   "id": "video20-short3",
+   "file": "v20-s3.mp4",
+   "title": "Could One Bacterium Outweigh the Earth in Two Days? #science",
+   "description": "In ideal lab conditions, E. coli can divide about every 20 minutes, which is 144 doublings in two days. If nothing stopped it, one cell's descendants would weigh thousands of times more than the Earth, which is why real growth always hits a limit.\n\nFull video: {url:video20}\n\nClear as Pi: math and physics, finally explained with pictures. Narration uses an AI voice.\n\n#science #biology #maths #shorts",
+   "tags": [
+    "science",
+    "biology",
+    "maths",
+    "shorts"
+   ],
+   "publish_at": "2027-01-13T05:00:00+05:00"
+  },
+  {
+   "id": "video21",
+   "file": "v21.mp4",
+   "thumbnail": "v21-thumb.png",
+   "captions": "v21.srt",
+   "title": "How Magnets Actually Work",
+   "description": "How do magnets actually work? We watch iron filings draw a magnet's field, cut a magnet in half (and get two magnets), see Ørsted's 1820 discovery that moving charge makes magnetism, and find the tiny magnet inside every electron. Then: why iron sticks and wood doesn't, why the Earth is a magnet, how electromagnets switch on and off, and why heating iron past 770 °C wipes out its magnetism.\n\n0:00 What pulls the paperclip?\n0:42 Lines you can see\n2:00 Always in pairs\n3:01 Charges on the move\n4:09 Every electron is a magnet\n5:20 Why iron is different\n6:31 The Earth is a magnet\n7:37 Electromagnets\n8:34 Too hot to be a magnet\n\nAll of High School Physics in 22 Minutes: https://youtu.be/fTVB6p7luDU\n\nClear as Pi: math and physics, finally explained with pictures. The narration uses an AI voice; every drawing is made in code.\n\n#physics #magnets #science",
+   "tags": [
+    "how magnets work",
+    "how do magnets work",
+    "magnetism explained",
+    "magnetic field lines",
+    "iron filings magnetic field",
+    "why can't you cut a magnet in half",
+    "magnetic monopole",
+    "magnetic domains",
+    "electron spin magnetism",
+    "why is iron magnetic",
+    "earth's magnetic field",
+    "how a compass works",
+    "electromagnet explained",
+    "curie temperature",
+    "oersted experiment"
+   ],
+   "publish_at": "2027-01-13T19:00:00+05:00"
+  },
+  {
+   "id": "video21-short1",
+   "file": "v21-s1.mp4",
+   "title": "Iron Filings Draw a Magnet's Invisible Field #physics",
+   "description": "Sprinkle iron filings around a magnet and each sliver turns to line up with the invisible field, crowding where it is strongest. Join them up and you get field lines, which run from north to south and never cross.\n\nFull video: {url:video21}\n\nClear as Pi: math and physics, finally explained with pictures. Narration uses an AI voice.\n\n#physics #magnets #science #shorts",
+   "tags": [
+    "physics",
+    "magnets",
+    "science",
+    "shorts"
+   ],
+   "publish_at": "2027-01-13T21:00:00+05:00"
+  },
+  {
+   "id": "video21-short2",
+   "file": "v21-s2.mp4",
+   "title": "Cut a Magnet in Half and You Get Two Magnets #physics",
+   "description": "Cut a bar magnet in half and two new poles appear at the cut, giving two complete magnets. Keep cutting down to a single atom and every piece still has a north and a south; a lone north pole has never been found.\n\nFull video: {url:video21}\n\nClear as Pi: math and physics, finally explained with pictures. Narration uses an AI voice.\n\n#physics #magnets #science #shorts",
+   "tags": [
+    "physics",
+    "magnets",
+    "science",
+    "shorts"
+   ],
+   "publish_at": "2027-01-14T01:00:00+05:00"
+  },
+  {
+   "id": "video21-short3",
+   "file": "v21-s3.mp4",
+   "title": "Why Heating a Magnet Ruins It #physics",
+   "description": "Heat jiggles iron's atoms until their tiny electron magnets fall out of line. At iron's Curie temperature, 770 °C, the magnetism vanishes and a magnet won't even pick it up.\n\nFull video: {url:video21}\n\nClear as Pi: math and physics, finally explained with pictures. Narration uses an AI voice.\n\n#physics #magnets #science #shorts",
+   "tags": [
+    "physics",
+    "magnets",
+    "science",
+    "shorts"
+   ],
+   "publish_at": "2027-01-14T05:00:00+05:00"
+  },
+  {
+   "id": "video22",
+   "file": "v22.mp4",
+   "thumbnail": "v22-thumb.png",
+   "captions": "v22.srt",
+   "title": "Every Kind of Number, Explained",
+   "description": "Every kind of number was invented because the old numbers got stuck. We meet them in order (counting numbers, zero, negatives, fractions, irrationals with a picture proof that root 2 is not a fraction, the real numbers, and imaginary and complex numbers as a quarter turn), each introduced by the problem it solved, and finish with two different sizes of infinity.\n\n0:00 Every number solved a problem\n0:42 Counting and zero\n1:30 Negative numbers\n2:38 Fractions\n3:50 Irrational numbers\n6:05 The real numbers\n6:58 Imaginary and complex\n8:44 Two sizes of infinity\n\nAll of High School Physics in 22 Minutes: https://youtu.be/fTVB6p7luDU\n\nClear as Pi: math and physics, finally explained with pictures. The narration uses an AI voice; every drawing is made in code.\n\n#maths #numbers #math",
+   "tags": [
+    "types of numbers",
+    "kinds of numbers",
+    "number systems",
+    "natural numbers",
+    "integers",
+    "rational numbers",
+    "irrational numbers",
+    "real numbers",
+    "complex numbers",
+    "imaginary numbers explained",
+    "why is root 2 irrational",
+    "proof root 2 is irrational",
+    "what is i in maths",
+    "countable and uncountable infinity",
+    "number sets explained"
+   ],
+   "publish_at": "2027-01-14T19:00:00+05:00"
+  },
+  {
+   "id": "video22-short1",
+   "file": "v22-s1.mp4",
+   "title": "This Spiral Draws Numbers That Never End #maths",
+   "description": "Every square root that isn't a whole number, like root 2, root 3 and root 5, can never be written as a fraction. This spiral of right triangles draws each square root from root 2 to root 17, the same range Theodorus is said to have covered in Plato's Theaetetus.\n\nFull video: {url:video22}\n\nClear as Pi: math and physics, finally explained with pictures. Narration uses an AI voice.\n\n#maths #math #irrationalnumbers #shorts",
+   "tags": [
+    "maths",
+    "math",
+    "irrationalnumbers",
+    "shorts"
+   ],
+   "publish_at": "2027-01-14T21:00:00+05:00"
+  },
+  {
+   "id": "video22-short2",
+   "file": "v22-s2.mp4",
+   "title": "A Picture Proof That Root 2 Is Irrational #maths",
+   "description": "If root 2 were a fraction a/b, one square would have exactly the area of two smaller ones. Slide the small squares into the corners and you get a smaller pair with the same property, again and again forever, which whole numbers can't do, so root 2 is irrational.\n\nFull video: {url:video22}\n\nClear as Pi: math and physics, finally explained with pictures. Narration uses an AI voice.\n\n#maths #math #proof #shorts",
+   "tags": [
+    "maths",
+    "math",
+    "proof",
+    "shorts"
+   ],
+   "publish_at": "2027-01-15T01:00:00+05:00"
+  },
+  {
+   "id": "video22-short3",
+   "file": "v22-s3.mp4",
+   "title": "Imaginary Numbers Were First Needed to Get the Answer 4 #maths",
+   "description": "In 1572, Rafael Bombelli studied x³ = 15x + 4, whose answer is plainly 4. The cubic formula only reached it through the square root of −121, and calculating with that \"impossible\" number anyway gave exactly 4.\n\nFull video: {url:video22}\n\nClear as Pi: math and physics, finally explained with pictures. Narration uses an AI voice.\n\n#maths #math #imaginarynumbers #shorts",
+   "tags": [
+    "maths",
+    "math",
+    "imaginarynumbers",
+    "shorts"
+   ],
+   "publish_at": "2027-01-15T05:00:00+05:00"
   }
  ]
 }
