@@ -68,41 +68,55 @@
    "captions": "done"
   },
   "short10": {
-   "video_id": "z0oQFrbkVrk",
+   "video_id": "o2MkcdYvL7A",
    "publish_at": "2026-12-27T21:00:00+05:00",
-   "at": "2026-12-24T13:56:03.401972+00:00"
+   "at": "2026-12-24T13:56:03.401972+00:00",
+   "old_video_id": "z0oQFrbkVrk",
+   "replaced_by": "short10-v2"
   },
   "short11": {
-   "video_id": "XENt9Kr-SIg",
+   "video_id": "it1pQumjQkU",
    "publish_at": "2026-12-28T01:00:00+05:00",
-   "at": "2026-12-24T13:56:03.401972+00:00"
+   "at": "2026-12-24T13:56:03.401972+00:00",
+   "old_video_id": "XENt9Kr-SIg",
+   "replaced_by": "short11-v2"
   },
   "short12": {
-   "video_id": "L9syQCnEtzw",
+   "video_id": "hTjOpqPZKC4",
    "publish_at": "2026-12-28T05:00:00+05:00",
-   "at": "2026-12-24T13:56:03.401972+00:00"
+   "at": "2026-12-24T13:56:03.401972+00:00",
+   "old_video_id": "L9syQCnEtzw",
+   "replaced_by": "short12-v2"
   },
   "video05": {
-   "video_id": "SgdK9clj-IA",
+   "video_id": "m5i2bRlapwY",
    "publish_at": "2026-12-28T19:00:00+05:00",
    "at": "2026-12-24T13:56:03.401972+00:00",
    "thumbnail": "done",
-   "captions": "done"
+   "captions": "done",
+   "old_video_id": "SgdK9clj-IA",
+   "replaced_by": "video05-v2"
   },
   "short13": {
-   "video_id": "DTQ11Cd_Rq0",
+   "video_id": "me9zX1Brq-4",
    "publish_at": "2026-12-28T21:00:00+05:00",
-   "at": "2026-12-24T13:56:03.401972+00:00"
+   "at": "2026-12-24T13:56:03.401972+00:00",
+   "old_video_id": "DTQ11Cd_Rq0",
+   "replaced_by": "short13-v2"
   },
   "short14": {
-   "video_id": "k3sww31s81c",
+   "video_id": "Rby5bLkaolI",
    "publish_at": "2026-12-29T01:00:00+05:00",
-   "at": "2026-12-25T13:50:26.821970+00:00"
+   "at": "2026-12-25T13:50:26.821970+00:00",
+   "old_video_id": "k3sww31s81c",
+   "replaced_by": "short14-v2"
   },
   "short15": {
-   "video_id": "iD1JaziMgZY",
+   "video_id": "XhOT9p8wzNE",
    "publish_at": "2026-12-29T05:00:00+05:00",
-   "at": "2026-12-25T13:50:26.821970+00:00"
+   "at": "2026-12-25T13:50:26.821970+00:00",
+   "old_video_id": "iD1JaziMgZY",
+   "replaced_by": "short15-v2"
   },
   "video06": {
    "video_id": "gPQe9_61bUs",
@@ -112,9 +126,11 @@
    "captions": "done"
   },
   "short16": {
-   "video_id": "SzrfQtAu60Q",
+   "video_id": "19FawBN6Vss",
    "publish_at": "2026-12-29T21:00:00+05:00",
-   "at": "2026-12-25T13:50:26.821970+00:00"
+   "at": "2026-12-25T13:50:26.821970+00:00",
+   "old_video_id": "SzrfQtAu60Q",
+   "replaced_by": "short16-v2"
   },
   "short17": {
    "video_id": "0HqLQx--RmM",
@@ -181,11 +197,61 @@
    "video_id": "6rtcuSNqU2U",
    "publish_at": "2027-01-01T21:00:00+05:00",
    "at": "2026-12-26T13:07:21.138410+00:00"
+  },
+  "short10-v2": {
+   "video_id": "o2MkcdYvL7A",
+   "publish_at": "2026-12-27T21:00:00+05:00",
+   "at": "2026-12-27T13:36:29.839936+00:00",
+   "replaced": "z0oQFrbkVrk"
+  },
+  "short11-v2": {
+   "video_id": "it1pQumjQkU",
+   "publish_at": "2026-12-28T01:00:00+05:00",
+   "at": "2026-12-27T13:36:29.839936+00:00",
+   "replaced": "XENt9Kr-SIg"
+  },
+  "short12-v2": {
+   "video_id": "hTjOpqPZKC4",
+   "publish_at": "2026-12-28T05:00:00+05:00",
+   "at": "2026-12-27T13:36:29.839936+00:00",
+   "replaced": "L9syQCnEtzw"
+  },
+  "video05-v2": {
+   "video_id": "m5i2bRlapwY",
+   "publish_at": "2026-12-28T19:00:00+05:00",
+   "at": "2026-12-27T13:36:29.839936+00:00",
+   "replaced": "SgdK9clj-IA",
+   "thumbnail": "done",
+   "captions": "done"
+  },
+  "short13-v2": {
+   "video_id": "me9zX1Brq-4",
+   "publish_at": "2026-12-28T21:00:00+05:00",
+   "at": "2026-12-27T13:36:29.839936+00:00",
+   "replaced": "DTQ11Cd_Rq0"
+  },
+  "short14-v2": {
+   "video_id": "Rby5bLkaolI",
+   "publish_at": "2026-12-29T01:00:00+05:00",
+   "at": "2026-12-27T13:36:29.839936+00:00",
+   "replaced": "k3sww31s81c"
+  },
+  "short15-v2": {
+   "video_id": "XhOT9p8wzNE",
+   "publish_at": "2026-12-29T05:00:00+05:00",
+   "at": "2026-12-27T13:36:29.839936+00:00",
+   "replaced": "iD1JaziMgZY"
+  },
+  "short16-v2": {
+   "video_id": "19FawBN6Vss",
+   "publish_at": "2026-12-29T21:00:00+05:00",
+   "at": "2026-12-27T13:36:29.839936+00:00",
+   "replaced": "SzrfQtAu60Q"
   }
  },
  "quota": {
-  "day": "2026-12-26",
-  "units": 914,
+  "day": "2026-12-27",
+  "units": 868,
   "uploads": 8
  }
 }
