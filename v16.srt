@@ -1,0 +1,619 @@
+1
+00:00:00,550 --> 00:00:02,524
+Can spinning circles draw anything?
+
+2
+00:00:02,614 --> 00:00:07,711
+These hundred and fifty circles are drawing pi, and none of them knows what pi looks
+
+3
+00:00:07,561 --> 00:00:08,005
+like.
+
+4
+00:00:08,095 --> 00:00:09,475
+Each one just spins.
+
+5
+00:00:10,425 --> 00:00:15,377
+By the end of this video, you'll know how to choose circles that can draw almost any
+
+6
+00:00:15,227 --> 00:00:20,123
+shape, the one place they always get slightly wrong, and why the same kind of maths
+
+7
+00:00:19,973 --> 00:00:22,295
+is hiding in every song on your phone.
+
+8
+00:00:22,645 --> 00:00:28,673
+We'll build it up one circle at a time, and come back for this pi at the end.
+
+9
+00:00:32,983 --> 00:00:36,510
+Start with one circle and a dot on its edge.
+
+10
+00:00:36,600 --> 00:00:39,549
+Spin it, and the dot just goes round.
+
+11
+00:00:39,899 --> 00:00:40,735
+Boring?
+
+12
+00:00:40,825 --> 00:00:42,029
+Watch its height.
+
+13
+00:00:42,119 --> 00:00:46,716
+Track how high the dot is as time passes, and it draws a smooth wave.
+
+14
+00:00:46,806 --> 00:00:48,230
+Up, down, up, down.
+
+15
+00:00:49,780 --> 00:00:54,698
+That wave is called a sine wave, and it's the simplest repeating shape there is.
+
+16
+00:00:55,983 --> 00:00:58,169
+Our circle has only three settings.
+
+17
+00:00:58,519 --> 00:01:01,513
+Its size sets how tall the wave is.
+
+18
+00:01:02,663 --> 00:01:05,327
+Its speed sets how quickly the wave repeats.
+
+19
+00:01:06,477 --> 00:01:09,268
+And its starting angle sets where the wave begins.
+
+20
+00:01:10,418 --> 00:01:12,478
+Size, speed, starting angle.
+
+21
+00:01:12,568 --> 00:01:17,438
+Keep those three in mind, because every circle in this video is just those three
+
+22
+00:01:17,288 --> 00:01:17,910
+numbers.
+
+23
+00:01:22,217 --> 00:01:27,462
+Now put a second, smaller circle on the dot of the first, spinning at its own speed.
+
+24
+00:01:27,812 --> 00:01:31,611
+The tip of the second circle no longer traces a plain circle.
+
+25
+00:01:31,701 --> 00:01:35,621
+It traces loops, a flower, a wobble, depending on the settings.
+
+26
+00:01:36,971 --> 00:01:41,568
+Add a third circle on the second, and a fourth on the third.
+
+27
+00:01:41,658 --> 00:01:44,395
+Each one rides on the one before.
+
+28
+00:01:44,485 --> 00:01:48,362
+The last tip draws a path that can twist into almost anything.
+
+29
+00:01:51,250 --> 00:01:52,688
+This idea is old.
+
+30
+00:01:52,778 --> 00:01:58,084
+Almost two thousand years ago, the astronomer Ptolemy used circles riding on circles
+
+31
+00:01:57,934 --> 00:02:01,338
+to predict where the planets would appear in the sky.
+
+32
+00:02:01,688 --> 00:02:06,540
+He was wrong about the planets circling the Earth, but his circles predicted their
+
+33
+00:02:06,390 --> 00:02:08,146
+positions surprisingly well.
+
+34
+00:02:08,496 --> 00:02:13,112
+They're called epicycles, and it turns out there's a deep reason they worked so
+
+35
+00:02:12,962 --> 00:02:13,395
+well.
+
+36
+00:02:17,683 --> 00:02:22,401
+Spinning circles can even build sharp corners, like the ones on this square wave.
+
+37
+00:02:22,751 --> 00:02:26,754
+It's flat on top, flat on the bottom, with sudden jumps between.
+
+38
+00:02:26,844 --> 00:02:28,344
+But circles are smooth.
+
+39
+00:02:28,434 --> 00:02:29,554
+Corners aren't.
+
+40
+00:02:29,644 --> 00:02:30,877
+It looks hopeless.
+
+41
+00:02:32,183 --> 00:02:35,880
+Start with one wave, a little taller than the square.
+
+42
+00:02:35,970 --> 00:02:37,353
+Close, but too round.
+
+43
+00:02:37,703 --> 00:02:42,594
+Now add a wave three times as fast, and one third as tall.
+
+44
+00:02:42,684 --> 00:02:44,598
+The top flattens a little.
+
+45
+00:02:44,948 --> 00:02:48,293
+Add one five times as fast, one fifth as tall.
+
+46
+00:02:48,383 --> 00:02:51,697
+Then seven times as fast, one seventh as tall.
+
+47
+00:02:52,047 --> 00:02:55,165
+Each new wave fixes the mistakes of the ones before.
+
+48
+00:02:55,255 --> 00:02:59,715
+Keep going, and the sum gets closer and closer to the square.
+
+49
+00:03:02,617 --> 00:03:05,489
+Why only the odd speeds, three, five, seven?
+
+50
+00:03:05,579 --> 00:03:07,076
+Look at the square.
+
+51
+00:03:07,166 --> 00:03:12,169
+The second half of each cycle is an exact upside-down copy of the first half.
+
+52
+00:03:13,319 --> 00:03:17,723
+A wave at an odd speed has that same flip built in.
+
+53
+00:03:18,073 --> 00:03:21,859
+A wave at two or four times the speed doesn't.
+
+54
+00:03:21,949 --> 00:03:26,123
+Its second half repeats the first half the right way up.
+
+55
+00:03:27,073 --> 00:03:32,993
+So the even speeds would spoil the flip, and the square has no use for them.
+
+56
+00:03:34,283 --> 00:03:39,146
+And remember, every one of those waves is just a spinning circle, seen from the
+
+57
+00:03:38,996 --> 00:03:39,444
+side.
+
+58
+00:03:39,794 --> 00:03:43,542
+So the square wave is really a chain of circles.
+
+59
+00:03:43,632 --> 00:03:49,270
+A big one, one a third the size spinning three times as fast, one a fifth the size
+
+60
+00:03:49,120 --> 00:03:51,879
+spinning five times as fast, and so on.
+
+61
+00:03:52,229 --> 00:03:54,762
+Watch the height of the last tip.
+
+62
+00:03:54,852 --> 00:03:56,213
+It traces the square.
+
+63
+00:04:00,017 --> 00:04:05,275
+In 1807, a French mathematician named Joseph Fourier made a bold claim, while
+
+64
+00:04:05,125 --> 00:04:07,929
+studying how heat spreads through metal.
+
+65
+00:04:08,279 --> 00:04:13,766
+He said that any repeating shape, even one with sharp corners and sudden jumps, can
+
+66
+00:04:13,616 --> 00:04:16,724
+be built by adding up simple waves like these.
+
+67
+00:04:17,074 --> 00:04:20,027
+Other mathematicians thought he was overreaching.
+
+68
+00:04:20,117 --> 00:04:23,701
+He was mostly right, and his idea now carries his name.
+
+69
+00:04:23,791 --> 00:04:25,075
+The Fourier series.
+
+70
+00:04:29,383 --> 00:04:32,683
+So how do you find the right circles for a shape?
+
+71
+00:04:32,773 --> 00:04:35,246
+You test one speed at a time.
+
+72
+00:04:35,596 --> 00:04:39,324
+Take your shape and a test wave at one speed.
+
+73
+00:04:39,414 --> 00:04:44,664
+Wherever the two are on the same side of the middle line, both up or both down, they
+
+74
+00:04:44,514 --> 00:04:45,028
+agree.
+
+75
+00:04:45,118 --> 00:04:48,481
+Wherever one is up and the other is down, they disagree.
+
+76
+00:04:48,831 --> 00:04:51,423
+Add up the agreement over one full cycle.
+
+77
+00:04:51,513 --> 00:04:58,124
+A big total means your shape contains a lot of that speed, so that circle should be
+
+78
+00:04:57,974 --> 00:04:58,435
+big.
+
+79
+00:04:59,385 --> 00:05:03,013
+A total near zero means that speed isn't in there at all.
+
+80
+00:05:04,317 --> 00:05:06,179
+Try it on the square.
+
+81
+00:05:06,269 --> 00:05:07,454
+Test speed one.
+
+82
+00:05:07,544 --> 00:05:14,129
+When the square is up, the test wave is up too, and when the square is down, so is
+
+83
+00:05:13,979 --> 00:05:14,836
+the wave.
+
+84
+00:05:14,926 --> 00:05:17,498
+They agree everywhere, so the total is big.
+
+85
+00:05:18,248 --> 00:05:19,773
+Now test speed two.
+
+86
+00:05:19,863 --> 00:05:26,523
+In each half of the square, the test wave spends half its time up and half its time
+
+87
+00:05:26,373 --> 00:05:26,916
+down.
+
+88
+00:05:27,006 --> 00:05:31,464
+The agreement and disagreement cancel exactly, and the total is zero.
+
+89
+00:05:32,414 --> 00:05:35,484
+So there's no speed-two circle in a square.
+
+90
+00:05:35,574 --> 00:05:39,189
+That's the same answer the flip gave us, found a second way.
+
+91
+00:05:40,483 --> 00:05:45,965
+To get the starting angle as well, you run the test twice for each speed.
+
+92
+00:05:46,315 --> 00:05:52,644
+Once with a wave that starts in the middle of its swing, and once with a wave that
+
+93
+00:05:52,494 --> 00:05:54,000
+starts at the top.
+
+94
+00:05:54,350 --> 00:05:58,114
+How the two totals compare tells you where that circle should begin.
+
+95
+00:06:00,417 --> 00:06:03,867
+Do that for every speed, and you get a list.
+
+96
+00:06:03,957 --> 00:06:08,143
+How big each circle should be, and where it should start.
+
+97
+00:06:08,493 --> 00:06:13,693
+For the square wave, the even speeds come out to zero, and the odd speeds shrink as
+
+98
+00:06:13,543 --> 00:06:15,276
+one, one third, one fifth.
+
+99
+00:06:15,366 --> 00:06:17,352
+Exactly the recipe we used.
+
+100
+00:06:18,102 --> 00:06:22,055
+That list is the shape, written as circles instead of as a drawing.
+
+101
+00:06:26,350 --> 00:06:27,124
+Yes.
+
+102
+00:06:27,214 --> 00:06:32,462
+A chain of spinning circles can retrace almost any closed drawing, even this shaky
+
+103
+00:06:32,312 --> 00:06:32,773
+star.
+
+104
+00:06:33,123 --> 00:06:38,210
+Trace around it, and write every point as a position left and right, and up and
+
+105
+00:06:38,060 --> 00:06:38,523
+down.
+
+106
+00:06:38,613 --> 00:06:43,774
+Run the same test for every speed, and you get a chain of circles.
+
+107
+00:06:44,124 --> 00:06:46,704
+Here's the trick that makes drawing possible.
+
+108
+00:06:46,794 --> 00:06:51,565
+A wave only goes up and down, but a drawing moves left and right as well.
+
+109
+00:06:51,655 --> 00:06:54,591
+So treat the two as waves at once.
+
+110
+00:06:54,941 --> 00:07:00,240
+A circle does both naturally, because its tip moves sideways and up and down as it
+
+111
+00:07:00,090 --> 00:07:00,617
+spins.
+
+112
+00:07:00,707 --> 00:07:05,539
+Some circles spin one way, some the other, and together they steer the tip anywhere
+
+113
+00:07:05,389 --> 00:07:06,216
+on the page.
+
+114
+00:07:07,517 --> 00:07:10,198
+With two circles, you get a rounded blob.
+
+115
+00:07:10,288 --> 00:07:13,078
+With five, the points appear, soft and round.
+
+116
+00:07:13,428 --> 00:07:18,148
+With a hundred and fifty, it's almost exactly the star, wobbles and all.
+
+117
+00:07:18,238 --> 00:07:20,089
+More circles, more detail.
+
+118
+00:07:22,583 --> 00:07:25,102
+Circles always overshoot a sudden jump.
+
+119
+00:07:25,192 --> 00:07:28,769
+It's the one place they always get slightly wrong.
+
+120
+00:07:29,119 --> 00:07:31,470
+Look at the square wave's cliff.
+
+121
+00:07:31,560 --> 00:07:35,832
+Right at the jump, the sum overshoots by about nine percent of the jump.
+
+122
+00:07:36,182 --> 00:07:41,280
+Add a thousand circles, a million, and that little spike gets thinner and thinner,
+
+123
+00:07:41,130 --> 00:07:42,848
+but it never shrinks away.
+
+124
+00:07:42,938 --> 00:07:44,737
+It's called the Gibbs phenomenon.
+
+125
+00:07:45,687 --> 00:07:50,708
+A closed drawing has no jumps, so its corners come out fine with enough circles.
+
+126
+00:07:50,798 --> 00:07:55,093
+Sudden jumps are the one thing smooth circles can never quite copy.
+
+127
+00:07:59,383 --> 00:08:01,484
+You hear Fourier series every day.
+
+128
+00:08:01,574 --> 00:08:05,064
+A musical note from a guitar isn't one clean wave.
+
+129
+00:08:05,414 --> 00:08:09,935
+It's a main wave, plus quieter waves at two, three, four times its speed.
+
+130
+00:08:10,285 --> 00:08:15,733
+The mix of those extra waves is a big part of why a guitar and a flute playing the
+
+131
+00:08:15,583 --> 00:08:17,412
+same note sound different.
+
+132
+00:08:18,717 --> 00:08:22,466
+Your phone uses close cousins of this idea to shrink files.
+
+133
+00:08:22,556 --> 00:08:28,101
+A JPEG photo stores small blocks of the picture as a recipe of waves, and quietly
+
+134
+00:08:27,951 --> 00:08:31,165
+throws away the tiny ones your eye won't miss.
+
+135
+00:08:31,515 --> 00:08:34,701
+MP3 music does much the same with sound.
+
+136
+00:08:34,791 --> 00:08:39,245
+It's a big part of why a whole album fits in your pocket.
+
+137
+00:08:40,550 --> 00:08:45,001
+Hospital MRI scanners build their images with Fourier's maths.
+
+138
+00:08:45,351 --> 00:08:50,552
+Radios use the same idea to pick one station out of many, by its frequency.
+
+139
+00:08:50,902 --> 00:08:53,783
+And it still describes the problem Fourier started with.
+
+140
+00:08:53,873 --> 00:08:56,851
+How heat spreads through a bar of metal.
+
+141
+00:09:01,150 --> 00:09:03,459
+So, back to where we started.
+
+142
+00:09:03,549 --> 00:09:07,269
+These hundred and fifty circles each have just three settings.
+
+143
+00:09:07,359 --> 00:09:09,928
+A size, a speed and a starting angle.
+
+144
+00:09:10,018 --> 00:09:13,918
+Chosen by testing one speed at a time, they add up to pi.
+
+145
+00:09:15,268 --> 00:09:17,056
+One circle draws a circle.
+
+146
+00:09:17,146 --> 00:09:18,578
+Five draw a blob.
+
+147
+00:09:18,668 --> 00:09:21,165
+Twenty draw something you can almost read.
+
+148
+00:09:21,255 --> 00:09:23,170
+A hundred and fifty draw pi.
+
+149
+00:09:24,320 --> 00:09:26,294
+Can spinning circles draw anything?
+
+150
+00:09:26,384 --> 00:09:27,278
+Almost.
+
+151
+00:09:27,368 --> 00:09:32,115
+Give them enough circles, and they can draw any closed shape you like.
+
+152
+00:09:32,205 --> 00:09:36,422
+Only at a sudden jump do they leave that tiny spike.
+
+153
+00:09:37,717 --> 00:09:41,403
+Every circle in this video was a sine wave in disguise.
+
+154
+00:09:41,493 --> 00:09:46,873
+If you want to see where sine waves come from, watch All of Trigonometry, Finally
+
+155
+00:09:46,723 --> 00:09:47,907
+Explained, next.

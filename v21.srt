@@ -1,0 +1,667 @@
+1
+00:00:00,550 --> 00:00:04,997
+Here's how magnets actually work, starting with something you've seen a hundred
+
+2
+00:00:04,847 --> 00:00:05,323
+times.
+
+3
+00:00:05,413 --> 00:00:10,106
+Hold a magnet near a paperclip, and the paperclip jumps across empty air.
+
+4
+00:00:11,056 --> 00:00:12,423
+Nothing touches it.
+
+5
+00:00:12,513 --> 00:00:15,930
+There's no string, and no push you can see.
+
+6
+00:00:16,020 --> 00:00:17,900
+So what's doing the pulling?
+
+7
+00:00:19,217 --> 00:00:25,692
+By the end of this video, you'll know why a magnet always has two poles, even when
+
+8
+00:00:25,542 --> 00:00:27,235
+you snap it in half.
+
+9
+00:00:27,325 --> 00:00:29,783
+Why it grabs iron but ignores wood.
+
+10
+00:00:29,873 --> 00:00:33,887
+And why heating it to 770 degrees wipes it out.
+
+11
+00:00:34,237 --> 00:00:37,700
+And all of it comes from one surprising fact.
+
+12
+00:00:37,790 --> 00:00:41,116
+Every electron in every atom is a tiny magnet.
+
+13
+00:00:45,817 --> 00:00:49,155
+Iron filings show you a magnet's invisible field.
+
+14
+00:00:49,245 --> 00:00:54,638
+Sprinkle them on paper over a magnet, tap the paper, and each tiny sliver of iron
+
+15
+00:00:54,488 --> 00:00:57,616
+turns to line up with the field where it lies.
+
+16
+00:00:57,966 --> 00:01:00,769
+Close to the ends, the slivers crowd together.
+
+17
+00:01:00,859 --> 00:01:03,157
+That's where the field is strongest.
+
+18
+00:01:03,247 --> 00:01:07,100
+Out to the sides, they spread apart, and the field grows weaker.
+
+19
+00:01:07,450 --> 00:01:10,223
+Join the slivers up, and you get field lines.
+
+20
+00:01:10,313 --> 00:01:16,372
+They leave the north pole, curve round through the air, and come back into the south
+
+21
+00:01:16,222 --> 00:01:16,724
+pole.
+
+22
+00:01:17,074 --> 00:01:22,403
+Two field lines never cross, because at each point the field can only point one way.
+
+23
+00:01:22,493 --> 00:01:25,080
+And the pattern was there all along.
+
+24
+00:01:25,170 --> 00:01:27,708
+The iron just lets you see it.
+
+25
+00:01:29,017 --> 00:01:32,004
+Field lines also explain pushing and pulling.
+
+26
+00:01:32,094 --> 00:01:37,107
+Put a north pole facing a south pole, and the lines run straight across the gap,
+
+27
+00:01:36,957 --> 00:01:40,633
+like stretched elastic bands pulling the magnets together.
+
+28
+00:01:40,983 --> 00:01:44,597
+Turn one magnet round, so two north poles face each other.
+
+29
+00:01:44,687 --> 00:01:48,545
+Now the lines swerve away from the gap and squeeze out sideways.
+
+30
+00:01:48,635 --> 00:01:50,262
+The magnets push apart.
+
+31
+00:01:51,112 --> 00:01:54,418
+So opposite poles attract, and like poles repel.
+
+32
+00:01:54,508 --> 00:01:57,681
+But that only tells us what magnets do.
+
+33
+00:01:57,771 --> 00:01:59,344
+Not what they are.
+
+34
+00:02:03,650 --> 00:02:09,884
+Cut a magnet in half, and you get two whole magnets, each with its own north and
+
+35
+00:02:09,734 --> 00:02:10,721
+south pole.
+
+36
+00:02:11,071 --> 00:02:16,148
+Where the cut was, two new poles appear, facing each other, as if they'd been hiding
+
+37
+00:02:15,998 --> 00:02:16,559
+inside.
+
+38
+00:02:16,649 --> 00:02:19,696
+Cut those pieces again, and you get four magnets.
+
+39
+00:02:20,446 --> 00:02:26,775
+Keep cutting, all the way down to a single atom, and it's still a magnet with two
+
+40
+00:02:26,625 --> 00:02:27,156
+ends.
+
+41
+00:02:27,246 --> 00:02:32,056
+Nobody has ever found a north pole on its own, though physicists have searched for
+
+42
+00:02:31,906 --> 00:02:32,965
+one for decades.
+
+43
+00:02:34,250 --> 00:02:35,232
+Here's why.
+
+44
+00:02:35,322 --> 00:02:38,178
+Field lines don't really start at the north pole.
+
+45
+00:02:38,268 --> 00:02:43,503
+They carry on inside the magnet, from south back to north, and join up into closed
+
+46
+00:02:43,353 --> 00:02:43,875
+loops.
+
+47
+00:02:44,225 --> 00:02:47,206
+A loop has no beginning and no end.
+
+48
+00:02:47,296 --> 00:02:51,905
+So wherever you cut, every loop still leaves through one face and comes back through
+
+49
+00:02:51,755 --> 00:02:52,436
+the other.
+
+50
+00:02:52,526 --> 00:02:55,556
+Every piece gets a north and a south.
+
+51
+00:02:55,906 --> 00:02:59,230
+And loops like these turn up around something very ordinary.
+
+52
+00:02:59,320 --> 00:03:00,725
+An electric current.
+
+53
+00:03:05,017 --> 00:03:10,923
+In 1820, the Danish physicist Hans Christian Ørsted ran a current through a wire
+
+54
+00:03:10,773 --> 00:03:12,866
+lying just above a compass.
+
+55
+00:03:12,956 --> 00:03:16,558
+The needle swung round, until it sat almost across the wire.
+
+56
+00:03:17,207 --> 00:03:21,389
+Switch the current off, and the needle swings back to north.
+
+57
+00:03:21,479 --> 00:03:24,391
+Reverse the current, and it swings the other way.
+
+58
+00:03:25,041 --> 00:03:29,652
+The field around a wire runs in circles, wrapped around the wire itself.
+
+59
+00:03:29,742 --> 00:03:33,873
+The current makes the field, and the field turns the needle.
+
+60
+00:03:35,183 --> 00:03:37,669
+Now bend the wire into a loop.
+
+61
+00:03:37,759 --> 00:03:43,492
+The circles from every part of the wire add up in the middle, and the field pokes
+
+62
+00:03:43,342 --> 00:03:45,284
+straight through the loop.
+
+63
+00:03:45,634 --> 00:03:47,086
+Look at the shape.
+
+64
+00:03:47,176 --> 00:03:52,014
+Field lines come out of one face and curl round into the other.
+
+65
+00:03:52,104 --> 00:03:57,628
+A loop of current is a magnet, with a north face and a south face.
+
+66
+00:03:57,978 --> 00:04:01,014
+And it isn't really the wire that matters.
+
+67
+00:04:01,104 --> 00:04:02,608
+It's the moving charge.
+
+68
+00:04:02,698 --> 00:04:06,458
+Any electric charge that moves makes a magnetic field.
+
+69
+00:04:06,548 --> 00:04:09,006
+A charge sitting still makes none.
+
+70
+00:04:13,317 --> 00:04:16,005
+So where's the current inside a fridge magnet?
+
+71
+00:04:16,095 --> 00:04:18,275
+There's no battery and no wire.
+
+72
+00:04:18,365 --> 00:04:20,370
+The answer is inside the atoms.
+
+73
+00:04:20,720 --> 00:04:23,565
+Electrons have a built-in property called spin.
+
+74
+00:04:23,655 --> 00:04:28,089
+It makes every electron a tiny magnet, with its own north and south.
+
+75
+00:04:28,179 --> 00:04:32,772
+It isn't really a little ball spinning, but it behaves as if charge were going
+
+76
+00:04:32,622 --> 00:04:33,114
+round.
+
+77
+00:04:33,464 --> 00:04:37,605
+Electrons also move around the nucleus, and that adds a little more.
+
+78
+00:04:37,695 --> 00:04:41,795
+But in a magnet, it's mostly spin that does the work.
+
+79
+00:04:43,083 --> 00:04:45,186
+So why isn't everything a magnet?
+
+80
+00:04:45,276 --> 00:04:46,914
+Because electrons pair up.
+
+81
+00:04:47,004 --> 00:04:51,424
+In each pair, one points up and one points down, and their fields cancel.
+
+82
+00:04:51,774 --> 00:04:56,206
+In wood, plastic and water, almost every electron has a partner.
+
+83
+00:04:56,296 --> 00:04:57,807
+Nothing is left over.
+
+84
+00:04:57,897 --> 00:05:03,826
+So a fridge magnet does nothing to a piece of wood that you could ever notice.
+
+85
+00:05:04,176 --> 00:05:08,337
+In fact, these materials are very gently pushed away by a magnet.
+
+86
+00:05:08,427 --> 00:05:14,399
+In 1997, with a magnet of about 16 tesla, more than five times stronger than a
+
+87
+00:05:14,249 --> 00:05:19,026
+hospital scanner, scientists floated a living frog in mid-air.
+
+88
+00:05:23,817 --> 00:05:25,149
+Iron is different.
+
+89
+00:05:25,239 --> 00:05:30,647
+A single iron atom has four electrons without partners, so each atom is a small
+
+90
+00:05:30,497 --> 00:05:31,845
+magnet of its own.
+
+91
+00:05:32,195 --> 00:05:37,194
+In iron, neighbouring atoms push each other's tiny magnets to point the same way.
+
+92
+00:05:37,284 --> 00:05:39,542
+They line up in patches called domains.
+
+93
+00:05:40,492 --> 00:05:46,459
+A domain just a thousandth of a millimetre across holds about 85 billion atoms, all
+
+94
+00:05:46,309 --> 00:05:48,001
+pointing the same way.
+
+95
+00:05:48,091 --> 00:05:50,683
+The same thing happens in nickel and cobalt.
+
+96
+00:05:51,983 --> 00:05:54,452
+So why isn't every iron nail a magnet?
+
+97
+00:05:54,542 --> 00:05:59,406
+Because its domains point in all different directions, and their fields cancel out.
+
+98
+00:05:59,756 --> 00:06:04,573
+Bring a magnet close, and the domains that point along its field grow, swallowing
+
+99
+00:06:04,423 --> 00:06:05,552
+their neighbours.
+
+100
+00:06:05,642 --> 00:06:10,466
+The nail becomes a magnet itself, with a south end facing the magnet's north.
+
+101
+00:06:11,216 --> 00:06:13,933
+Opposites attract, so the nail is pulled in.
+
+102
+00:06:14,023 --> 00:06:16,243
+That's why iron sticks and wood doesn't.
+
+103
+00:06:16,333 --> 00:06:21,008
+It's also why a paperclip hanging from a magnet can pick up another paperclip.
+
+104
+00:06:21,358 --> 00:06:25,161
+In soft iron, the domains drift back when the magnet leaves.
+
+105
+00:06:25,251 --> 00:06:27,733
+In hardened steel, they stay lined up.
+
+106
+00:06:27,823 --> 00:06:30,543
+That's how you make a permanent magnet.
+
+107
+00:06:34,850 --> 00:06:40,800
+In 1600, the English doctor William Gilbert argued that the whole Earth is a giant
+
+108
+00:06:40,650 --> 00:06:41,295
+magnet.
+
+109
+00:06:41,385 --> 00:06:44,986
+He was right, but not in the way he imagined.
+
+110
+00:06:45,336 --> 00:06:50,879
+Nearly three thousand kilometres down, the outer core is liquid metal, mostly iron.
+
+111
+00:06:50,969 --> 00:06:56,292
+It churns and flows, carrying electric currents, and that moving charge makes the
+
+112
+00:06:56,142 --> 00:06:57,761
+Earth's magnetic field.
+
+113
+00:06:58,111 --> 00:07:02,887
+The core is thousands of degrees, far too hot to be an ordinary magnet.
+
+114
+00:07:02,977 --> 00:07:04,070
+Remember that.
+
+115
+00:07:04,160 --> 00:07:06,135
+It'll matter at the end.
+
+116
+00:07:07,450 --> 00:07:11,205
+A compass needle is a thin magnet, balanced so it can turn.
+
+117
+00:07:11,295 --> 00:07:16,074
+It swings until it lines up with the Earth's field lines, and its north end points
+
+118
+00:07:15,924 --> 00:07:16,864
+roughly north.
+
+119
+00:07:17,214 --> 00:07:18,756
+But opposites attract.
+
+120
+00:07:18,846 --> 00:07:23,211
+So the magnetic pole up in the Arctic must actually be a south pole.
+
+121
+00:07:23,301 --> 00:07:28,259
+We still call it the north magnetic pole, because it's in the north.
+
+122
+00:07:28,609 --> 00:07:30,489
+And it doesn't sit still.
+
+123
+00:07:30,579 --> 00:07:35,916
+Over the last century, the north magnetic pole has drifted from northern Canada
+
+124
+00:07:35,766 --> 00:07:36,966
+towards Siberia.
+
+125
+00:07:41,250 --> 00:07:42,946
+Now put the pieces together.
+
+126
+00:07:43,036 --> 00:07:46,503
+Wrap a wire around an iron nail, and connect a battery.
+
+127
+00:07:46,593 --> 00:07:51,031
+The coil makes a field, just like the loop we drew earlier.
+
+128
+00:07:51,381 --> 00:07:56,397
+That field lines up the domains in the nail, and their electron magnets add to the
+
+129
+00:07:56,247 --> 00:07:57,169
+coil's field.
+
+130
+00:07:57,259 --> 00:08:00,006
+Together, they're far stronger than the coil alone.
+
+131
+00:08:00,756 --> 00:08:03,673
+Disconnect the battery, and the paperclips drop.
+
+132
+00:08:03,763 --> 00:08:06,804
+It's a magnet you can switch on and off.
+
+133
+00:08:08,117 --> 00:08:14,483
+Scale it up, and a crane in a scrapyard can lift a whole car, then let it go with
+
+134
+00:08:14,333 --> 00:08:16,095
+the flip of a switch.
+
+135
+00:08:17,045 --> 00:08:21,329
+MRI scanners use some of the strongest electromagnets of all.
+
+136
+00:08:21,419 --> 00:08:27,856
+Their coils are cooled with liquid helium to about minus 269 degrees, where the wire
+
+137
+00:08:27,706 --> 00:08:29,728
+has no resistance at all.
+
+138
+00:08:29,818 --> 00:08:33,424
+A huge current flows without wasting energy as heat.
+
+139
+00:08:37,717 --> 00:08:41,374
+Heat a magnet enough, and it stops being a magnet.
+
+140
+00:08:41,464 --> 00:08:46,403
+Heat makes atoms jiggle, and the jiggling knocks their tiny magnets out of line.
+
+141
+00:08:46,753 --> 00:08:49,909
+The hotter it gets, the weaker the magnet.
+
+142
+00:08:49,999 --> 00:08:54,708
+Then, at one sharp temperature, neighbours can't hold each other in line at all.
+
+143
+00:08:54,798 --> 00:08:58,382
+For iron, that's 770 degrees Celsius.
+
+144
+00:08:59,332 --> 00:09:04,821
+It's called the Curie temperature, after Pierre Curie, who studied it in 1895.
+
+145
+00:09:04,911 --> 00:09:08,422
+Above it, a magnet won't even pick iron up.
+
+146
+00:09:09,717 --> 00:09:15,136
+Let it cool, and the iron becomes magnetic again, but its domains point every which
+
+147
+00:09:14,986 --> 00:09:15,390
+way.
+
+148
+00:09:15,480 --> 00:09:18,332
+Unless a field is there while it cools.
+
+149
+00:09:18,682 --> 00:09:20,381
+That's what happens to lava.
+
+150
+00:09:20,471 --> 00:09:25,885
+As it cools, its iron-rich minerals lock in the direction of the Earth's field, like
+
+151
+00:09:25,735 --> 00:09:27,515
+compasses frozen in stone.
+
+152
+00:09:27,865 --> 00:09:32,048
+Rocks on the ocean floor hold stripes of these frozen compasses.
+
+153
+00:09:32,138 --> 00:09:36,659
+They show that the Earth's field has flipped, north becoming south, many times.
+
+154
+00:09:36,749 --> 00:09:40,824
+The last flip was about 780,000 years ago.
+
+155
+00:09:41,174 --> 00:09:45,284
+And it's why the Earth can't simply have a giant bar magnet inside.
+
+156
+00:09:45,374 --> 00:09:48,301
+The core is far hotter than any Curie temperature.
+
+157
+00:09:48,391 --> 00:09:50,815
+Only moving charge can make its field.
+
+158
+00:09:52,117 --> 00:09:54,967
+So, what pulled the paperclip across empty air?
+
+159
+00:09:55,057 --> 00:10:00,537
+Electrons, each one a tiny magnet, lined up by the billion inside the iron, their
+
+160
+00:10:00,387 --> 00:10:03,827
+fields adding together and reaching out around it.
+
+161
+00:10:04,177 --> 00:10:07,610
+That's why you can never cut off a north pole.
+
+162
+00:10:07,700 --> 00:10:11,148
+Every piece, down to a single electron, has both ends.
+
+163
+00:10:11,238 --> 00:10:13,119
+Heat shakes the line-up apart.
+
+164
+00:10:13,209 --> 00:10:18,673
+And moving charge, in a wire or in the Earth's molten core, makes the very same kind
+
+165
+00:10:18,523 --> 00:10:19,243
+of field.
+
+166
+00:10:19,593 --> 00:10:24,696
+To see what moving charge in a wire really looks like, and why it's slower than a
+
+167
+00:10:24,546 --> 00:10:28,672
+snail, watch How Electricity Actually Works, here on the channel.

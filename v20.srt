@@ -1,0 +1,703 @@
+1
+00:00:00,550 --> 00:00:05,022
+Exponential growth is weirder than you think, and a chessboard can prove it.
+
+2
+00:00:05,112 --> 00:00:08,258
+Put one grain of rice on the first square.
+
+3
+00:00:08,348 --> 00:00:09,950
+Two on the next.
+
+4
+00:00:10,040 --> 00:00:11,498
+Then four, then eight.
+
+5
+00:00:11,848 --> 00:00:15,395
+Keep doubling, square after square, all sixty four of them.
+
+6
+00:00:15,485 --> 00:00:18,284
+How much rice ends up on the board?
+
+7
+00:00:18,374 --> 00:00:19,236
+A sack?
+
+8
+00:00:19,326 --> 00:00:20,420
+A lorry load?
+
+9
+00:00:21,170 --> 00:00:24,865
+More than the whole world grows in hundreds of years.
+
+10
+00:00:24,955 --> 00:00:26,864
+One simple rule, repeated.
+
+11
+00:00:26,954 --> 00:00:28,023
+Just doubling.
+
+12
+00:00:29,317 --> 00:00:34,643
+That one rule hides inside lily ponds, savings, bacteria and old bones.
+
+13
+00:00:34,733 --> 00:00:39,166
+And it fools almost everyone, because our instincts expect straight lines.
+
+14
+00:00:39,516 --> 00:00:44,709
+By the end of this video, you'll know the lily pond's last-day trick, a one-line
+
+15
+00:00:44,559 --> 00:00:49,879
+shortcut for doubling times, why growth always hits a wall, and why the scary part
+
+16
+00:00:49,729 --> 00:00:51,645
+of the curve is an illusion.
+
+17
+00:00:55,950 --> 00:00:57,746
+Nine quintillion grains.
+
+18
+00:00:57,836 --> 00:01:01,020
+That's what the last square holds on its own.
+
+19
+00:01:01,110 --> 00:01:04,180
+Let's build up to it, square by square.
+
+20
+00:01:04,530 --> 00:01:06,425
+Square one holds one grain.
+
+21
+00:01:06,515 --> 00:01:09,001
+Square ten holds 512.
+
+22
+00:01:09,091 --> 00:01:11,932
+Square eleven, 1,024.
+
+23
+00:01:12,022 --> 00:01:15,976
+So every ten squares, the pile grows about a thousand times.
+
+24
+00:01:16,326 --> 00:01:19,505
+Square twenty one holds about a million grains.
+
+25
+00:01:19,595 --> 00:01:21,740
+Square thirty one, about a billion.
+
+26
+00:01:21,830 --> 00:01:23,995
+Square forty one, about a trillion.
+
+27
+00:01:24,345 --> 00:01:26,700
+Then a quadrillion, then a quintillion.
+
+28
+00:01:26,790 --> 00:01:30,814
+And the last square gets two to the power sixty three.
+
+29
+00:01:30,904 --> 00:01:35,432
+That's a nineteen digit number, about 9.2 quintillion grains.
+
+30
+00:01:37,317 --> 00:01:40,451
+Now here's the pattern that makes doubling so strange.
+
+31
+00:01:40,541 --> 00:01:42,717
+One plus two plus four is seven.
+
+32
+00:01:42,807 --> 00:01:44,388
+The next square holds eight.
+
+33
+00:01:44,478 --> 00:01:46,501
+One more than everything before it.
+
+34
+00:01:47,451 --> 00:01:49,536
+That's true at every square.
+
+35
+00:01:49,626 --> 00:01:54,314
+Each new square holds one more grain than all the squares before it put together.
+
+36
+00:01:54,404 --> 00:01:59,082
+So the whole board holds two to the sixty four, minus one.
+
+37
+00:01:59,172 --> 00:02:01,368
+About eighteen quintillion grains.
+
+38
+00:02:01,718 --> 00:02:07,160
+The first half of the board is manageable: about four billion grains, very roughly a
+
+39
+00:02:07,010 --> 00:02:08,609
+hundred tonnes of rice.
+
+40
+00:02:08,699 --> 00:02:12,152
+The whole board is about four billion times bigger than that.
+
+41
+00:02:12,502 --> 00:02:17,496
+At about twenty five milligrams a grain, that's over four hundred billion tonnes.
+
+42
+00:02:17,586 --> 00:02:22,072
+The world grows less than a billion tonnes of rice a year.
+
+43
+00:02:22,162 --> 00:02:25,700
+So the board holds centuries of the entire world's harvest.
+
+44
+00:02:30,583 --> 00:02:32,532
+The day before it's full.
+
+45
+00:02:32,622 --> 00:02:33,750
+Here's the puzzle.
+
+46
+00:02:33,840 --> 00:02:38,990
+Lily pads on a pond double every day, and on day thirty, they cover the whole pond.
+
+47
+00:02:39,340 --> 00:02:42,113
+For the first three weeks, you'd barely notice them.
+
+48
+00:02:42,203 --> 00:02:45,722
+On day twenty, they cover about a thousandth of the pond.
+
+49
+00:02:46,072 --> 00:02:48,487
+Day twenty five, about three percent.
+
+50
+00:02:48,577 --> 00:02:50,489
+Still plenty of open water.
+
+51
+00:02:50,579 --> 00:02:53,256
+It feels like there's lots of time.
+
+52
+00:02:53,606 --> 00:02:55,380
+Day twenty eight, a quarter.
+
+53
+00:02:55,470 --> 00:02:58,313
+Day twenty nine, half the pond is still clear.
+
+54
+00:02:58,663 --> 00:03:01,822
+And then, in one single day, the rest disappears.
+
+55
+00:03:01,912 --> 00:03:03,595
+That's exponential growth.
+
+56
+00:03:03,685 --> 00:03:06,781
+It looks like nothing, until suddenly it's everything.
+
+57
+00:03:08,083 --> 00:03:09,882
+It's the chessboard rule again.
+
+58
+00:03:09,972 --> 00:03:13,748
+On the last day, the lilies add half the pond.
+
+59
+00:03:13,838 --> 00:03:17,326
+That's as much as all twenty nine days before it, combined.
+
+60
+00:03:18,276 --> 00:03:20,437
+And look at the warning time.
+
+61
+00:03:20,527 --> 00:03:26,437
+If you first spot the lilies when they cover three percent of the pond, you have
+
+62
+00:03:26,287 --> 00:03:27,876
+just five days left.
+
+63
+00:03:28,226 --> 00:03:30,444
+That's the first weird thing about doubling.
+
+64
+00:03:30,534 --> 00:03:33,884
+Most of the change happens at the very end.
+
+65
+00:03:33,974 --> 00:03:38,225
+By the time it looks like a problem, it's almost finished.
+
+66
+00:03:42,517 --> 00:03:44,059
+Money can double too.
+
+67
+00:03:44,149 --> 00:03:47,360
+These are made-up round numbers, just to show the shape.
+
+68
+00:03:47,450 --> 00:03:51,236
+Put away a thousand, and earn ten percent a year.
+
+69
+00:03:51,586 --> 00:03:56,346
+If you only earned interest on the original thousand, you'd gain a hundred every
+
+70
+00:03:56,196 --> 00:03:56,635
+year.
+
+71
+00:03:56,725 --> 00:03:58,932
+After thirty years, four thousand.
+
+72
+00:03:59,022 --> 00:04:00,161
+A straight line.
+
+73
+00:04:00,511 --> 00:04:04,560
+But with compound interest, each year's interest earns interest too.
+
+74
+00:04:04,650 --> 00:04:08,611
+After thirty years, you'd have about seventeen thousand four hundred.
+
+75
+00:04:08,701 --> 00:04:11,383
+More than four times the straight line.
+
+76
+00:04:12,333 --> 00:04:13,807
+The rate never changed.
+
+77
+00:04:13,897 --> 00:04:17,159
+The only difference is that the growth feeds on itself.
+
+78
+00:04:17,509 --> 00:04:20,891
+That's also why the last few years matter most.
+
+79
+00:04:20,980 --> 00:04:25,894
+In this example, the final seven years add more money than the first twenty three
+
+80
+00:04:25,744 --> 00:04:26,659
+put together.
+
+81
+00:04:28,550 --> 00:04:31,202
+So how long does it take to double?
+
+82
+00:04:31,292 --> 00:04:34,156
+There's a shortcut called the rule of 72.
+
+83
+00:04:34,246 --> 00:04:37,346
+Divide seventy two by the growth rate in percent.
+
+84
+00:04:37,696 --> 00:04:42,659
+At ten percent, seventy two divided by ten is 7.2 years.
+
+85
+00:04:42,749 --> 00:04:45,652
+The exact answer is about 7.3.
+
+86
+00:04:45,742 --> 00:04:47,999
+At six percent, about twelve years.
+
+87
+00:04:48,089 --> 00:04:50,322
+At three percent, about twenty four.
+
+88
+00:04:51,172 --> 00:04:52,468
+Why seventy two?
+
+89
+00:04:52,558 --> 00:04:56,643
+For very small rates, the exact number is closer to sixty nine.
+
+90
+00:04:56,733 --> 00:05:02,501
+But seventy two divides neatly by two, three, four, six, eight, nine and twelve, and
+
+91
+00:05:02,351 --> 00:05:04,975
+it's almost perfect at eight percent.
+
+92
+00:05:05,325 --> 00:05:08,766
+It works for anything growing at a steady rate.
+
+93
+00:05:08,856 --> 00:05:12,950
+Prices rising three percent a year double in about twenty four years.
+
+94
+00:05:17,250 --> 00:05:19,126
+Heavier than Earth in two days.
+
+95
+00:05:19,216 --> 00:05:22,986
+That's where one bacterium would get to if it never stopped doubling.
+
+96
+00:05:23,076 --> 00:05:28,423
+In ideal lab conditions, a bacterium like E. coli can split in two about every
+
+97
+00:05:28,273 --> 00:05:29,423
+twenty minutes.
+
+98
+00:05:29,773 --> 00:05:34,697
+That's three doublings an hour, seventy two a day, and a hundred and forty four in
+
+99
+00:05:34,547 --> 00:05:35,221
+two days.
+
+100
+00:05:35,311 --> 00:05:39,933
+Two to the power one hundred and forty four is a forty four digit number.
+
+101
+00:05:40,283 --> 00:05:43,610
+Each cell weighs about a trillionth of a gram.
+
+102
+00:05:43,700 --> 00:05:48,583
+Multiply it out, and the colony would weigh thousands of times more than the whole
+
+103
+00:05:48,433 --> 00:05:48,929
+Earth.
+
+104
+00:05:49,279 --> 00:05:51,117
+Of course, that never happens.
+
+105
+00:05:51,207 --> 00:05:56,394
+Long before then, the food runs out, waste builds up, and the doubling slows down.
+
+106
+00:05:57,683 --> 00:05:59,923
+Real growth follows a different curve.
+
+107
+00:06:00,013 --> 00:06:02,165
+It starts out looking exponential.
+
+108
+00:06:02,255 --> 00:06:05,959
+Then, as it nears a limit, it bends over and levels off.
+
+109
+00:06:06,049 --> 00:06:08,978
+This is the logistic curve, a stretched-out S.
+
+110
+00:06:09,728 --> 00:06:14,714
+The ceiling is called the carrying capacity: the most that the food and space can
+
+111
+00:06:14,564 --> 00:06:15,191
+support.
+
+112
+00:06:15,281 --> 00:06:19,878
+Growth is fastest at the halfway point, then slows as things get crowded.
+
+113
+00:06:20,228 --> 00:06:25,657
+You'll find this S shape in bacteria in a dish, in animals on an island, and in how
+
+114
+00:06:25,507 --> 00:06:27,755
+quickly a new technology spreads.
+
+115
+00:06:28,105 --> 00:06:29,753
+And here's the catch.
+
+116
+00:06:29,843 --> 00:06:33,102
+In the early part, the two curves are almost identical.
+
+117
+00:06:33,192 --> 00:06:37,651
+From inside the growth, you usually can't tell which one you're on.
+
+118
+00:06:41,950 --> 00:06:45,944
+Exponential growth has a mirror image: exponential decay.
+
+119
+00:06:46,034 --> 00:06:50,201
+Instead of doubling at a steady pace, something halves at a steady pace.
+
+120
+00:06:50,551 --> 00:06:53,526
+Radioactive atoms are the classic example.
+
+121
+00:06:53,616 --> 00:06:56,080
+Here are 256 of them.
+
+122
+00:06:56,170 --> 00:06:58,773
+After one half-life, about half have decayed.
+
+123
+00:06:58,863 --> 00:07:01,325
+Roughly 128 are left.
+
+124
+00:07:01,675 --> 00:07:04,320
+After another half-life, about sixty four.
+
+125
+00:07:04,410 --> 00:07:05,677
+Then thirty two.
+
+126
+00:07:05,767 --> 00:07:06,929
+Then sixteen.
+
+127
+00:07:07,019 --> 00:07:12,270
+Each step removes half of whatever is left, so the curve swoops down and never quite
+
+128
+00:07:12,120 --> 00:07:13,059
+reaches zero.
+
+129
+00:07:14,009 --> 00:07:16,870
+Many medicines leave your body in the same way.
+
+130
+00:07:16,960 --> 00:07:22,007
+That's why doctors talk about a drug's half-life: it tells them how quickly a dose
+
+131
+00:07:21,857 --> 00:07:22,365
+fades.
+
+132
+00:07:24,050 --> 00:07:26,066
+This is how carbon dating works.
+
+133
+00:07:26,156 --> 00:07:31,822
+Living things keep taking in carbon, including a tiny share of radioactive carbon
+
+134
+00:07:31,672 --> 00:07:32,435
+fourteen.
+
+135
+00:07:32,525 --> 00:07:38,874
+When they die, the intake stops, and the carbon fourteen halves about every 5,700
+
+136
+00:07:38,724 --> 00:07:39,333
+years.
+
+137
+00:07:39,683 --> 00:07:46,219
+So if an old bone has an eighth of the carbon fourteen it had in life, that's three
+
+138
+00:07:46,069 --> 00:07:46,911
+halvings.
+
+139
+00:07:47,001 --> 00:07:51,668
+Three times 5,700 is about seventeen thousand years.
+
+140
+00:07:52,518 --> 00:07:58,295
+After nine half-lives, roughly fifty thousand years, only a fifth of one percent is
+
+141
+00:07:58,145 --> 00:07:58,634
+left.
+
+142
+00:07:58,724 --> 00:08:01,898
+That's why carbon dating stops working much beyond that.
+
+143
+00:08:06,183 --> 00:08:08,437
+So why does doubling keep fooling us?
+
+144
+00:08:08,527 --> 00:08:09,453
+Try this.
+
+145
+00:08:09,543 --> 00:08:12,564
+Take thirty ordinary steps, about a metre each.
+
+146
+00:08:12,654 --> 00:08:14,873
+You end up about thirty metres away.
+
+147
+00:08:15,223 --> 00:08:17,204
+Now take thirty doubling steps.
+
+148
+00:08:17,294 --> 00:08:19,945
+One metre, then two, then four, then eight.
+
+149
+00:08:20,035 --> 00:08:21,528
+Where do you end up?
+
+150
+00:08:21,878 --> 00:08:23,915
+About a million kilometres away.
+
+151
+00:08:24,005 --> 00:08:27,415
+That's more than twenty six times around the Earth.
+
+152
+00:08:27,505 --> 00:08:28,942
+Same number of steps.
+
+153
+00:08:30,092 --> 00:08:33,122
+Adding gets you a little way down the street.
+
+154
+00:08:33,212 --> 00:08:37,702
+Doubling takes you to the Moon and back, with distance to spare.
+
+155
+00:08:37,792 --> 00:08:42,153
+And your gut treats the two as if they were roughly the same.
+
+156
+00:08:43,450 --> 00:08:45,742
+Our instincts are built for straight lines.
+
+157
+00:08:45,832 --> 00:08:50,795
+We look at how fast something changed recently, and imagine it carrying on at that
+
+158
+00:08:50,645 --> 00:08:51,088
+pace.
+
+159
+00:08:51,178 --> 00:08:54,890
+Psychologists call this mistake exponential growth bias.
+
+160
+00:08:55,240 --> 00:08:58,490
+On a doubling curve, that guess always comes up short.
+
+161
+00:08:58,580 --> 00:09:01,596
+And the gap grows the further ahead you look.
+
+162
+00:09:01,946 --> 00:09:03,498
+There's one more illusion.
+
+163
+00:09:03,588 --> 00:09:08,848
+Zoom into any stretch of an exponential curve and rescale it, and it looks exactly
+
+164
+00:09:08,698 --> 00:09:09,409
+the same.
+
+165
+00:09:09,499 --> 00:09:12,003
+There's no special moment where it takes off.
+
+166
+00:09:12,093 --> 00:09:15,396
+It doubles at the same pace the whole time.
+
+167
+00:09:16,546 --> 00:09:22,434
+The curve only looks flat and then sudden because of where we happen to stand when
+
+168
+00:09:22,284 --> 00:09:23,344
+we notice it.
+
+169
+00:09:24,650 --> 00:09:26,387
+So, back to the chessboard.
+
+170
+00:09:26,477 --> 00:09:31,562
+Eighteen quintillion grains, centuries of the world's rice, all because each square
+
+171
+00:09:31,412 --> 00:09:33,881
+holds more than every square before it.
+
+172
+00:09:34,231 --> 00:09:39,629
+That same rule fills the pond on its last day, makes money grow on itself, and runs
+
+173
+00:09:39,479 --> 00:09:41,400
+backwards to date old bones.
+
+174
+00:09:41,490 --> 00:09:45,276
+And in the real world, it always meets a limit.
+
+175
+00:09:45,626 --> 00:09:50,908
+If you'd like the tool that undoes doubling, the one that counts how many doublings
+
+176
+00:09:50,758 --> 00:09:55,421
+it takes, watch Logarithms, Explained With Pictures, here on the channel.

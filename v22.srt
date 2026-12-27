@@ -1,0 +1,719 @@
+1
+00:00:00,550 --> 00:00:05,372
+Every kind of number, explained, and one idea ties them all together.
+
+2
+00:00:05,462 --> 00:00:09,873
+Each new kind of number was invented because the old numbers got stuck.
+
+3
+00:00:10,223 --> 00:00:11,945
+Take five away from three.
+
+4
+00:00:12,035 --> 00:00:14,214
+Share three cakes between four people.
+
+5
+00:00:14,304 --> 00:00:16,293
+Measure the diagonal of a square.
+
+6
+00:00:16,383 --> 00:00:18,844
+Find a number whose square is minus one.
+
+7
+00:00:19,794 --> 00:00:22,001
+Each of those questions hit a wall.
+
+8
+00:00:22,091 --> 00:00:26,414
+And every wall forced a brand new family of numbers into existence.
+
+9
+00:00:27,717 --> 00:00:32,917
+By the end, you'll see every family fit inside the next, like the rings of a tree,
+
+10
+00:00:32,767 --> 00:00:36,120
+and why the last one needs a whole second dimension.
+
+11
+00:00:36,470 --> 00:00:39,602
+On the way, you'll meet two different sizes of infinity.
+
+12
+00:00:39,692 --> 00:00:42,185
+It starts with the oldest question in maths.
+
+13
+00:00:46,483 --> 00:00:47,391
+How many?
+
+14
+00:00:47,481 --> 00:00:49,297
+One, two, three, four, five.
+
+15
+00:00:49,387 --> 00:00:53,082
+These are the counting numbers, also called the natural numbers.
+
+16
+00:00:53,172 --> 00:00:55,001
+Counting is older than writing.
+
+17
+00:00:55,751 --> 00:00:57,720
+They're good at two jobs.
+
+18
+00:00:57,810 --> 00:01:03,016
+Add two counting numbers, or multiply them, and you always land on another counting
+
+19
+00:01:02,866 --> 00:01:03,442
+number.
+
+20
+00:01:03,792 --> 00:01:09,325
+But ask them how many are left when there's nothing, and they have no answer.
+
+21
+00:01:10,617 --> 00:01:11,928
+Have five apples.
+
+22
+00:01:12,018 --> 00:01:13,040
+Eat five.
+
+23
+00:01:13,130 --> 00:01:14,290
+How many now?
+
+24
+00:01:14,380 --> 00:01:16,455
+You need a number for nothing.
+
+25
+00:01:16,545 --> 00:01:17,348
+Zero.
+
+26
+00:01:17,698 --> 00:01:20,824
+Zero is the starting point of the whole number line.
+
+27
+00:01:20,914 --> 00:01:23,538
+Add it to any number, and nothing changes.
+
+28
+00:01:23,628 --> 00:01:29,563
+By the 600s, Indian mathematicians were calculating with zero as a number in its own
+
+29
+00:01:29,413 --> 00:01:29,977
+right.
+
+30
+00:01:34,283 --> 00:01:36,315
+Now try three take away five.
+
+31
+00:01:36,405 --> 00:01:38,320
+With counting numbers, you're stuck.
+
+32
+00:01:38,410 --> 00:01:41,939
+You can't take five stones from a pile of three.
+
+33
+00:01:42,289 --> 00:01:45,146
+But anyone who has owed money knows the answer.
+
+34
+00:01:45,236 --> 00:01:48,383
+You have three coins and a debt of five.
+
+35
+00:01:48,473 --> 00:01:51,783
+Pay what you can, and you're still two short.
+
+36
+00:01:51,873 --> 00:01:53,165
+That's minus two.
+
+37
+00:01:53,915 --> 00:01:58,535
+So the number line grows to the left of zero, a mirror image of the counting
+
+38
+00:01:58,385 --> 00:01:59,005
+numbers.
+
+39
+00:01:59,095 --> 00:02:04,986
+Chinese mathematicians, calculating with rods, used red rods for positive amounts
+
+40
+00:02:04,836 --> 00:02:07,324
+and black rods for negative ones.
+
+41
+00:02:07,414 --> 00:02:12,596
+A Chinese book about two thousand years old, the Nine Chapters on the Mathematical
+
+42
+00:02:12,446 --> 00:02:15,418
+Art, already gave rules for working with them.
+
+43
+00:02:16,717 --> 00:02:20,592
+The whole numbers together with their negatives are called the integers.
+
+44
+00:02:20,682 --> 00:02:22,674
+Now subtraction always works.
+
+45
+00:02:22,764 --> 00:02:27,420
+Three take away five is a jump of five to the left.
+
+46
+00:02:27,510 --> 00:02:29,434
+You land on minus two.
+
+47
+00:02:29,784 --> 00:02:31,575
+Two degrees below freezing.
+
+48
+00:02:31,665 --> 00:02:33,196
+Two floors underground.
+
+49
+00:02:33,286 --> 00:02:34,693
+Two coins in debt.
+
+50
+00:02:34,783 --> 00:02:37,453
+But try sharing, and the next wall appears.
+
+51
+00:02:41,750 --> 00:02:45,129
+Share nine loaves of bread equally between ten people.
+
+52
+00:02:45,219 --> 00:02:46,586
+No integer works.
+
+53
+00:02:46,676 --> 00:02:51,334
+Each person needs less than a whole loaf, but more than nothing.
+
+54
+00:02:51,684 --> 00:02:58,153
+This exact problem is in the Rhind papyrus, an Egyptian maths scroll copied by a
+
+55
+00:02:58,003 --> 00:03:00,918
+scribe called Ahmes around 1550 BC.
+
+56
+00:03:01,008 --> 00:03:06,041
+The answer given is two thirds, plus a fifth, plus a thirtieth of a loaf each.
+
+57
+00:03:06,891 --> 00:03:09,794
+Add those up and you get nine tenths.
+
+58
+00:03:09,884 --> 00:03:13,079
+Today we'd just write it as one number over another.
+
+59
+00:03:13,169 --> 00:03:14,143
+A fraction.
+
+60
+00:03:15,450 --> 00:03:21,267
+Any integer divided by any other, except zero, is called a rational number, from the
+
+61
+00:03:21,117 --> 00:03:22,009
+word ratio.
+
+62
+00:03:22,099 --> 00:03:26,249
+Each one has its own exact spot on the number line.
+
+63
+00:03:26,599 --> 00:03:28,482
+And they're packed in tight.
+
+64
+00:03:28,572 --> 00:03:31,503
+Between any two fractions, there's always another.
+
+65
+00:03:31,593 --> 00:03:33,765
+Take a half and two thirds.
+
+66
+00:03:33,855 --> 00:03:36,839
+Their average, seven twelfths, sits between them.
+
+67
+00:03:36,929 --> 00:03:39,181
+Then do it again, and again.
+
+68
+00:03:39,271 --> 00:03:40,600
+You never run out.
+
+69
+00:03:41,550 --> 00:03:46,408
+With fractions crowded this densely, it seemed obvious that they filled the whole
+
+70
+00:03:46,258 --> 00:03:46,699
+line.
+
+71
+00:03:46,789 --> 00:03:48,597
+The ancient Greeks believed it.
+
+72
+00:03:48,687 --> 00:03:49,807
+It isn't true.
+
+73
+00:03:54,117 --> 00:03:57,180
+Draw a square with sides of length one.
+
+74
+00:03:57,270 --> 00:03:59,013
+How long is its diagonal?
+
+75
+00:03:59,103 --> 00:04:03,577
+By Pythagoras, the diagonal squared is one plus one, which is two.
+
+76
+00:04:03,667 --> 00:04:07,094
+So the diagonal is the square root of two.
+
+77
+00:04:07,844 --> 00:04:09,437
+Is that a fraction?
+
+78
+00:04:09,527 --> 00:04:11,218
+Seven fifths comes close.
+
+79
+00:04:11,308 --> 00:04:15,325
+Seven squared is 49, and two times five squared is 50.
+
+80
+00:04:15,415 --> 00:04:17,381
+Seventeen twelfths is closer:
+
+81
+00:04:17,471 --> 00:04:21,088
+289 against 288.
+
+82
+00:04:21,178 --> 00:04:22,869
+Off by one, every time.
+
+83
+00:04:24,783 --> 00:04:26,786
+No fraction equals root two.
+
+84
+00:04:26,876 --> 00:04:28,884
+And this picture proves it.
+
+85
+00:04:28,974 --> 00:04:31,503
+Suppose a fraction a over b did work.
+
+86
+00:04:31,593 --> 00:04:33,902
+Then a squared equals two b squared.
+
+87
+00:04:33,992 --> 00:04:39,719
+As a picture: one big a by a square with the same area as two smaller b by b
+
+88
+00:04:39,569 --> 00:04:40,306
+squares.
+
+89
+00:04:40,656 --> 00:04:44,975
+Now slide the two small squares into opposite corners of the big one.
+
+90
+00:04:45,065 --> 00:04:48,743
+They overlap in the middle, and they leave two corners uncovered.
+
+91
+00:04:49,893 --> 00:04:53,157
+The small squares have exactly the big square's area.
+
+92
+00:04:53,247 --> 00:04:57,377
+So the overlap must equal the two uncovered corners put together.
+
+93
+00:04:57,467 --> 00:05:01,624
+That's a new, smaller pair of whole number squares with the same property.
+
+94
+00:05:02,574 --> 00:05:05,063
+Do it again, and it shrinks again, forever.
+
+95
+00:05:05,153 --> 00:05:07,361
+But whole numbers can't shrink forever.
+
+96
+00:05:07,451 --> 00:05:09,387
+So no such fraction exists.
+
+97
+00:05:09,477 --> 00:05:13,556
+This proof was found by Stanley Tennenbaum in the 1950s.
+
+98
+00:05:15,450 --> 00:05:17,359
+Most square roots aren't fractions.
+
+99
+00:05:17,449 --> 00:05:19,264
+Watch this spiral draw them.
+
+100
+00:05:19,354 --> 00:05:23,270
+Start with a right triangle whose two short sides are both one.
+
+101
+00:05:23,360 --> 00:05:25,656
+Its long side is root two.
+
+102
+00:05:26,006 --> 00:05:32,898
+Add a new side of length one at a right angle, and the next long side is root three.
+
+103
+00:05:32,988 --> 00:05:35,598
+Then root four, which is exactly two.
+
+104
+00:05:35,688 --> 00:05:38,254
+Then root five, root six, root seven.
+
+105
+00:05:38,604 --> 00:05:43,706
+Only perfect squares come out whole: root four is two, root nine is three, root
+
+106
+00:05:43,556 --> 00:05:44,709
+sixteen is four.
+
+107
+00:05:44,799 --> 00:05:46,916
+Every other length here is irrational.
+
+108
+00:05:47,006 --> 00:05:49,967
+Its decimals go on forever and never repeat.
+
+109
+00:05:50,317 --> 00:05:55,683
+In Plato's dialogue Theaetetus, a mathematician called Theodorus is said to have
+
+110
+00:05:55,533 --> 00:05:59,074
+shown this for each root from three up to seventeen.
+
+111
+00:05:59,164 --> 00:06:04,125
+And look: right at root seventeen, the spiral is about to wrap onto itself.
+
+112
+00:06:09,417 --> 00:06:13,024
+So a number line made only of fractions is full of holes.
+
+113
+00:06:13,114 --> 00:06:15,465
+Root two sits in one of them.
+
+114
+00:06:15,555 --> 00:06:18,502
+So do root three, pi, and countless others.
+
+115
+00:06:18,852 --> 00:06:24,144
+Fill every hole, and you get the real numbers: every point on the line, with no gaps
+
+116
+00:06:23,994 --> 00:06:24,573
+at all.
+
+117
+00:06:24,663 --> 00:06:29,932
+As decimals, the rationals are the ones that stop or repeat, like a quarter or a
+
+118
+00:06:29,782 --> 00:06:30,316
+third.
+
+119
+00:06:30,406 --> 00:06:33,258
+The irrationals run on forever with no pattern.
+
+120
+00:06:34,108 --> 00:06:39,841
+In 1872, Richard Dedekind pinned down exactly what a real number is.
+
+121
+00:06:39,931 --> 00:06:42,233
+Picture a cut through the line.
+
+122
+00:06:42,323 --> 00:06:46,020
+It splits every fraction into a lower group and an upper group.
+
+123
+00:06:46,110 --> 00:06:50,879
+Root two is the cut between the fractions whose squares are less than two, and the
+
+124
+00:06:50,729 --> 00:06:52,456
+ones whose squares are more.
+
+125
+00:06:53,306 --> 00:06:58,161
+Any length, any time, any temperature you could ever measure is a real number.
+
+126
+00:07:02,450 --> 00:07:06,162
+Imaginary numbers were first needed to get the answer four.
+
+127
+00:07:06,252 --> 00:07:11,739
+Square any real number, positive or negative, and the result is never negative.
+
+128
+00:07:11,829 --> 00:07:15,326
+So x squared equals minus one has no real answer.
+
+129
+00:07:15,676 --> 00:07:22,736
+In 1572, the Italian engineer Rafael Bombelli looked at x cubed equals fifteen x
+
+130
+00:07:22,586 --> 00:07:23,600
+plus four.
+
+131
+00:07:23,690 --> 00:07:25,392
+The answer is plainly four.
+
+132
+00:07:25,482 --> 00:07:29,940
+Four cubed is sixty four, and fifteen fours plus four is sixty four.
+
+133
+00:07:30,590 --> 00:07:36,183
+But the formula for solving cubics, published in 1545, reached that answer through
+
+134
+00:07:36,033 --> 00:07:39,635
+the square root of minus one hundred and twenty one.
+
+135
+00:07:39,725 --> 00:07:45,041
+Bombelli calculated with these impossible roots anyway, and they cancelled out,
+
+136
+00:07:44,891 --> 00:07:46,414
+leaving exactly four.
+
+137
+00:07:47,164 --> 00:07:50,114
+So the square root of minus one wasn't nonsense.
+
+138
+00:07:50,204 --> 00:07:54,154
+It was a tool you needed to reach a real answer.
+
+139
+00:07:54,244 --> 00:07:56,150
+Today we call it i.
+
+140
+00:07:57,450 --> 00:07:58,978
+But what is i?
+
+141
+00:07:59,068 --> 00:08:03,042
+The picture that made sense of it came around 1800.
+
+142
+00:08:03,132 --> 00:08:08,113
+Multiplying by minus one spins the number line half a turn around zero.
+
+143
+00:08:08,203 --> 00:08:09,849
+Three lands on minus three.
+
+144
+00:08:10,599 --> 00:08:13,990
+Multiplying by i is half of that: a quarter turn.
+
+145
+00:08:14,080 --> 00:08:16,082
+The line swings straight up.
+
+146
+00:08:16,173 --> 00:08:19,204
+Do it twice, and you've made a half turn.
+
+147
+00:08:19,294 --> 00:08:21,732
+That's why i times i is minus one.
+
+148
+00:08:22,582 --> 00:08:25,388
+So complex numbers aren't on the line at all.
+
+149
+00:08:25,478 --> 00:08:27,647
+They live on a flat plane.
+
+150
+00:08:27,737 --> 00:08:31,427
+Three plus two i means three steps right, and two steps up.
+
+151
+00:08:31,777 --> 00:08:33,451
+Multiplying turns them.
+
+152
+00:08:33,541 --> 00:08:36,470
+Times i, and the arrow swings a quarter turn.
+
+153
+00:08:36,560 --> 00:08:42,213
+That's why engineers use complex numbers for anything that spins or oscillates, like
+
+154
+00:08:42,063 --> 00:08:43,523
+alternating current.
+
+155
+00:08:48,217 --> 00:08:49,585
+One last question.
+
+156
+00:08:49,675 --> 00:08:51,579
+How many numbers are there?
+
+157
+00:08:51,669 --> 00:08:54,193
+Infinitely many counting numbers, of course.
+
+158
+00:08:54,283 --> 00:08:59,278
+But all the fractions can be listed too, in one endless list that never misses any.
+
+159
+00:08:59,368 --> 00:09:01,965
+That kind of infinity is called countable.
+
+160
+00:09:02,315 --> 00:09:04,304
+The real numbers can't be listed.
+
+161
+00:09:04,394 --> 00:09:06,085
+Georg Cantor proved it.
+
+162
+00:09:06,175 --> 00:09:11,271
+Give him any list, and he builds a number that differs from the first in its first
+
+163
+00:09:11,121 --> 00:09:14,528
+digit, from the second in its second digit, and so on.
+
+164
+00:09:14,618 --> 00:09:17,296
+That number is missing from the list.
+
+165
+00:09:18,246 --> 00:09:21,256
+So there are more real numbers than fractions.
+
+166
+00:09:21,346 --> 00:09:23,606
+Infinity comes in different sizes.
+
+167
+00:09:23,696 --> 00:09:26,908
+That's a story big enough for its own video.
+
+168
+00:09:28,217 --> 00:09:32,029
+So here's every kind of number, each family inside the next.
+
+169
+00:09:32,119 --> 00:09:34,241
+Counting numbers answered how many.
+
+170
+00:09:34,331 --> 00:09:35,831
+Zero answered none.
+
+171
+00:09:35,921 --> 00:09:38,469
+Negatives answered three take away five.
+
+172
+00:09:38,559 --> 00:09:40,205
+Fractions shared the bread.
+
+173
+00:09:40,555 --> 00:09:42,730
+Irrationals measured the diagonal.
+
+174
+00:09:42,820 --> 00:09:45,901
+The reals filled every hole in the line.
+
+175
+00:09:45,991 --> 00:09:51,255
+And complex numbers answered x squared equals minus one, by stepping off the line
+
+176
+00:09:51,105 --> 00:09:52,076
+into a plane.
+
+177
+00:09:53,026 --> 00:09:56,987
+Every family was invented because the one before it got stuck.
+
+178
+00:09:57,077 --> 00:10:00,705
+And each time, the old numbers stayed inside, untouched.
+
+179
+00:10:01,455 --> 00:10:06,507
+To meet the most famous members of these families up close, watch The 10 Most
+
+180
+00:10:06,357 --> 00:10:08,609
+Important Numbers in Maths, next.

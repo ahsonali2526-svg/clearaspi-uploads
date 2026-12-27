@@ -1,0 +1,603 @@
+1
+00:00:00,550 --> 00:00:06,425
+Gravity has been explained twice, once by Isaac Newton and once by Albert Einstein.
+
+2
+00:00:06,515 --> 00:00:08,287
+And they disagree completely.
+
+3
+00:00:08,637 --> 00:00:13,649
+Newton said every object pulls on every other object, across empty space.
+
+4
+00:00:13,999 --> 00:00:16,979
+Einstein said there is no pull at all.
+
+5
+00:00:17,069 --> 00:00:22,252
+The Earth circles the Sun because space and time are curved, and the Earth is simply
+
+6
+00:00:22,102 --> 00:00:23,989
+moving as straight as it can.
+
+7
+00:00:25,883 --> 00:00:31,971
+By the end of this video, you'll see why it's true, and why the map on your phone
+
+8
+00:00:31,821 --> 00:00:35,782
+would drift off by kilometres every day without him.
+
+9
+00:00:40,083 --> 00:00:43,702
+In 1687, Newton published the Principia.
+
+10
+00:00:43,792 --> 00:00:48,554
+In it was one rule for everything from an apple to a planet.
+
+11
+00:00:48,644 --> 00:00:51,432
+Every piece of matter pulls on every other piece.
+
+12
+00:00:51,782 --> 00:00:55,113
+The pull gets weaker with distance, in a particular way.
+
+13
+00:00:55,203 --> 00:00:59,019
+Double the distance, and the pull drops to a quarter.
+
+14
+00:00:59,109 --> 00:01:01,873
+Triple it, and it drops to a ninth.
+
+15
+00:01:02,823 --> 00:01:04,866
+Here's a picture of why.
+
+16
+00:01:04,956 --> 00:01:10,453
+Think of the pull spreading out from a planet, like paint sprayed through a frame.
+
+17
+00:01:10,543 --> 00:01:14,125
+At twice the distance, the same paint covers four squares.
+
+18
+00:01:14,216 --> 00:01:16,330
+At three times the distance, nine.
+
+19
+00:01:18,617 --> 00:01:21,922
+Put that together and you get Newton's law of gravity.
+
+20
+00:01:22,012 --> 00:01:27,031
+F equals G, times the two masses, divided by the distance squared.
+
+21
+00:01:27,381 --> 00:01:29,280
+Big G is a tiny number.
+
+22
+00:01:29,370 --> 00:01:34,483
+Two people standing a metre apart pull on each other with less force than the weight
+
+23
+00:01:34,333 --> 00:01:35,606
+of a grain of sand.
+
+24
+00:01:35,696 --> 00:01:40,151
+It only gets strong when something is as big as a planet.
+
+25
+00:01:40,501 --> 00:01:45,470
+With this one law, Newton explained the orbits of the planets, the tides and the
+
+26
+00:01:45,320 --> 00:01:45,892
+comets.
+
+27
+00:01:45,982 --> 00:01:51,239
+Edmond Halley used it to predict that a comet would return in 1758.
+
+28
+00:01:51,329 --> 00:01:56,090
+It was spotted again on Christmas night that year, sixteen years after Halley died.
+
+29
+00:02:01,183 --> 00:02:02,949
+The space station is falling.
+
+30
+00:02:03,039 --> 00:02:07,111
+It's just moving sideways so fast that it keeps missing the ground.
+
+31
+00:02:07,461 --> 00:02:09,483
+Newton drew this idea himself.
+
+32
+00:02:09,573 --> 00:02:13,045
+Picture a cannon on top of an impossibly tall mountain.
+
+33
+00:02:13,135 --> 00:02:16,740
+Fire a ball gently, and it curves down and lands nearby.
+
+34
+00:02:17,090 --> 00:02:19,801
+Fire it faster, and it lands further away.
+
+35
+00:02:19,891 --> 00:02:24,928
+Faster still, and the Earth's round surface starts to drop away beneath the ball as
+
+36
+00:02:24,778 --> 00:02:25,457
+it falls.
+
+37
+00:02:25,807 --> 00:02:31,138
+Fire it at about eight kilometres a second, and the ground curves away exactly as
+
+38
+00:02:30,988 --> 00:02:32,609
+fast as the ball falls.
+
+39
+00:02:32,699 --> 00:02:33,882
+It never lands.
+
+40
+00:02:33,972 --> 00:02:39,105
+It falls all the way around the Earth, and comes back to the mountain.
+
+41
+00:02:39,195 --> 00:02:40,364
+That's an orbit.
+
+42
+00:02:41,650 --> 00:02:43,486
+Why eight kilometres a second?
+
+43
+00:02:43,576 --> 00:02:44,576
+Two numbers.
+
+44
+00:02:44,666 --> 00:02:48,418
+Anything you drop falls about five metres in its first second.
+
+45
+00:02:48,768 --> 00:02:53,587
+And the Earth's surface curves down by about five metres for every eight kilometres
+
+46
+00:02:53,437 --> 00:02:54,206
+you travel.
+
+47
+00:02:54,556 --> 00:02:59,789
+So move eight kilometres sideways every second, and in each second you fall five
+
+48
+00:02:59,639 --> 00:03:03,030
+metres, but the ground has dropped five metres too.
+
+49
+00:03:03,120 --> 00:03:05,471
+You stay exactly as high as before.
+
+50
+00:03:06,621 --> 00:03:11,452
+The space station does this a little higher up and a little slower, going round the
+
+51
+00:03:11,302 --> 00:03:13,934
+whole planet about every ninety two minutes.
+
+52
+00:03:14,024 --> 00:03:18,707
+Every orbit, the Moon's, the planets', is the same trick: falling, and missing.
+
+53
+00:03:23,017 --> 00:03:27,473
+But Newton's law had a hole in the middle, and Newton knew it.
+
+54
+00:03:27,563 --> 00:03:30,136
+It tells you how strong the pull is.
+
+55
+00:03:30,226 --> 00:03:33,523
+It says nothing about how the pull gets there.
+
+56
+00:03:33,873 --> 00:03:38,573
+Across empty space, with nothing touching, the Sun somehow grips the Earth,
+
+57
+00:03:38,423 --> 00:03:39,180
+instantly.
+
+58
+00:03:39,530 --> 00:03:45,215
+In a letter in 1693, Newton wrote that one body acting on another at a distance,
+
+59
+00:03:45,065 --> 00:03:50,958
+through empty space, was to him so great an absurdity that no serious thinker could
+
+60
+00:03:50,808 --> 00:03:51,719
+believe it.
+
+61
+00:03:53,017 --> 00:03:56,586
+The second crack was Mercury, the planet closest to the Sun.
+
+62
+00:03:56,676 --> 00:04:02,334
+Its orbit is an oval, and the oval itself slowly turns, tracing out a flower over
+
+63
+00:04:02,184 --> 00:04:03,966
+many thousands of years.
+
+64
+00:04:05,116 --> 00:04:09,847
+Most of that turning comes from the other planets, and Newton's law accounts for it.
+
+65
+00:04:09,937 --> 00:04:16,465
+But in 1859, the French astronomer Urbain Le Verrier found a small part left over.
+
+66
+00:04:16,555 --> 00:04:19,980
+The modern figure is 43 arcseconds per century.
+
+67
+00:04:20,330 --> 00:04:25,579
+In 1846, Le Verrier had found Neptune by its pull on Uranus.
+
+68
+00:04:25,669 --> 00:04:30,597
+So he tried the same trick again: a hidden planet, inside Mercury's orbit.
+
+69
+00:04:30,687 --> 00:04:32,839
+It was even given a name, Vulcan.
+
+70
+00:04:32,929 --> 00:04:35,344
+Astronomers hunted for it for decades.
+
+71
+00:04:35,434 --> 00:04:36,745
+It was never found.
+
+72
+00:04:41,050 --> 00:04:43,405
+The answer began in 1907.
+
+73
+00:04:43,495 --> 00:04:47,572
+Einstein imagined being shut inside a room with no windows.
+
+74
+00:04:47,922 --> 00:04:52,319
+On Earth, you feel your weight pressing your feet into the floor.
+
+75
+00:04:52,409 --> 00:04:56,091
+Let go of an apple, and it drops to the floor.
+
+76
+00:04:56,441 --> 00:05:02,468
+Now take the same room far out into space, and fix a rocket underneath that speeds
+
+77
+00:05:02,318 --> 00:05:05,693
+it up by 9.8 metres per second, every second.
+
+78
+00:05:06,043 --> 00:05:08,928
+The floor presses on your feet, just as before.
+
+79
+00:05:09,018 --> 00:05:13,493
+Let go of the apple, and the floor rushes up to meet it.
+
+80
+00:05:13,583 --> 00:05:17,908
+Inside the room, no experiment can tell the two situations apart.
+
+81
+00:05:20,217 --> 00:05:23,977
+Then Einstein asked what a beam of light would do.
+
+82
+00:05:24,067 --> 00:05:27,555
+Shine a torch across the room while the rocket speeds up.
+
+83
+00:05:27,905 --> 00:05:29,612
+The light itself goes straight.
+
+84
+00:05:29,702 --> 00:05:33,111
+But while it crosses, the floor keeps speeding up beneath it.
+
+85
+00:05:33,201 --> 00:05:36,994
+So from inside the room, the beam curves down towards the floor.
+
+86
+00:05:38,144 --> 00:05:43,329
+And if a rocket can't be told apart from gravity, then gravity must bend light too.
+
+87
+00:05:43,419 --> 00:05:48,126
+Even the Sun should bend the light of stars passing close to it.
+
+88
+00:05:52,417 --> 00:05:55,612
+So what is gravity, if it isn't a pull?
+
+89
+00:05:55,702 --> 00:05:59,593
+Picture two friends on the equator, a few kilometres apart.
+
+90
+00:05:59,683 --> 00:06:03,747
+Both walk due north, in perfectly straight lines, never turning.
+
+91
+00:06:04,097 --> 00:06:08,604
+Yet they get closer and closer, and meet at the North Pole.
+
+92
+00:06:08,695 --> 00:06:10,449
+No force pulled them together.
+
+93
+00:06:10,539 --> 00:06:13,239
+The ground they walked on is curved.
+
+94
+00:06:14,189 --> 00:06:19,090
+Einstein's idea was that mass curves space and time in a similar way.
+
+95
+00:06:19,180 --> 00:06:23,591
+Things moving through curved space-time follow the straightest path they can.
+
+96
+00:06:23,681 --> 00:06:27,009
+To us, that path looks like falling, or like an orbit.
+
+97
+00:06:28,317 --> 00:06:32,784
+For us on Earth, the biggest part of the curve is in time.
+
+98
+00:06:32,874 --> 00:06:35,649
+Close to a big mass, clocks tick more slowly.
+
+99
+00:06:35,739 --> 00:06:41,526
+A clock on the ground floor runs a tiny bit slower than one on the roof.
+
+100
+00:06:41,876 --> 00:06:45,188
+Objects naturally drift towards where time runs slower.
+
+101
+00:06:45,278 --> 00:06:50,577
+That drift is what you feel as your weight, and what you see as falling.
+
+102
+00:06:51,883 --> 00:06:57,559
+In November 1915, Einstein used his new theory to work out Mercury's orbit.
+
+103
+00:06:57,649 --> 00:07:00,900
+Out came the missing 43 arcseconds per century.
+
+104
+00:07:00,990 --> 00:07:02,397
+No Vulcan needed.
+
+105
+00:07:02,747 --> 00:07:07,657
+He wrote that for a few days he was beside himself with joy.
+
+106
+00:07:07,747 --> 00:07:09,810
+Newton's law wasn't thrown away.
+
+107
+00:07:09,900 --> 00:07:15,056
+It's what Einstein's theory becomes when gravity is weak and things move slowly.
+
+108
+00:07:19,350 --> 00:07:23,151
+The theory said exactly how much the Sun should bend starlight:
+
+109
+00:07:23,241 --> 00:07:27,420
+1.75 arcseconds, for a star right at its edge.
+
+110
+00:07:27,510 --> 00:07:32,775
+That's the width of a coin seen from nearly three kilometres away, and twice what a
+
+111
+00:07:32,625 --> 00:07:34,192
+Newton-style sum gives.
+
+112
+00:07:34,542 --> 00:07:38,370
+You can only see stars beside the Sun during a total eclipse.
+
+113
+00:07:38,460 --> 00:07:45,491
+On 29 May 1919, two British teams photographed one, from the island of Príncipe, off
+
+114
+00:07:45,341 --> 00:07:48,768
+West Africa, and from Sobral, in Brazil.
+
+115
+00:07:49,118 --> 00:07:54,545
+Compared with night-time photos, the stars near the Sun had shifted outwards, by
+
+116
+00:07:54,395 --> 00:07:56,128
+about Einstein's amount.
+
+117
+00:07:56,218 --> 00:08:01,319
+When the result was announced in London that November, Einstein became world famous.
+
+118
+00:08:03,417 --> 00:08:06,712
+Your phone's GPS only works because of Einstein.
+
+119
+00:08:06,802 --> 00:08:12,306
+Each GPS satellite carries an atomic clock, about twenty thousand kilometres up.
+
+120
+00:08:12,656 --> 00:08:18,742
+Up there, gravity is weaker, so time runs faster: about 45 millionths of a second a
+
+121
+00:08:18,592 --> 00:08:19,028
+day.
+
+122
+00:08:19,118 --> 00:08:24,344
+But the satellites also fly at about fourteen thousand kilometres an hour, and that
+
+123
+00:08:24,194 --> 00:08:26,424
+slows their clocks by about seven.
+
+124
+00:08:26,774 --> 00:08:30,827
+Together, the clocks gain about 38 millionths of a second a day.
+
+125
+00:08:30,917 --> 00:08:36,294
+Light travels about three hundred metres in a millionth of a second, so left alone,
+
+126
+00:08:36,144 --> 00:08:39,632
+positions would drift by around ten kilometres a day.
+
+127
+00:08:40,582 --> 00:08:44,658
+So the clocks are set to tick slightly slow before launch.
+
+128
+00:08:44,748 --> 00:08:49,458
+Every time your phone finds you on a map, it's using Einstein's curved time.
+
+129
+00:08:50,750 --> 00:08:53,947
+In 2015, we caught space itself stretching.
+
+130
+00:08:54,037 --> 00:08:59,098
+Einstein's theory says that when heavy things whirl around each other, they send out
+
+131
+00:08:58,948 --> 00:09:02,372
+ripples in space-time, travelling at the speed of light.
+
+132
+00:09:02,722 --> 00:09:09,496
+On 14 September 2015, a ripple reached the Earth from two black holes, about 29 and
+
+133
+00:09:09,346 --> 00:09:15,721
+36 times the mass of the Sun, that had spiralled together and merged about 1.3
+
+134
+00:09:15,571 --> 00:09:17,157
+billion years ago.
+
+135
+00:09:17,507 --> 00:09:22,445
+It passed through the two LIGO detectors in the United States, whose arms are four
+
+136
+00:09:22,295 --> 00:09:23,379
+kilometres long.
+
+137
+00:09:23,469 --> 00:09:28,082
+It stretched and squeezed them by far less than the width of a single proton, and
+
+138
+00:09:27,932 --> 00:09:29,515
+the detectors measured it.
+
+139
+00:09:29,605 --> 00:09:32,970
+That won the 2017 Nobel Prize in Physics.
+
+140
+00:09:34,283 --> 00:09:35,699
+So here's the story.
+
+141
+00:09:35,789 --> 00:09:40,969
+Newton found the rule: a pull that weakens with distance squared, good enough to run
+
+142
+00:09:40,819 --> 00:09:41,986
+the solar system.
+
+143
+00:09:42,336 --> 00:09:47,086
+But he couldn't say how the pull crossed empty space, and Mercury didn't quite obey.
+
+144
+00:09:47,436 --> 00:09:49,753
+Einstein's answer: there's no pull.
+
+145
+00:09:49,843 --> 00:09:54,609
+Mass curves space and time, and everything, from a planet to a beam of light,
+
+146
+00:09:54,459 --> 00:09:56,767
+follows the straightest path it can.
+
+147
+00:09:56,857 --> 00:10:01,981
+The Earth goes round the Sun because it's moving as straight as it can.
+
+148
+00:10:02,331 --> 00:10:06,217
+And changes in that curve travel as waves, at the speed of light.
+
+149
+00:10:06,307 --> 00:10:11,463
+That finally answers Newton's question of how gravity gets across empty space.
+
+150
+00:10:11,813 --> 00:10:17,446
+To see the equations behind this story, Einstein's included, watch The 10 Equations
+
+151
+00:10:17,296 --> 00:10:20,220
+That Changed Physics, here on the channel.
