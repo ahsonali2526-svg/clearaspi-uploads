@@ -203,16 +203,20 @@
    "replaced_by": "video08-short3-v2"
   },
   "video09": {
-   "video_id": "R-HObkBlLBE",
+   "video_id": "zqEF96S-wRk",
    "publish_at": "2027-01-01T19:00:00+05:00",
    "at": "2026-12-26T13:07:21.138410+00:00",
    "thumbnail": "done",
-   "captions": "done"
+   "captions": "done",
+   "old_video_id": "R-HObkBlLBE",
+   "replaced_by": "video09-v2"
   },
   "video09-short1": {
-   "video_id": "6rtcuSNqU2U",
+   "video_id": "94iRISEMnrM",
    "publish_at": "2027-01-01T21:00:00+05:00",
-   "at": "2026-12-26T13:07:21.138410+00:00"
+   "at": "2026-12-26T13:07:21.138410+00:00",
+   "old_video_id": "6rtcuSNqU2U",
+   "replaced_by": "video09-short1-v2"
   },
   "short10-v2": {
    "video_id": "o2MkcdYvL7A",
@@ -311,11 +315,57 @@
    "publish_at": "2027-01-01T05:00:00+05:00",
    "at": "2026-12-29T07:13:39.288591+00:00",
    "replaced": "GpbBp3X-Eb8"
+  },
+  "video09-v2": {
+   "video_id": "zqEF96S-wRk",
+   "publish_at": "2027-01-01T19:00:00+05:00",
+   "at": "2026-12-29T17:19:42.818173+00:00",
+   "replaced": "R-HObkBlLBE",
+   "thumbnail": "done",
+   "captions": "done"
+  },
+  "video09-short1-v2": {
+   "video_id": "94iRISEMnrM",
+   "publish_at": "2027-01-01T21:00:00+05:00",
+   "at": "2026-12-29T17:19:42.818173+00:00",
+   "replaced": "6rtcuSNqU2U"
+  },
+  "video09-short2": {
+   "video_id": "lwyKbyWhbE0",
+   "publish_at": "2027-01-02T01:00:00+05:00",
+   "at": "2026-12-29T17:19:42.818173+00:00"
+  },
+  "video09-short3": {
+   "video_id": "DHr74tylWZc",
+   "publish_at": "2027-01-02T05:00:00+05:00",
+   "at": "2026-12-29T17:19:42.818173+00:00"
+  },
+  "video10": {
+   "video_id": "byhE7FRTc0w",
+   "publish_at": "2027-01-02T19:00:00+05:00",
+   "at": "2026-12-29T17:19:42.818173+00:00",
+   "thumbnail": "done",
+   "captions": "done"
+  },
+  "video10-short1": {
+   "video_id": "bjCDWzL91ss",
+   "publish_at": "2027-01-02T21:00:00+05:00",
+   "at": "2026-12-29T17:19:42.818173+00:00"
+  },
+  "video10-short2": {
+   "video_id": "s5iTFNAwVZ4",
+   "publish_at": "2027-01-03T01:00:00+05:00",
+   "at": "2026-12-29T17:19:42.818173+00:00"
+  },
+  "video10-short3": {
+   "video_id": "rAcchoPfHQs",
+   "publish_at": "2027-01-03T05:00:00+05:00",
+   "at": "2026-12-29T17:19:42.818173+00:00"
   }
  },
  "quota": {
-  "day": "2026-12-28",
-  "units": 418,
+  "day": "2026-12-29",
+  "units": 1012,
   "uploads": 8
  }
 }
