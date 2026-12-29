@@ -133,14 +133,18 @@
    "replaced_by": "short16-v2"
   },
   "short17": {
-   "video_id": "0HqLQx--RmM",
+   "video_id": "AanFPBkk3Wc",
    "publish_at": "2026-12-30T01:00:00+05:00",
-   "at": "2026-12-25T13:50:26.821970+00:00"
+   "at": "2026-12-25T13:50:26.821970+00:00",
+   "old_video_id": "0HqLQx--RmM",
+   "replaced_by": "short17-v2"
   },
   "short18": {
-   "video_id": "Dtf8dOz7fig",
+   "video_id": "XCNXYhUTaK0",
    "publish_at": "2026-12-30T05:00:00+05:00",
-   "at": "2026-12-25T13:50:26.821970+00:00"
+   "at": "2026-12-25T13:50:26.821970+00:00",
+   "old_video_id": "Dtf8dOz7fig",
+   "replaced_by": "short18-v2"
   },
   "video07": {
    "video_id": "ptIj8SegEAo",
@@ -150,19 +154,25 @@
    "captions": "done"
   },
   "short19": {
-   "video_id": "hfaOe7fV2DE",
+   "video_id": "Y9Di35VGxhY",
    "publish_at": "2026-12-30T21:00:00+05:00",
-   "at": "2026-12-25T13:50:26.821970+00:00"
+   "at": "2026-12-25T13:50:26.821970+00:00",
+   "old_video_id": "hfaOe7fV2DE",
+   "replaced_by": "short19-v2"
   },
   "short20": {
-   "video_id": "WsoiCr8qyrE",
+   "video_id": "I3ANYD91CRE",
    "publish_at": "2026-12-31T01:00:00+05:00",
-   "at": "2026-12-26T13:07:21.138410+00:00"
+   "at": "2026-12-26T13:07:21.138410+00:00",
+   "old_video_id": "WsoiCr8qyrE",
+   "replaced_by": "short20-v2"
   },
   "short21": {
-   "video_id": "3jePoB0jGrM",
+   "video_id": "GjkQ-PLgeR8",
    "publish_at": "2026-12-31T05:00:00+05:00",
-   "at": "2026-12-26T13:07:21.138410+00:00"
+   "at": "2026-12-26T13:07:21.138410+00:00",
+   "old_video_id": "3jePoB0jGrM",
+   "replaced_by": "short21-v2"
   },
   "video08": {
    "video_id": "K5XA5TO1CXU",
@@ -172,19 +182,25 @@
    "captions": "done"
   },
   "video08-short1": {
-   "video_id": "GuAyJeouK88",
+   "video_id": "PVIc-nrTkoc",
    "publish_at": "2026-12-31T21:00:00+05:00",
-   "at": "2026-12-26T13:07:21.138410+00:00"
+   "at": "2026-12-26T13:07:21.138410+00:00",
+   "old_video_id": "GuAyJeouK88",
+   "replaced_by": "video08-short1-v2"
   },
   "video08-short2": {
-   "video_id": "QA0n-DC4yro",
+   "video_id": "C_Wz_WgjHso",
    "publish_at": "2027-01-01T01:00:00+05:00",
-   "at": "2026-12-26T13:07:21.138410+00:00"
+   "at": "2026-12-26T13:07:21.138410+00:00",
+   "old_video_id": "QA0n-DC4yro",
+   "replaced_by": "video08-short2-v2"
   },
   "video08-short3": {
-   "video_id": "GpbBp3X-Eb8",
+   "video_id": "w2o4MY0dsXw",
    "publish_at": "2027-01-01T05:00:00+05:00",
-   "at": "2026-12-26T13:07:21.138410+00:00"
+   "at": "2026-12-26T13:07:21.138410+00:00",
+   "old_video_id": "GpbBp3X-Eb8",
+   "replaced_by": "video08-short3-v2"
   },
   "video09": {
    "video_id": "R-HObkBlLBE",
@@ -247,11 +263,59 @@
    "publish_at": "2026-12-29T21:00:00+05:00",
    "at": "2026-12-27T13:36:29.839936+00:00",
    "replaced": "SzrfQtAu60Q"
+  },
+  "short17-v2": {
+   "video_id": "AanFPBkk3Wc",
+   "publish_at": "2026-12-30T01:00:00+05:00",
+   "at": "2026-12-29T07:13:39.288591+00:00",
+   "replaced": "0HqLQx--RmM"
+  },
+  "short18-v2": {
+   "video_id": "XCNXYhUTaK0",
+   "publish_at": "2026-12-30T05:00:00+05:00",
+   "at": "2026-12-29T07:13:39.288591+00:00",
+   "replaced": "Dtf8dOz7fig"
+  },
+  "short19-v2": {
+   "video_id": "Y9Di35VGxhY",
+   "publish_at": "2026-12-30T21:00:00+05:00",
+   "at": "2026-12-29T07:13:39.288591+00:00",
+   "replaced": "hfaOe7fV2DE"
+  },
+  "short20-v2": {
+   "video_id": "I3ANYD91CRE",
+   "publish_at": "2026-12-31T01:00:00+05:00",
+   "at": "2026-12-29T07:13:39.288591+00:00",
+   "replaced": "WsoiCr8qyrE"
+  },
+  "short21-v2": {
+   "video_id": "GjkQ-PLgeR8",
+   "publish_at": "2026-12-31T05:00:00+05:00",
+   "at": "2026-12-29T07:13:39.288591+00:00",
+   "replaced": "3jePoB0jGrM"
+  },
+  "video08-short1-v2": {
+   "video_id": "PVIc-nrTkoc",
+   "publish_at": "2026-12-31T21:00:00+05:00",
+   "at": "2026-12-29T07:13:39.288591+00:00",
+   "replaced": "GuAyJeouK88"
+  },
+  "video08-short2-v2": {
+   "video_id": "C_Wz_WgjHso",
+   "publish_at": "2027-01-01T01:00:00+05:00",
+   "at": "2026-12-29T07:13:39.288591+00:00",
+   "replaced": "QA0n-DC4yro"
+  },
+  "video08-short3-v2": {
+   "video_id": "w2o4MY0dsXw",
+   "publish_at": "2027-01-01T05:00:00+05:00",
+   "at": "2026-12-29T07:13:39.288591+00:00",
+   "replaced": "GpbBp3X-Eb8"
   }
  },
  "quota": {
-  "day": "2026-12-27",
-  "units": 872,
+  "day": "2026-12-28",
+  "units": 418,
   "uploads": 8
  }
 }
